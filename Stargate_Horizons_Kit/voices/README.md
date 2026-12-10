@@ -9,3 +9,5 @@
 `elena-voice.mp3` is a producer-supplied, approximately 8.8-second MP3 generated with ElevenLabs. It has not been auditioned here or tested in a video generator.
 
 `owen-pierce-voice.mp3` is a producer-supplied, approximately 5.4-second MP3. It has not been auditioned here or tested in a video generator.
+
+`sarah-voice.mp3` is a producer-selected, approximately 2.9-second MP3. It has not been auditioned here or tested in a video generator.
