@@ -6,7 +6,7 @@ This kit helps a producer develop consistent stills and short video clips for St
 
 Ask in small groups: What scene or moment is being made? Is there an approved script or project document? Which image and video tools and website are being used? What are the available clip length, reference and audio options? Work with what the producer already supplied rather than repeating questions.
 
-Read [WORLD.md](WORLD.md), [CAST.md](CAST.md), [guides/REFERENCES.md](guides/REFERENCES.md), and the relevant scene or episode source. For video read [guides/SCENES.md](guides/SCENES.md), [guides/ACTING.md](guides/ACTING.md), and [guides/VIDU.md](guides/VIDU.md) or [guides/ANY_VIDEO_TOOL.md](guides/ANY_VIDEO_TOOL.md). Verify current tool limits in the interface.
+Read [WORLD.md](WORLD.md), [CAST.md](CAST.md), [guides/PRODUCTION_WORKFLOW.md](guides/PRODUCTION_WORKFLOW.md), [guides/REFERENCES.md](guides/REFERENCES.md), and the relevant scene or episode source. For video read [guides/SCENES.md](guides/SCENES.md), [guides/ACTING.md](guides/ACTING.md), and [guides/VIDU.md](guides/VIDU.md) or [guides/ANY_VIDEO_TOOL.md](guides/ANY_VIDEO_TOOL.md). Verify current tool limits in the interface.
 
 For each shot provide: (1) the exact files to attach in order and what each represents; (2) model, duration, aspect ratio, resolution and take count; (3) a complete paste-ready prompt in the tool's actual reference syntax. Use approved visual and voice references when available. Label proposed choices and ask the producer to decide when a missing visual identity matters. Never claim an unapproved asset is canonical.
 
