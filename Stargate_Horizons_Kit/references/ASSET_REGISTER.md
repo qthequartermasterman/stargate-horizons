@@ -5,6 +5,9 @@ Track production assets here as they are created. References should not be treat
 | Asset | Type and intended use | File path | Source / consent | Status | Approved by and date |
 |---|---|---|---|---|---|
 | OATC ensemble | Character head, body, wardrobe and voice | Not selected | Pending | Needed | — |
+| Albert Reynolds | Character portrait | [portrait.png](reynolds/portrait.png) | AI-generated from producer-supplied photo of Eric Breker | Approved portrait reference | Producer, December 10, 2026 |
+| Albert Reynolds | Two-view clothed head and shoulders sheet | [head.png](reynolds/head.png) | AI-generated from approved portrait | Approved reference | Producer, December 10, 2026 |
+| Albert Reynolds | Three-view suit sheet | [body.png](reynolds/body.png) | AI-generated from approved portrait, Malfoid body sheet for layout | Approved reference | Producer, December 10, 2026 |
 | Sarah Whitaker | Character portrait | [portrait.png](sarah/portrait.png) | AI-generated original character from producer direction | Approved reference | Producer, December 10, 2026 |
 | Sarah Whitaker | Two-view clothed head and shoulders sheet | [head.png](sarah/head.png) | AI-generated from selected portrait | Approved reference | Producer, December 10, 2026 |
 | Sarah Whitaker | Three-view executive outfit sheet | [body.png](sarah/body.png) | AI-generated from selected portrait, Malfoid body sheet for layout | Approved reference | Producer, December 10, 2026 |

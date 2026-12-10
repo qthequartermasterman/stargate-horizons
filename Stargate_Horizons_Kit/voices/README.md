@@ -11,3 +11,5 @@
 `owen-pierce-voice.mp3` is a producer-supplied, approximately 5.4-second MP3. It has not been auditioned here or tested in a video generator.
 
 `sarah-voice.mp3` is a producer-selected, approximately 2.9-second MP3. It has not been auditioned here or tested in a video generator.
+
+`reynolds-voice.mp3` is a producer-supplied, approximately 4.0-second MP3 excerpt from an Eric Breker interview. It has not been auditioned here or tested in a video generator.
