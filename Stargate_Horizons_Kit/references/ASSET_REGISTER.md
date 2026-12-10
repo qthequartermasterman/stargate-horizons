@@ -5,6 +5,9 @@ Track production assets here as they are created. References should not be treat
 | Asset | Type and intended use | File path | Source / consent | Status | Approved by and date |
 |---|---|---|---|---|---|
 | OATC ensemble | Character head, body, wardrobe and voice | Not selected | Pending | Needed | — |
+| Dr. Bill Lee | Character portrait | [portrait.png](lee/portrait.png) | AI-generated from producer-supplied photo of Bill Dow | Approved reference | Producer, December 10, 2026 |
+| Dr. Bill Lee | Head and shoulders sheet | [head.png](lee/head.png) | AI-generated from approved portrait | Approved reference | Producer, December 10, 2026 |
+| Dr. Bill Lee | Casual outfit sheet | [body.png](lee/body.png) | AI-generated from approved portrait | Approved reference | Producer, December 10, 2026 |
 | Harold Morgan | Original character portrait | [portrait.png](harold/portrait.png) | AI-generated from producer direction | Approved portrait reference | Producer, December 10, 2026 |
 | Harold Morgan | Head and shoulders sheet | [head.png](harold/head.png) | AI-generated from approved portrait | Approved reference | Producer, December 10, 2026 |
 | Harold Morgan | Casual outfit sheet | [body.png](harold/body.png) | AI-generated from approved portrait | Approved reference | Producer, December 10, 2026 |
