@@ -6,7 +6,7 @@ Working summary of [World Bible v4.0](../project/world-bible-v4.txt), consulted 
 |---|---|---|
 | Marcus Reed | Senior investigator; follows people; former military intelligence. | Black man with an original face, short textured hair and a trimmed beard. [Approved portrait](references/marcus/portrait-draft-01.png), [head](references/marcus/head-draft.png) and [body](references/marcus/body-draft.png) sheets. [Voice sample](voices/Marcus_voice_EN_candidate.mp3) supplied by producer; untested in a generator. |
 | Maya Chen | Senior investigator; follows money; financial crimes background. | Original Asian American character with dark hair tied back. Approved [portrait](references/maya/portrait-draft-01.png), [head](references/maya/head-draft.png) and [body](references/maya/body-draft.png) sheets. [Voice sample](voices/Maya_voice_EN_candidate.mp3) supplied by producer; untested in a generator. |
-| Elena Reyes | Civilian physicist and scientific adviser; follows science. | To be developed and approved. |
+| Elena Reyes | Civilian physicist and scientific adviser; follows science. | Bushy curls with blonde highlights, usually kept in a ponytail; excitable and curious, dressed neatly and practically with little interest in fashion. Producer selected the [portrait](references/elena/portrait-blonde-draft.png) and approved the [khaki outfit](references/elena/body-khaki-draft.png) and [head sheet](references/elena/head-draft.png). A [voice sample](voices/elena-voice.mp3) is available for testing. |
 | Jamal Pierce | Cybercrime and open-source intelligence specialist; follows information. | To be developed and approved. |
 | Sarah Whitaker | OATC director, FBI executive and protector of the division. | To be developed and approved. |
 | Malcolm Barrett | Assistant director and legacy bridge; follows history; the team drives cases. | Peter Flemming reprising Barrett, with a present-day appearance. Dark conservative suit, light shirt and understated tie. [Approved portrait](references/barrett/portrait-draft-01-grey.png), [head sheet](references/barrett/head-draft.png), [body sheet](references/barrett/body-draft.png), and [approved short voice sample](voices/Barrett_voice_EN_short_draft.mp3). A [long sample](voices/Barrett_voice_EN_draft.mp3) is also available. The short sample was tested in Vidu; the producer found the voice and delivery fine. |
@@ -15,6 +15,10 @@ Working summary of [World Bible v4.0](../project/world-bible-v4.txt), consulted 
 | Harold Morgan | Retired engineer whose mentoring illustrates Drift; not a mastermind. | To be developed and approved. |
 
 For each recurring character, add an approved identity description, reference file paths, outfit, voice reference, pronunciation, source and approval date. Do not infer appearance, ethnicity, age, likeness or voice from a name.
+
+## Elena: visual direction
+
+The producer chose the portrait with blonde highlights and the khaki outfit as Elena's canonical look and approved the head sheet on December 10, 2026. Her curls are gathered in a practical ponytail; she wears a dark sweater over a collared shirt with tan khaki trousers and comfortable flats. She is curious and excitable, and her clothes are neat and practical. The producer supplied a voice sample for testing.
 
 ## Marcus: visual and voice direction
 

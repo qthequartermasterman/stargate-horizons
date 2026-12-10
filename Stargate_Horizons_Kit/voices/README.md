@@ -5,3 +5,5 @@
 `Marcus_voice_EN_candidate.mp3` is a producer-supplied, approximately 4.1-second MP3. It has not been auditioned here or tested in a generator.
 
 `Maya_voice_EN_candidate.mp3` is a producer-supplied, approximately 4.3-second MP3. It has not been auditioned here or tested in a generator.
+
+`elena-voice.mp3` is a producer-supplied, approximately 8.8-second MP3 generated with ElevenLabs. It has not been auditioned here or tested in a video generator.
