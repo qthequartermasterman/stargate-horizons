@@ -5,6 +5,7 @@ Track production assets here as they are created. References should not be treat
 | Asset | Type and intended use | File path | Source / consent | Status | Approved by and date |
 |---|---|---|---|---|---|
 | OATC ensemble | Character head, body, wardrobe and voice | Not selected | Pending | Needed | — |
+| Malcolm Barrett | Exploratory head and suit portrait | [portrait-draft-01.png](barrett/portrait-draft-01.png) | AI-generated from producer-provided photos of Peter Flemming | Draft; review required | — |
 | OATC office | Establishing reference and room layout | Not selected | Pending | Needed | — |
 | Asteria facility | Exterior, interior and evidence references | Not selected | Pending | Needed | — |
 | AE-9 architecture | Pilot prop and continuity views | Not selected | Pending | Needed | — |
