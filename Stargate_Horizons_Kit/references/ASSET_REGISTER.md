@@ -5,7 +5,10 @@ Track production assets here as they are created. References should not be treat
 | Asset | Type and intended use | File path | Source / consent | Status | Approved by and date |
 |---|---|---|---|---|---|
 | OATC ensemble | Character head, body, wardrobe and voice | Not selected | Pending | Needed | — |
-| Malcolm Barrett | Exploratory head and suit portrait | [portrait-draft-01.png](barrett/portrait-draft-01.png) | AI-generated from producer-provided photos of Peter Flemming | Draft; review required | — |
+| Malcolm Barrett | Original head and suit portrait | [portrait-draft-01.png](barrett/portrait-draft-01.png) | AI-generated from producer-provided photos of Peter Flemming | Previous version | — |
+| Malcolm Barrett | Head and suit portrait with subtle gray | [portrait-draft-01-grey.png](barrett/portrait-draft-01-grey.png) | AI edit of draft 1 following producer feedback | Approved portrait reference | Producer, December 9, 2026 |
+| Malcolm Barrett | Two-view head sheet | [head-draft.png](barrett/head-draft.png) | AI-generated from approved portrait | Approved reference | Producer, December 9, 2026 |
+| Malcolm Barrett | Three-view suit sheet | [body-draft.png](barrett/body-draft.png) | AI-generated from approved portrait, Malfoid body sheet for layout | Approved reference | Producer, December 9, 2026 |
 | OATC office | Establishing reference and room layout | Not selected | Pending | Needed | — |
 | Asteria facility | Exterior, interior and evidence references | Not selected | Pending | Needed | — |
 | AE-9 architecture | Pilot prop and continuity views | Not selected | Pending | Needed | — |
