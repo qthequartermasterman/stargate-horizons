@@ -5,6 +5,9 @@ Track production assets here as they are created. References should not be treat
 | Asset | Type and intended use | File path | Source / consent | Status | Approved by and date |
 |---|---|---|---|---|---|
 | OATC ensemble | Character head, body, wardrobe and voice | Not selected | Pending | Needed | — |
+| Marcus Reed | Character portrait | [portrait-draft-01.png](marcus/portrait-draft-01.png) | AI-generated original character | Approved portrait reference | Producer, December 9, 2026 |
+| Marcus Reed | Two-view head sheet | [head-draft.png](marcus/head-draft.png) | AI-generated from approved portrait | Approved reference | Producer, December 9, 2026 |
+| Marcus Reed | Three-view field outfit sheet | [body-draft.png](marcus/body-draft.png) | AI-generated from approved portrait, Malfoid body sheet for layout | Approved reference | Producer, December 9, 2026 |
 | Malcolm Barrett | Original head and suit portrait | [portrait-draft-01.png](barrett/portrait-draft-01.png) | AI-generated from producer-provided photos of Peter Flemming | Previous version | — |
 | Malcolm Barrett | Head and suit portrait with subtle gray | [portrait-draft-01-grey.png](barrett/portrait-draft-01-grey.png) | AI edit of draft 1 following producer feedback | Approved portrait reference | Producer, December 9, 2026 |
 | Malcolm Barrett | Two-view head sheet | [head-draft.png](barrett/head-draft.png) | AI-generated from approved portrait | Approved reference | Producer, December 9, 2026 |

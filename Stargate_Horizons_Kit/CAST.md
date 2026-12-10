@@ -4,21 +4,25 @@ Working summary of [World Bible v4.0](../project/world-bible-v4.txt), consulted 
 
 | Character | Role and dramatic approach | Visual and voice references |
 |---|---|---|
-| Marcus Reed | Senior investigator; follows people; former military intelligence. | To be developed and approved. |
+| Marcus Reed | Senior investigator; follows people; former military intelligence. | Black man with an original face, short textured hair and a trimmed beard. [Approved portrait](references/marcus/portrait-draft-01.png), [head](references/marcus/head-draft.png) and [body](references/marcus/body-draft.png) sheets. [Voice sample](voices/Marcus_voice_EN_candidate.mp3) supplied by producer; untested in a generator. |
 | Maya Chen | Senior investigator; follows money; financial crimes background. | To be developed and approved. |
 | Elena Reyes | Civilian physicist and scientific adviser; follows science. | To be developed and approved. |
 | Jamal Pierce | Cybercrime and open-source intelligence specialist; follows information. | To be developed and approved. |
 | Sarah Whitaker | OATC director, FBI executive and protector of the division. | To be developed and approved. |
-| Malcolm Barrett | Assistant director and legacy bridge; follows history; the team drives cases. | Peter Flemming reprising Barrett, with a present-day appearance. Dark conservative suit, light shirt and understated tie. [Approved portrait](references/barrett/portrait-draft-01-grey.png), [head sheet](references/barrett/head-draft.png), [body sheet](references/barrett/body-draft.png), and [approved short voice sample](voices/Barrett_voice_EN_short_draft.mp3). A [long sample](voices/Barrett_voice_EN_draft.mp3) is also available. Voice references are untested in a generator. |
+| Malcolm Barrett | Assistant director and legacy bridge; follows history; the team drives cases. | Peter Flemming reprising Barrett, with a present-day appearance. Dark conservative suit, light shirt and understated tie. [Approved portrait](references/barrett/portrait-draft-01-grey.png), [head sheet](references/barrett/head-draft.png), [body sheet](references/barrett/body-draft.png), and [approved short voice sample](voices/Barrett_voice_EN_short_draft.mp3). A [long sample](voices/Barrett_voice_EN_draft.mp3) is also available. The short sample was tested in Vidu; the producer found the voice and delivery fine. |
 | Albert Reynolds | Director of National Intelligence and architect of OATC. | To be developed and approved. |
 | Samantha Carter | Retired general and former SGC commander; use sparingly and with purpose. | To be developed and approved. |
 | Harold Morgan | Retired engineer whose mentoring illustrates Drift; not a mastermind. | To be developed and approved. |
 
 For each recurring character, add an approved identity description, reference file paths, outfit, voice reference, pronunciation, source and approval date. Do not infer appearance, ethnicity, age, likeness or voice from a name.
 
+## Marcus: visual and voice direction
+
+The producer approved the portrait and the two reference sheets. His field outfit consists of a dark jacket, dark collared shirt, practical dark trousers and black shoes. For a shot, attach the head sheet for identity and the body sheet for the outfit, adapting the order to the tool. A producer-supplied voice sample is available for testing; the target delivery is warm, low-to-mid register, textured, unhurried and conversational, with restrained dry humor.
+
 ## Barrett: casting and performance direction
 
-Producer direction, December 9, 2026: Peter Flemming reprises Malcolm Barrett, aged naturally from his earlier Stargate appearances. The producer supplied a recent photo and an original-series still as visual guidance, followed by a screenshot of recent Instagram photos. Wear a suit appropriate to a senior FBI official. The producer approved the portrait with subtle gray and the head and body sheets. The producer supplied a 20-second interview clip and confirmed Flemming is the only speaker; it is an untested voice reference candidate.
+Producer direction, December 9, 2026: Peter Flemming reprises Malcolm Barrett, aged naturally from his earlier Stargate appearances. The producer supplied a recent photo and an original-series still as visual guidance, followed by a screenshot of recent Instagram photos. Wear a suit appropriate to a senior FBI official. The producer approved the portrait with subtle gray and the head and body sheets. The producer supplied a 20-second interview clip and confirmed Flemming is the only speaker; the first three seconds were used in a reviewed Vidu test.
 
 For a still or video shot that supports multiple references, attach the head sheet first for identity and the body sheet second for the suit, adapting the order if the specific tool requires otherwise. Do not reproduce the black sheet background or multiple views in the shot.
 
