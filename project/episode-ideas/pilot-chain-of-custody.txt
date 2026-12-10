@@ -1,0 +1,168 @@
+﻿STARGATE: HORIZON
+Pilot — “Chain of Custody” — Episode Development Form
+Use this form before outlining or drafting any episode. The form is designed to make the episode’s technology, crime, character pressure, and lasting consequences cohere before pages are written.
+Working Rules
+[x] Start with a concrete technology from Stargate SG-1, Stargate: Atlantis, or Stargate Universe.
+[x] Treat the public-world technology as human-made. Its alien ancestry must be indirect, incomplete, and plausibly obscured by Drift.
+[x] Build a solvable OATC case before using mythology as an answer.
+[x] Let the episode create an Asimov-style “what if?”: technology exposes a human or institutional struggle.
+[x] Do not script until the Pre-Draft Gate at the end is complete.
+A. Episode Identity
+Working title: “Chain of Custody”
+Episode number / season: Season One, Episode One (Pilot)
+Case type (theft, murder, sabotage, fraud, smuggling, etc.): Advanced-technology theft; fatal industrial accident; corporate-security breach.
+One-sentence episode logline: After a deadly attempt to steal an obsolete Asteria Energy architecture, OATC discovers that the suspects were chasing not a battery, but the missing scientific explanation behind it.
+
+
+One-sentence “what if?” premise: If ordinary people can reconstruct the outline of a transformative technology from harmless fragments, then secrecy becomes a problem of missing context rather than stolen files.
+B. Stargate Source Technology
+Source franchise: [x] SG-1   [ ] Atlantis   [ ] Universe
+Specific canonical technology / artifact / scientific principle: Naquadah-based power systems and the broader reverse-engineering culture surrounding alien energy technology.
+Canonical use and limits: Naquadah reactors are compact, high-output classified power sources; they are dangerous, specialized, and cannot be treated as a consumer-energy solution.
+
+
+Why this source technology is useful for Horizon rather than a direct Stargate adventure: It lets the pilot examine the civilian shadow of Stargate engineering without making a naquadah reactor itself the public object of the week.
+
+
+Continuity guardrails — what must remain true to franchise lore? Earth has reverse-engineered alien systems, but naquadah, Stargates, and their operational context remain classified and scarce.
+
+
+What must NOT become public, reproducible, or casually available? Naquadah reactor design, alien power theory, and any direct explanation of the technology’s nonhuman ancestry.
+
+
+C. Human Re-Engineering Path
+What narrow problem does humanity try to solve with a partial insight from this technology? Store and deliver unusually high energy density safely enough for resilient grids and advanced industrial systems.
+What could human engineers realistically understand, reproduce, or approximate? High-density storage architecture, layered containment, power-management algorithms, and unusual material tolerances.
+
+
+What remains beyond human capability or remains classified? The original energy source, its full theoretical basis, and the engineering principles that make it intrinsically safe at extreme scale.
+
+
+Who in the hidden ecosystem knows relevant context? (Do not make this person a deliberate leaker unless the story requires it.) Harold Morgan, plus scattered former classified engineers and NASA-lab contacts; none is a deliberate leaker.
+How does the insight travel through Drift? [x] mentoring  [x] consulting  [x] university partnership  [x] conference / publication  [x] former colleague  [ ] other: No single transfer is sufficient.
+What false assumption does the public-world field make because it lacks the original context? That AE-9 is a complete, self-contained human breakthrough whose operational behavior can be inferred from public engineering alone.
+
+
+D. Public Descendant Technology
+Public-facing name: Asteria Energy AE-9 architecture.
+Plain-language description: An obsolete but technically important high-density energy-storage module used in advanced grid and industrial applications.
+
+
+Who developed it publicly? (Researchers/engineers/scientists who do not know the alien source.) Asteria’s civilian engineering teams, university collaborators, and former interns.
+How did slow diffusion make the breakthrough plausible? Decades of compartmentalized research, consultants like Harold, and public-facing research questions carried partial conceptual shortcuts into civilian work.
+
+
+Everyday benefit / industry transformed: Grid resilience, industrial energy management, disaster recovery, and high-demand infrastructure.
+Public explanation for why it exists now: Asteria credits advanced materials, federal energy research, and iterative private-sector engineering.
+Visible limitation, cost, regulation, or adoption barrier: Proprietary manufacturing, high cost, strict handling protocols, and restricted deployment.
+Danger created by incomplete understanding: A technically capable outsider can reproduce the access method while missing the safety principle that prevents a catastrophic release.
+E. The Asimov Question
+What human struggle does this technology sharpen? [ ] inequality  [ ] grief  [x] ambition  [ ] privacy  [x] trust  [x] public safety  [x] power  [ ] identity  [x] institutional legitimacy  [ ] other: Scientific curiosity turned into entitlement.
+What does this technology make possible that people are not socially ready to handle? The ability to infer that a strategically important technology has a missing theory—and to treat that gap as an invitation to break in.
+
+
+Which reasonable people disagree, and why are both positions understandable? Asteria and security officials protect dangerous systems; public researchers and Ethan believe unexplained discontinuities make science less trustworthy and innovation less accountable.
+
+
+What is the episode arguing or asking — not answering — about humanity’s inheritance? When a civilization gives people the benefits of an inherited future but not its history, who owns the right to ask for the missing explanation?
+
+
+F. Crime Design
+The crime, stated plainly: Ethan Park, Rachel Kim, and Ben Alvarez infiltrate an Asteria facility to steal the AE-9 architecture; their extraction rig fails, killing Rachel, Ben, and two employees while Ethan escapes.
+
+
+Why is this crime plausible in the public world? The suspects combine a former internship, legitimate industry collaboration, public specifications, and ordinary contractor knowledge—none of which alone is a classified breach.
+
+
+Why does the descendant technology matter to the crime? AE-9 is the oldest reproducible architecture with an implausible energy-density jump, making it the target of their search for the missing theory.
+Why can conventional law enforcement not solve it alone? The motive looks like theft or espionage, but the target, failure pattern, and lack of a buyer require technical and institutional context.
+Why can OATC solve it? Assign the needed contribution:
+Marcus — people / field logic: Recognizes a suspect may have vanished from the collaboration ecosystem; asks who did not return after the blast.
+Maya — money / incentives / institutions: Finds no buyer, payoff, foreign handler, or transfer plan; Rachel’s failing startup creates a plausible but incomplete financial motive.
+Elena — science / assumptions / technical truth: Determines the extraction method reflects research obsession and a fatal misunderstanding of AE-9’s operating assumptions.
+Jamal — information / networks / public traces: Cross-references Asteria interns, university collaborators, badge records, academic activity, transit, and network traces to identify Ethan as missing.
+Whitaker — authority / pressure / resources: Secures the interagency access and Asteria cooperation needed to keep the case from becoming a corporate cover-up.
+Barrett — history / context only (not the solution): Offers the historical context only after the team has earned the connection; he does not solve the case.
+Perpetrator Map
+Primary perpetrator: Ethan Park, Energy Systems PhD candidate and former Asteria intern.
+Surface motive: Steal valuable energy technology; help a failing startup.
+Actual motive: Recover the missing explanation behind AE-9 and prove that public science is being denied a foundational theory.
+Opportunity: Legitimate exposure to Asteria’s collaboration ecosystem, augmented by Rachel’s industry knowledge and Ben’s controls expertise.
+What the perpetrator knows: AE-9 made an implausibly large jump, and the public record omits a critical principle.
+What the perpetrator thinks they know but is wrong about: That the architecture is fully reproducible and that its safety behavior can be deduced from public data.
+Accomplices / coalition: Rachel Kim, struggling startup founder; Ben Alvarez, electrical/industrial-controls engineer.
+Why each participant joined (use distinct motives): Ethan wants the truth; Rachel wants survival and proof for her company; Ben wants the hard technical challenge and trusts Rachel.
+
+
+Evidence and Fair-Play Mystery
+Opening evidence / cold-open incident: An Asteria facility is breached; the extraction attempt triggers an energy release that kills four people and leaves one intruder missing.
+What does the audience initially believe happened? A sophisticated theft or espionage attempt against a critical-energy company.
+What does OATC initially believe happened? Corporate theft with possible financial or foreign-intelligence backing.
+Clue #1 (visible early, misread at first): The blast pattern points to equipment failure and incorrect assumptions, not a planted bomb.
+Clue #2 (financial or institutional): Rachel’s startup is under funding pressure, but there is no buyer or monetization plan.
+Clue #3 (human/network): Ethan is the missing former collaborator rather than a confirmed casualty.
+Clue #4 (technical): The target is AE-9, not the newest or most valuable product, because it is the oldest architecture likely to expose a missing principle.
+False lead that is plausible but not dishonest: A rival energy firm appears positioned to benefit from Asteria’s disruption.
+How the case turns from investigation to pursuit: The team realizes Ethan survived and is not looking for a buyer—he is pursuing a reproducible explanation and may target related archives or labs.
+How the team proves the truth rather than merely suspects it: Jamal’s traces, Ethan’s research trail, the failed rig, and Elena’s reconstruction establish his intent and method.
+G. Narrative Consequences
+What does this episode require the Lore to answer?
+Question(s) this episode needs answered before scripting: What AE-9 can plausibly do; what records Ethan accessed; how Asteria’s security and archive practices work; and where the pilot ends Ethan’s immediate flight.
+
+
+Answer(s) locked for this episode: No mole or single leak is required. AE-9 descends indirectly from classified energy research, and the crime is a failed effort to steal an explanation.
+
+
+Answer(s) deliberately deferred / kept unknown: The full chain from alien technology to Asteria; the scale of Prometheus; and the deeper mechanism of Accelerated Drift.
+
+
+What does this episode require the Show to answer?
+Character relationship or team dynamic advanced: The OATC team establishes its complementary investigative rhythm; Barrett learns to offer context without commandeering the case.
+What does the audience learn about present-day Earth? Advanced energy, laboratories, and contractor ecosystems now feel plausible in public life, but their history is incomplete.
+What does the audience learn about OATC’s operating world? It is a new FBI division handling crimes where science, corporations, and national security overlap.
+What question should pull viewers into the next episode? If nobody leaked a secret, how many other breakthroughs are already spreading through ordinary professional networks?
+What are the consequences for the show?
+Immediate character consequence: The team earns its first case closure and realizes its remit is larger and stranger than a specialty theft unit.
+New recurring contact, institution, or pressure point: Asteria Energy and its guarded research culture.
+New Season One clue, complication, or ideological tension: People can assemble dangerous truths from individually harmless fragments; the unseen movement is a banner, not a command center.
+Does the case touch Drift, Prometheus, Carter’s legacy, HWC, IOC, or Reynolds? How much is visible now? Drift is the hidden mechanism. Prometheus is not named. Carter, HWC, IOC, and Reynolds remain background pressure rather than explanatory answers.
+
+
+What are the consequences for the lore?
+New public technology or societal condition established: Asteria Cells and comparable advanced human-made energy-storage architectures exist, but are nowhere near ZPM capability.
+New rule, limit, or precedent added to the world bible: No single leak or mastermind is necessary; civilian institutions can reconstruct a dangerous partial picture through Drift.
+Does this create a future continuity obligation? Yes: Asteria, AE-9, Ethan’s continued obsession, and the distinction between public descendants and their classified ancestry must remain consistent.
+What must future writers remember because of this episode? The technology is human-made and credible; the hidden Stargate history is the context, not a convenient weekly solution.
+
+
+H. Episode Architecture
+Cold open: An Asteria Energy facility is infiltrated; a desperate extraction attempt ends in a lethal energy release.
+Act One turn: OATC learns the target was obsolete AE-9, and one intruder survived.
+Act Two turn: The team finds no buyer or foreign handler; the apparent theft begins to look like a hunt for a missing theory.
+Act Three turn: Elena identifies the false operating assumption, while Jamal ties the missing suspect to the collaboration network.
+Act Four turn: Ethan is located and stopped before he can pursue a related archive or research target; the team proves the attack was a catastrophic act of curiosity, not ordinary espionage.
+Resolution: Ethan is taken into custody; the deaths are traced to his team’s incomplete model of AE-9; Asteria contains the immediate breach.
+Final tag — case closure plus one earned larger implication: Barrett recognizes the pattern as a consequence of accumulated partial knowledge, while the team sees that the public world has begun asking the right questions.
+Team moment (why the audience enjoys returning to these people): The team compares distinct clues, challenges one another’s assumptions, and earns the solution together rather than receiving it from a legacy figure.
+Stargate consequence moment (one concrete effect of the hidden history): AE-9’s anomalous design is a civilian descendant of decades of alien-adjacent power research.
+Mystery moment (one question preserved, not over-explained): What original insight made AE-9 possible, and how many people have already sensed the same discontinuity?
+I. Pre-Draft Gate
+[x] The source technology is concrete, lore-consistent, and not used as a magic solution.
+[x] The descendant technology is human-made, plausible, and shaped by Drift rather than direct public alien disclosure.
+[x] The crime makes practical sense: motive, means, opportunity, evidence, and solution are all defined.
+[x] The perpetrator’s knowledge is bounded; nobody knows more than they reasonably could.
+[x] OATC solves the case through distinct team contributions.
+[x] The audience can follow the mystery without receiving a lore lecture.
+[x] The episode advances the series narrative through a consequence, not a random mythology reference.
+[x] Harold, Carter, HWC, the IOC, Prometheus, and legacy figures appear only if they earn their relevance.
+[x] The case creates an Asimov-style human question, not merely a gadget plot.
+[x] Lore additions and future continuity obligations have been recorded in the world bible.
+J. Approval / Next Step
+Status: [ ] Premise only   [x] Crime locked   [x] Lore cleared   [x] Ready to outline   [ ] Ready to draft
+Open questions to resolve before writing pages: Exact AE-9 operating details; precise final pursuit location; how much Asteria cooperation the pilot needs onscreen.
+
+
+Showrunner decision / notes: Pilot must foreground the crime and team. The Stargate connection arrives as earned context, never as an explanation that replaces investigation.
+
+
+World bible update required? [x] No — the pilot entries already established in the world bible supply the needed continuity.

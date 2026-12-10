@@ -1,0 +1,589 @@
+﻿STARGATE: HORIZON
+World Bible — v4.0
+Status: Canonical working reference for development and future episode drafting.
+Timeline: Approximately twenty years after the events of Stargate Universe. (The series is not a reboot, remake, or retcon, but a continuation of the Stargate franchise, occurring in the present day.) Format: One-hour broadcast-style procedural: roughly 40–45 minutes of story, with a complete technology-related crime each episode and a gradual serialized mystery.
+
+
+________________
+
+
+1. Series Premise
+Humanity has quietly become an interstellar civilization, but the Stargate remains classified.
+
+
+The public does not know that alien civilizations exist; that Earth fields starships; that off-world colonies and trade networks operate beyond public oversight; or that human science inherited insights from the Goa'uld, the Ancients, the Asgard, and other worlds.
+
+
+It does know that the world has changed. Energy is cheaper and denser. Medicine is advancing too quickly. Materials, computing, aircraft, and manufacturing have made leaps that appear explainable one at a time, but strange in aggregate.
+
+
+When the FBI's new Office of Advanced Technology Crimes investigates a wave of unusual thefts, sabotage, fraud, and violence surrounding emerging technology, its team begins to uncover the domestic consequences of thirty years of secrecy.
+
+
+The central question is not whether humanity will eventually learn the truth. It is:
+
+
+Who owns humanity's inheritance?
+
+
+________________
+
+
+2. Series Promise
+Every episode delivers two things:
+
+
+1. A complete case. OATC investigates and resolves a specific technology-related crime.
+2. A Stargate consequence. The case reveals one further way that the hidden Stargate era reshaped modern Earth.
+* The planning for each episode should start with a concrete technology from Stargate SG-1, Stargate: Atlantis, or Stargate: Universe.
+* It should then ask about how that technology could have been re-engineered from a human perspective.
+* It should then come up with "descendent" technologies that could plausibly exist from slow diffusion/drift into the public world. These descendent technologies should be invented by researchers/engineers/scientists who do not know the original alien source, but unknowingly have access to people who do.
+* The case should then be derived from a plausible and convincing crime involving that descendent technology. The crime should be solvable by the OATC team, but not obvious to the audience at first.
+* The crime should give the show opportunities to drive the series narrative forward. This is very Asimov-style science fiction (“what if” scenarios with technology highlight human struggles) even if we aren’t dealing with robots and space travel.
+
+
+The weekly question is: What is the crime?
+The series question is: What happened to Earth?
+
+
+The audience returns for the team first, the case second, and then larger history beneath both.
+
+
+________________
+
+
+3. Core Themes
+Knowledge cannot be contained forever
+The Stargate Program successfully concealed the largest secret in human history. It cannot permanently conceal the effects of the knowledge acquired in service of that secret.
+Institutions versus information
+Institutions classify, regulate, compartmentalize, and manage. Information still moves through mentorship, collaboration, memory, intuition, and ordinary human relationships.
+Good people can disagree
+Homeworld Command is not secretly evil. Prometheus is not uniformly wrong. The conflict is primarily philosophical: how should a civilization responsibly inherit knowledge it did not earn alone?
+The future is already here
+The series is not about a sudden alien-tech revolution. It is about realizing that the revolution has been quietly underway for years.
+Curiosity has consequences
+The danger is not merely greed or foreign espionage. Intelligent people can do enormous harm while pursuing a question they believe deserves an answer.
+
+
+________________
+
+
+4. The Three Laws
+1. Most leaks are Drift. Most unusual knowledge transfer is organic, not a conspiracy.
+2. Prometheus is a movement, not an organization. It has no leader, headquarters, membership roll, or single command structure.
+3. Homeworld Command is not the villain. Individuals, policies, and institutional failures may be wrong; the organization itself exists for understandable reasons.
+
+
+________________
+
+
+5. Historical Timeline
+1998–2013: Harold Morgan's classified career
+Dr. Harold Morgan serves in the Area 51/SGC scientific ecosystem for fifteen years. He is not a Carter-, McKay-, Lee-, or Zelenka-level public figure within the classified world. He is a senior power-systems engineer and systems thinker: the person other specialists call when an apparently impossible problem has stalled.
+
+
+He retires normally in 2013. He is neither expelled, radicalized, nor a whistleblower.
+2010–2011: Barrett's cutoff
+During the Stargate Universe era, Malcolm Barrett leaves Stargate-adjacent work for advancement within the FBI. He knows the Destiny expedition occurred and that its crew was stranded beyond known space. He does not know Destiny's eventual fate, and neither does the audience through him.
+
+
+Barrett's last meaningful Stargate exposure is this era. In the following two decades, his FBI career is conventional: counterintelligence, organized crime, national-security investigations, leadership.
+2005–2013: The Hayes Settlement
+
+
+Henry Hayes is elected in 2004 and re-elected in 2008, serving until January 20, 2013. His two terms stabilize the Stargate-era executive after the Kinsey crisis. Hayes preserves secrecy, wins the remaining wars, and ensures that his successor is properly read into the hidden world before taking office. He leaves behind a durable but increasingly expansive system: Homeworld Command, the IOC, classified research networks, fleets, colonies, and a civilian-industrial ecosystem too large to be managed as a collection of wartime exceptions.
+
+
+2011–2016: The Carter Consensus and the Insider Administration
+
+
+After retiring as a Brigadier General and former commander of Stargate Command, Samantha Carter writes a classified policy paper that becomes highly influential among governments and institutions aware of Stargate reality. Its working thesis: Disclosure is a binary event. Progress is a continuous process.
+
+
+Hayes's successor is a Stargate-aware insider: cautious, establishment-oriented, and committed to consolidating the postwar secret state rather than exposing or dramatically accelerating it. The administration strengthens Homeworld Command, manages the growing IOC, and tolerates controlled, natural knowledge transfer. This philosophy becomes known later as Diffusionism: humanity can inherit useful knowledge without receiving the full context of alien contact, the Stargate, or interstellar politics.
+
+
+2013–2018: Early Prometheus and accelerating Drift
+
+
+The hidden world grows beyond the old SGC model. Colonies, fleets, research programs, contractors, and logistics networks multiply; thousands more people carry fragments of classified context into ordinary careers. Figures like Harold Morgan become increasingly common—not because they leak secrets, but because they know things and other people ask them questions.
+
+
+The first people later described as Prometheus-aligned begin to emerge: scientists, engineers, former personnel, open-science activists, and other idealists who independently conclude that secrecy has lasted too long. Their actions are small, decentralized, and largely benign. Drift is not a conspiracy or a release program. It moves through mentorship, intuition, professional networks, and ordinary human interaction.
+
+
+2016 Election: The rise of Nate Calder
+
+
+Nathaniel “Nate” Calder is elected on the public promise: Build What Comes Next.
+
+
+Calder is a builder-populist, not a demagogue or disclosureist. A former CEO in civilian energy infrastructure and advanced power systems, he made his reputation commercializing exotic federal research into resilient microgrids, grid-scale storage, aerospace power systems, and industrial power-management platforms. His company worked with the Department of Defense and Asteria-adjacent programs on compartmentalized technology streams ultimately descended from Stargate research.
+
+
+Under Hayes, Calder served on a low-profile Department of Energy advisory board on next-generation energy resilience. He is partially read in—aware that the federal science ecosystem is drawing on sources beyond ordinary terrestrial research—but he does not know the full Stargate, Atlantis, Homeworld Command, or interstellar-diplomatic picture until his transition.
+
+
+He is tolerated by insiders because he has kept classified technology secure, understands compartmentalization, is not reckless, and is more willing than Hayes or his successor to defend American strategic advantage against IOC pressure. His private governing maxim is: “We can give the people the future without telling them where it came from.”
+
+
+2017–2020: The Calder acceleration
+
+
+Calder does not create Drift. He turns controlled acceleration into policy.
+
+
+His administration organizes the United States Space Force as both a real public military-space institution and a more coherent administrative shell for Stargate-adjacent defense, procurement, infrastructure, and personnel pipelines. Publicly it is about orbital defense, satellites, launches, deep-space tracking, and commercial-space growth. Most USSF personnel never learn what they are helping to support.
+
+
+Calder appoints Carter to lead the NASA National Laboratory Initiative through NASA, the DoD, the USAF/USSF, universities, and national laboratories. The initiative deliberately introduces carefully compartmentalized advanced concepts into civilian science without disclosing their alien origins. It produces genuine public breakthroughs in energy, materials, medicine, computation, aerospace, and infrastructure. Carter becomes a recognizable modernization leader, though not a household celebrity.
+
+
+2020: The pandemic miracle and Calder's second term
+
+
+A COVID-like global pandemic destabilizes the world. Homeworld Command quietly assists the civilian response with alien-derived insights into modeling, treatment, manufacturing, materials, and logistics. Major treatments and cures reach the market roughly six weeks to two months before the election.
+
+
+The rapid response saves lives and helps Calder win a second term. To supporters, it vindicates Build What Comes Next. To critics, it leaves questions that accumulate over time: why some firms received early access; why liability rules and normal procedures were bypassed; why agencies seemed to know which platforms would work; and why emergency scientific authority outlasted the emergency.
+
+
+2021–2024: The techlash
+
+
+Calder's advances are real, but they arrive faster than society can govern them. High-profile safety failures, opaque technologies, and unusually favorable federal access for energy firms, AI laboratories, aerospace contractors, national-lab partners, and Space Force procurement networks turn his business background into a liability.
+
+
+No single scandal reveals the Stargate. In aggregate, they create a public sense that industry and regulators are deploying technologies they do not fully understand. The public does not know about alien-derived science or Drift, but correctly senses that official explanations are incomplete.
+
+
+By 2024, the defining opposition line turns Calder's slogan against him: “They built what came next. They forgot to ask what came after.” The critique is not anti-progress. It is anti-hubris: progress without accountability, innovation without consent, emergency authority without trust, and public benefits routed through private winners.
+
+
+2024: The Guardrails Backlash
+
+
+The 2024 election swings away from Calder's acceleration agenda toward a security-oriented, defense-industrial, institutionally aligned administration. Voters choose oversight, safety, trust, resilience, and limits on corporate power; they are not voting on the Stargate, which remains secret.
+
+
+Inside the classified world, the same mandate is understood as permission to reassert control. Containmentists gain influence, the intelligence community becomes more central, and legacy officials with institutional memory return to prominence. This is the political environment in which Albert Reynolds rises to Director of National Intelligence and later presses for the Office of Advanced Technology Crimes.
+
+
+2020–Present: The end of slow diffusion
+
+
+The labs, the pandemic, and the Calder administration did not create Accelerated Drift. They revealed that Drift had already become a self-reinforcing social process.
+
+
+Carter's greatest public success becomes the coroner's report on her philosophy: the labs proved that knowledge could be guided and produce enormous good, but also that it could no longer be returned to a slow, manageable rate. Prometheus grows larger, more decentralized, and more radical. Advanced-technology crimes rise noticeably by the mid-2020s. HWC, the IOC, national governments, and intelligence services disagree about whether the problem is too much diffusion, too little diffusion, or the pretense that the process can still be controlled.
+
+
+________________
+
+
+6. Institutions
+Homeworld Command (HWC)
+HWC is the primary hidden interstellar authority for Earth. It supersedes the SGC on strategic matters and manages:
+
+
+* starship fleets and military space operations;
+* colonies and off-world logistics;
+* diplomacy and interstellar trade;
+* intelligence and strategic planning;
+* long-range exploration and planetary infrastructure.
+
+
+HWC is enormous, bureaucratic, and mostly unseen. Most personnel never travel through the Stargate and most never leave Earth. It is the hidden backbone of humanity's interstellar civilization.
+Stargate Command (SGC)
+The SGC still exists and remains emotionally and operationally central to the franchise. It is responsible for:
+
+
+* gate operations and security;
+* military-led exploratory teams;
+* rapid-response missions through the gate;
+* tactical deployments and gate-connected military operations.
+
+
+The old Stargate show is still happening offscreen: SG teams continue to explore, negotiate, and respond to threats. The SGC is no longer the sole center of humanity's interstellar life.
+
+
+The SGC remains part of the U.S. military and is organized under the United States Space Force.
+United States Space Force (USSF)
+Publicly, the USSF handles orbital defense, satellites, launches, deep-space tracking, and strategic space operations. Its budget, facilities, and unusually senior command structure have long seemed excessive to some journalists and conspiracy communities.
+
+
+That public role is technically true. It is incomplete.
+
+
+Much of the personnel, procurement, infrastructure, and funding supporting hidden Stargate military activity is concealed within USSF programs. Most Space Force personnel do not know the full scope of what they support.
+International Oversight Committee (IOC)
+The IOC evolved from its Stargate-era form into a necessary political counterweight to American interstellar power. Member nations possess comparatively small fleets, colony interests, scientific programs, and diplomatic stakes.
+
+
+Its practical role is to ensure that HWC does not become an unaccountable American empire beyond Earth. American officials often find it obstructive; many other governments view it as indispensable.
+
+
+Barrett does not understand the full contemporary scope of the IOC.
+Office of the Director of National Intelligence (ODNI)
+The ODNI is one of the few non-HWC institutions able to observe broad intelligence patterns. It does not control HWC, nor should it.
+
+
+Albert Reynolds, a lesser-known legacy NID figure and former USAF/SGC officer who helped expose rogue NID elements, is now Director of National Intelligence. He understands how classified institutions fail when they cease to examine themselves.
+
+
+Reynolds does not oppose HWC in principle. He worries that it cannot impartially investigate a phenomenon arising partly inside its own ecosystem.
+Office of Advanced Technology Crimes (OATC)
+OATC is a recently created FBI division headquartered in Denver, Colorado. Its official remit includes:
+
+
+* advanced technology theft;
+* industrial espionage;
+* infrastructure sabotage;
+* emerging technology crime;
+* related national-security and fraud cases.
+
+
+Unofficially, Reynolds quietly pushed for OATC after observing a pattern of technology incidents that exceeded historical norms of Drift. He wanted an investigative unit outside HWC's direct chain of command.
+
+
+Knowledge of OATC's actual origin is compartmentalized:
+
+
+Knowledge level
+	People
+	Full
+	Albert Reynolds; FBI Director
+	Partial
+	Sarah Whitaker, OATC Division Director
+	None
+	Malcolm Barrett; OATC team; most of the FBI; HWC leadership
+	
+
+Barrett was selected because Reynolds trusts his judgment, his history with rogue NID cases, and his distance from modern HWC politics. Barrett does not know Reynolds arranged his placement.
+
+
+________________
+
+
+7. Drift
+Drift is an internal term used within classified circles for the gradual movement of protected knowledge into civilian society through ordinary human interaction.
+
+
+It includes:
+
+
+* consulting and mentorship;
+* teaching and collaboration;
+* exposure to unfamiliar problem-solving methods;
+* professionals changing jobs;
+* research partnerships, conferences, and informal networks;
+* intuition transfer: people who have seen impossible things ask different questions later.
+
+
+Drift does not require copied files, stolen artifacts, or deliberate leaks. A retired engineer may never disclose a classified fact, yet still transform a field by recognizing a false assumption others cannot see.
+
+
+Drift is not controlled by any institution. It is emergent.
+
+
+________________
+
+
+8. Political and Ideological Factions
+Diffusionists
+The dominant policy tradition, descended from Carter's approach. They believe that gradual, non-institutional knowledge transfer is inevitable and broadly beneficial, while direct disclosure remains dangerous.
+Containmentists
+Security-oriented officials who believe the research-campus expansion and pandemic intervention allowed too much information to escape too quickly. They favor tighter controls and a return to stronger compartmentalization.
+Disclosureists
+Descendants of arguments associated with Daniel Jackson: the public deserves the truth; secrecy is increasingly unsustainable; a planned disclosure is better than one imposed by crisis.
+
+
+Daniel is a philosophical touchstone, not an active daily participant in this series. The historical Carter/Daniel debate is approximately fifteen years old by the present and should not dominate ordinary stories.
+Prometheus
+Prometheus is a decentralized political and cultural movement, not a secret society. Its members and self-identifying actors include idealists, scientists, engineers, activists, whistleblowers, disaffected former personnel, conspiracy communities, opportunists, former rogue-NID figures, and extremists.
+
+
+Shared belief:
+
+
+Humanity deserves access to its inheritance.
+
+
+Prometheus has no founder, no central authority, and no uniform morality. Some actors improve public science. Some leak dangerous tools. Some weaponize the banner for their own ends. The name must not be made explicit until the Season One finale.
+
+
+________________
+
+
+9. State of the Wider Stargate Setting
+Humanity
+Humanity is a meaningful regional interstellar power: capable, expanding, and still vulnerable. This is not a utopia and not a Federation-level society.
+
+
+Earth operates multiple fleets, colonies, orbital assets, and trade relationships. Off-world population remains small relative to Earth, keeping public secrecy plausible.
+Atlantis
+Atlantis has returned to Pegasus. It remains legendary, distant, and not a convenient answer to Earth-side stories.
+Destiny
+Destiny's fate is intentionally unresolved. Barrett knows only the high-level facts from the era in which he left Stargate-adjacent work. Characters do not discuss Destiny unless a future story genuinely requires it.
+Goa'uld, Lucian Alliance, Jaffa
+The Goa'uld are no longer a major political force, though isolated Goa'uld, cults, artifacts, and legacy threats may remain.
+
+
+The Lucian Alliance survives only as fragmented criminal and smuggling remnants, not as a peer power capable of threatening Earth at its former scale.
+
+
+The Free Jaffa Nation persists in varied and sometimes fragmented political forms; Jaffa remain potential allies, diplomats, adversaries, or independent actors depending on the story.
+
+
+________________
+
+
+10. Civilian Technology Ladder
+Publicly known and plausible to civilians
+These technologies should feel advanced but recognizable—roughly a decade or two ahead of contemporary expectations, never full Star Trek.
+
+
+* Naquadah: publicly discovered and industrially synthesized; regarded as a breakthrough high-energy material. Its extraterrestrial origin remains classified.
+* Energy Storage: advanced human-made power-storage architectures, indirectly descended from Ancient-inspired research. Asteria Energy's Asteria Cells are an example of this. They are nowhere near ZPM capability.
+* Artificial intelligence: accelerated transformer-era and AI-assisted scientific discovery, with some foundational conceptual shortcuts tracing indirectly to Drift.
+* Medicine: personalized cancer therapies, organ-growth technologies, advanced prosthetics, precision delivery, and better outcomes—not miracle healing devices.
+* Materials: room-temperature superconductors, smart materials, high-performance composites, advanced manufacturing.
+* Transport: practical hypersonic passenger travel, better aerospace propulsion, and highly efficient logistics—not casual antigravity or teleportation.
+* Infrastructure: cheaper clean power, microgrids, enhanced desalination, improved agriculture, and more resilient climate systems.
+Restricted or classified
+The public still cannot access or understand:
+
+
+* Stargates and gate addresses (including wormhole technology in general);
+* starships, hyperspace drives, and interstellar fleet logistics;
+* Asgard transporters and core systems;
+* ZPMs, Ancient databases, and shield technology;
+* advanced energy weapons and military Goa'uld systems;
+* Replicator technology;
+* the extraterrestrial origins of naquadah, trinium, and other materials.
+
+
+Technology rule: Human public devices should look human-built. Alien knowledge supplies conceptual shortcuts and deep background, not off-the-shelf magical artifacts.
+
+
+________________
+
+
+Orbital Transport System (OTS) — Classified Asgard Beaming Constellation
+The OTS is a classified military-operated orbital transportation network built from Asgard beaming technology. Its development broadly parallels GPS/NAVSTAR: military research and program consolidation, experimental satellites, phased operational capability, successive hardware blocks, and eventual debate over civilian access. Unlike GPS, it actively transports matter and has finite energy, throughput, buffering, and targeting capacity.
+
+
+Technical premise: Asgard transporters canonically support remote pickup and delivery and matter-pattern buffering. Satellite-to-satellite store-and-forward transport without intermediate rematerialization is a Horizons engineering extrapolation, not an established on-screen capability. Research must solve compatible matter-pattern formats, buffer integrity, relay handoffs, routing, and fault recovery. Whether relays stream patterns or require complete buffering remains unresolved.
+
+
+Provisional chronology:
+2007–2012: Asgard inheritance enables classified shipboard transporter and buffer research and terrestrial prototypes.
+2013–2015: Military efforts consolidate into a joint orbital transport program; relay handoffs and miniaturization are demonstrated.
+2016: First experimental orbital relay launches.
+2018–2020: Classified military trials, with tightly controlled contractor participation.
+2021: Initial military operational capability at selected secure locations.
+2024: Full military operational capability during Calder's acceleration policies; capacity and redundancy continue to improve.
+Late 2020s onward: Potential limited freight, disaster-response, and eventually passenger access, contingent on security and safety certification. Public commercial teleportation is not established in the series present.
+
+
+Governance and deployment: Homeworld Command and the defense establishment control the program initially; Space Force assumes substantial orbital operations as the constellation matures. Authorized endpoints, mass and throughput limits, quotas, and geographic restrictions govern access. Insertion and extraction capabilities raise sovereignty, intelligence, and civil-liberties concerns. Block I satellites are experimental and low-capacity; Block II improves reliability, channel count, and redundant buffers; a possible Block III supports broader logistics. Satellite count, orbital shells, power sources, buffer lifetimes, and capacity remain open design questions.
+
+
+Continuity guardrails: Stargate, Asgard origins, and the OTS's true function remain classified. Ordinary civilian passenger teleportation is unavailable; future civilian-access debates must not imply disclosure or contradict the Civilian Technology Ladder. The network offers story material in military mobility, logistics, disaster response, and concentrated state power.
+11. Principal Ensemble
+Special Agent Marcus Reed — primary viewer surrogate
+Former military intelligence; senior OATC investigator.
+
+
+* Method: Follow the people.
+* Strengths: Human intelligence, field work, relationship mapping, practical questions.
+* Blind spot: Assumes every serious problem has a hierarchy or person in charge.
+* Series function: The main newcomer viewpoint. Marcus asks the natural, non-stupid questions when the team encounters Carter, HWC, the IOC, or other hidden history.
+* Texture: Brings coffee; dry military humor; competent but allowed to be wrong.
+Special Agent Maya Chen
+Former financial-crimes and SEC/FBI task-force specialist; senior OATC investigator.
+
+
+* Method: Follow the money.
+* Strengths: Incentives, corporate structures, fraud, financial analysis, interrogation.
+* Blind spot: Assumes ideology usually conceals money or personal gain.
+* Series function: Protects the procedural engine. When everyone is intrigued by lore, Maya asks how it solves the actual case.
+* Voice: Dry, skeptical, sharp. A professional cynic who knows some liars accidentally tell the truth.
+Dr. Elena Reyes
+Civilian physicist and OATC scientific adviser.
+
+
+* Method: Follow the science.
+* Strengths: Technical reasoning, experimental analysis, seeing assumptions, intellectual curiosity.
+* Blind spot: Can underestimate institutions, incentives, and politics.
+* Series function: Encounters evidence that modern science has hidden ancestry. She is interested in Harold because she recognizes his way of thinking, not because she idealizes him.
+* Voice: Direct, absorbed, occasionally oblivious to ordinary social rhythms; never merely an exposition machine.
+Special Agent Jamal Pierce
+Cybercrime and open-source intelligence specialist; youngest core team member.
+
+
+* Method: Follow the information.
+* Strengths: OSINT, online communities, data correlation, public sentiment, digital trails.
+* Blind spot: Can mistake visibility for truth and initially gives decentralized communities too much credit.
+* Series function: Finds patterns in networks rather than delivering magical computer answers.
+* Texture: Amateur astronomer; online but not defined by being online.
+Sarah Whitaker
+Director of OATC; career FBI executive.
+
+
+* Role: Builder and protector of the new division.
+* Strengths: Institutional navigation, resources, political judgment, decisive leadership.
+* Blind spot: Does not know the full reason OATC exists and must make choices with incomplete information.
+* Series function: Applies pressure from the FBI, DOJ, and Washington without becoming a mere assignment machine.
+Malcolm Barrett
+SGCommand link: https://stargate.fandom.com/wiki/Malcolm_Barrett 
+Assistant Director, OATC; recurring/supporting bridge to the original franchise.
+
+
+* Background: Former NID investigator who later built a long conventional FBI career.
+* Method: Follow the history and recognize which threads matter.
+* Strengths: Context, interviews, interagency politics, judgment.
+* Blind spot: Relies on precedent and initially underestimates decentralized ideological movements.
+* Rule: Barrett is not the smartest person in every room and should not solve the team's cases. The team drives investigations; Barrett recognizes consequences and carries institutional memory.
+Albert Reynolds
+SGCommand link: https://stargate.fandom.com/wiki/Albert_Reynolds 
+Director of National Intelligence; former NID figure and architect of OATC. Writer reminder: Reynolds is a lesser-known but genuine legacy character—a recurring USAF colonel with Area 51, early NID, SG-team, and senior SGC experience. Horizon extrapolates that institutional history; write him as a seasoned, practical Stargate veteran, never as a newly invented intelligence czar or a lead-character substitute.
+
+
+* Motivation: He has noticed that the curve of advanced technology crime no longer resembles ordinary Drift. He does not know exactly why.
+* Rule: Reynolds is not a puppetmaster, villain, or secret Prometheus leader. He is an aging intelligence professional worried that no one understands the system anymore.
+Samantha Carter
+SGCommand Link: https://stargate.fandom.com/wiki/Samantha_Carter 
+Retired Brigadier General; former SGC commander; retired public leader of the NASA National Laboratory Initiative.
+
+
+* Legacy: Her policy thinking shaped Diffusionism; her public lab initiative accelerated real scientific progress.
+* Complication: The labs did not create Accelerated Drift. They demonstrated that slow diffusion had become impossible to restore.
+* Rule: Carter is not an ideology. Other people canonized, simplified, and sometimes misunderstood her practical problem-solving philosophy.
+* Use: Appear sparingly and with purpose. In early Season One, Carter is a historical presence before she is a person onscreen.
+
+
+________________
+
+
+12. Harold Morgan
+Harold is a thematic character and a proof of concept for Drift, not a hidden mastermind.
+
+
+* Served in the Area 51/SGC engineering world from 1998 to 2013.
+* Retired and spent the next decade-plus consulting widely across energy, aerospace, university, medical, and materials projects.
+* Did not intentionally leak documents, technologies, or classified facts.
+* Had a mental catalogue of analogies and assumptions no civilian colleague possessed after fifteen years around alien and post-alien engineering problems.
+* Rarely supplied answers. More often he asked apparently unrelated questions that helped a room discover it had been solving the wrong problem.
+* Was introduced to Asteria by an engineer coming from a NASA lab who said Harold had a gift for getting people unstuck.
+* His influence spread through recommendations, conversations, and professional networks. People kept passing his name around.
+
+
+Writing rule: Harold is evidence, not plot. He should advance the case or reveal the world. He is not secretly Prometheus, not the source of every breakthrough, and not the answer to the season mystery. Harold himself should probably only appear in the pilot, but he highlights an archetype of character representing “drift” and acting as a bridge between legacy Stargate and the current state of the world.
+
+
+________________
+
+
+13. Season One: Knowledge Boundaries and Arc
+What the audience should believe early
+Someone is stealing advanced technology.
+What the audience learns gradually
+Many incidents do not fit conventional profit, espionage, or terrorism motives. Some actors want technology because they believe knowledge has been withheld from humanity.
+Finale reveal
+The identifier Prometheus has existed for years across disparate, self-identifying actors. It is a banner and ideology, not a controllable organization.
+Season One non-reveals
+* Do not fully explain Destiny.
+* Do not make Carter, Daniel, HWC, or the IOC the answer to every case.
+* Do not reveal a single hidden office that controls all diffusion.
+* Do not present Prometheus as responsible for all leaks or crimes.
+* The team should not learn about the extent of the Stargate or other off-world programs
+
+
+________________
+
+
+14. Pilot Case: “Chain of Custody”
+Case premise
+An Asteria Energy facility is infiltrated. Three people attempt to steal the obsolete but technically important AE-9 architecture. Extraction fails; an energy release kills two intruders and two Asteria employees. One intruder survives and escapes.
+Criminals
+Ethan Park — survivor
+27-year-old Energy Systems PhD candidate. A former Asteria intern and legitimate university-industry collaborator. He notices an engineering discontinuity: AE-9 made an implausibly large energy-density jump relative to AE-8 and later systems.
+
+
+Ethan does not know about Harold, Drift, Prometheus, HWC, or alien technology. He believes there is a missing fundamental theory in the public literature. He wants the oldest reproducible architecture that might expose it.
+Dr. Rachel Kim — deceased
+Founder of a struggling energy startup and former academic researcher. She first doubts Ethan, then cannot explain the anomaly herself. Her company is under funding pressure. Her motive is survival and proof—not simple greed.
+
+
+Rachel contributes industry context: contractor ecosystems, archive practices, conference information, and how Asteria's facilities likely operate.
+Ben Alvarez — deceased
+Electrical/industrial-controls engineer and maker-space builder. He trusts Rachel and enjoys hard technical work. He builds the extraction rig from public specifications and reasonable engineering assumptions.
+Opportunity
+No mole, official leak, or espionage service is needed.
+
+
+* Ethan’s internship and university collaboration gave him legitimate exposure to Asteria’s research culture, publications, presentations, and scientific network.
+* Asteria’s normal partnerships with universities created a broad field of collaborators and former interns.
+* Rachel supplied general industry knowledge, not stolen secrets.
+* Ben made the tools required to access and extract the unit.
+* Together, they assembled a sufficiently accurate picture from many individually harmless pieces of information.
+
+
+The operation fails because the public technical record omitted exactly the principle Ben needed to handle AE-9 safely. The blast pattern should indicate equipment failure and incorrect assumptions—not a planted bomb.
+Evidence trail
+* Marcus: notices a suspect may have vanished from the collaboration ecosystem; asks who did not return after the explosion.
+* Jamal: cross-references Asteria internship rosters, university collaborators, badge records, academic activity, transit and network traces; identifies Ethan as missing rather than magically “finding” him.
+* Maya: finds no buyer, fence, foreign contact, payoff, or transfer plan; Rachel’s failing startup initially suggests a monetary motive, making Ethan’s lack of one stranger.
+* Elena: sees that the target and extraction method reflect research obsession and a dangerous misunderstanding of AE-9.
+* Barrett: provides historical context only after the team has earned the connection.
+Pilot lesson
+Nobody necessarily leaked a secret. Three intelligent people assembled enough public, professional, and collaborative information to break into one of the world's most important energy facilities.
+
+
+The theft is not primarily about taking a battery.
+
+
+It is an attempt to steal an explanation.
+
+
+________________
+
+
+15. Tone and Production Rules
+Tone
+The show is grounded, contemporary, and lightly haunted by buried institutional history. The tonal blend is investigation-forward with wonder, procedural urgency, ethical ambiguity, and the occasional dry Stargate humor.
+Visual identity
+* Harold / past: natural light, paper notebooks, plaques, worn badges, coffee stains, physical artifacts, institutional ghosts.
+* OATC / present: glass, screens, LED light, evidence tables, temporary federal infrastructure.
+* Asteria / near future: sophisticated but credible—a fusion of national lab, semiconductor fab, aerospace campus, and energy company; never a fantasy-tech set.
+Legacy-character rule
+Legacy characters are historical presences first and recurring guests second. Cameos must advance a case, character decision, or thematic conflict. Nostalgia alone is insufficient.
+Mystery rule
+Curiosity is not confusion. The audience may lack an answer, but it should always understand what the characters are trying to learn and why it matters.
+Dialogue rule
+Characters only know what they have seen, inferred responsibly, or been told. No character is permitted to make a season-long conclusion from a single case.
+
+
+________________
+
+
+16. Outstanding Intentional Unknowns
+These remain open until a story demands an answer:
+
+
+* Destiny’s fate and the fate of its crew.
+* The precise current disposition of the Atlantis expedition in Pegasus.
+* The exact number, location, and political structure of human colonies.
+* The long-term mechanism and timing of public disclosure.
+* The eventual consequences of Prometheus becoming visible as an idea.
+
+
+Leaving these unresolved is a feature. The series must earn answers through story rather than treating continuity as a checklist.
+
+
+________________
+
+
+17. One-Sentence Pitch
+In a world quietly transformed by the classified legacy of the Stargate Program, a new FBI team investigates crimes involving advanced technology—and uncovers the human consequences of knowledge that was never meant to spread.

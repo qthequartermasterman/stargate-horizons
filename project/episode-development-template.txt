@@ -1,0 +1,185 @@
+﻿STARGATE: HORIZON
+Episode Development Template — Prewriting / Pregaming Form
+Use this form before outlining or drafting any episode. The form is designed to make the episode’s technology, crime, character pressure, and lasting consequences cohere before pages are written.
+Working Rules
+[ ] Start with a concrete technology from Stargate SG-1, Stargate: Atlantis, or Stargate Universe.
+[ ] Treat the public-world technology as human-made. Its alien ancestry must be indirect, incomplete, and plausibly obscured by Drift.
+[ ] Build a solvable OATC case before using mythology as an answer.
+[ ] Let the episode create an Asimov-style “what if?”: technology exposes a human or institutional struggle.
+[ ] Do not script until the Pre-Draft Gate at the end is complete.
+A. Episode Identity
+Working title: ________________________________________________
+Episode number / season: ______________________________________
+Case type (theft, murder, sabotage, fraud, smuggling, etc.): ______________________________
+One-sentence episode logline: ________________________________________________
+________________________________________________________________________________
+One-sentence “what if?” premise: If ____________________________________________, then ____________________________________________.
+B. Stargate Source Technology
+Source franchise: [ ] SG-1   [ ] Atlantis   [ ] Universe
+Specific canonical technology / artifact / scientific principle: ______________________________
+Canonical use and limits: ________________________________________________
+________________________________________________________________________________
+Why this source technology is useful for Horizon rather than a direct Stargate adventure: ________________________________________________
+________________________________________________________________________________
+Continuity guardrails — what must remain true to franchise lore? ________________________________________________
+________________________________________________________________________________
+What must NOT become public, reproducible, or casually available? ________________________________________________
+________________________________________________________________________________
+C. Human Re-Engineering Path
+What narrow problem does humanity try to solve with a partial insight from this technology? ________________________________________________
+What could human engineers realistically understand, reproduce, or approximate? ________________________________________________
+________________________________________________________________________________
+What remains beyond human capability or remains classified? ________________________________________________
+________________________________________________________________________________
+Who in the hidden ecosystem knows relevant context? (Do not make this person a deliberate leaker unless the story requires it.) ________________________________________________
+How does the insight travel through Drift? [ ] mentoring  [ ] consulting  [ ] university partnership  [ ] conference / publication  [ ] former colleague  [ ] other: __________________
+What false assumption does the public-world field make because it lacks the original context? ________________________________________________
+________________________________________________________________________________
+D. Public Descendant Technology
+Public-facing name: ________________________________________________
+Plain-language description: ________________________________________________
+________________________________________________________________________________
+Who developed it publicly? (Researchers/engineers/scientists who do not know the alien source.) ________________________________________________
+How did slow diffusion make the breakthrough plausible? ________________________________________________
+________________________________________________________________________________
+Everyday benefit / industry transformed: ________________________________________________
+Public explanation for why it exists now: ________________________________________________
+Visible limitation, cost, regulation, or adoption barrier: ________________________________________________
+Danger created by incomplete understanding: ________________________________________________
+E. The Asimov Question
+What human struggle does this technology sharpen? [ ] inequality  [ ] grief  [ ] ambition  [ ] privacy  [ ] trust  [ ] public safety  [ ] power  [ ] identity  [ ] institutional legitimacy  [ ] other: __________________
+What does this technology make possible that people are not socially ready to handle? ________________________________________________
+________________________________________________________________________________
+Which reasonable people disagree, and why are both positions understandable? ________________________________________________
+________________________________________________________________________________
+What is the episode arguing or asking — not answering — about humanity’s inheritance? ________________________________________________
+________________________________________________________________________________
+F. Crime Design
+The crime, stated plainly: ________________________________________________
+________________________________________________________________________________
+Why is this crime plausible in the public world? ________________________________________________
+________________________________________________________________________________
+Why does the descendant technology matter to the crime? ________________________________________________
+Why can conventional law enforcement not solve it alone? ________________________________________________
+Why can OATC solve it? Assign the needed contribution:
+Marcus — people / field logic: ________________________________________________
+Maya — money / incentives / institutions: ________________________________________________
+Elena — science / assumptions / technical truth: ________________________________________________
+Jamal — information / networks / public traces: ________________________________________________
+Whitaker — authority / pressure / resources: ________________________________________________
+Barrett — history / context only (not the solution): ________________________________________________
+Perpetrator Map
+Primary perpetrator: ________________________________________________
+Surface motive: ________________________________________________
+Actual motive: ________________________________________________
+Opportunity: ________________________________________________
+What the perpetrator knows: ________________________________________________
+What the perpetrator thinks they know but is wrong about: ________________________________________________
+Accomplices / coalition: ________________________________________________
+Why each participant joined (use distinct motives): ________________________________________________
+________________________________________________________________________________
+Evidence and Fair-Play Mystery
+Opening evidence / cold-open incident: ________________________________________________
+What does the audience initially believe happened? ________________________________________________
+What does OATC initially believe happened? ________________________________________________
+Clue #1 (visible early, misread at first): ________________________________________________
+Clue #2 (financial or institutional): ________________________________________________
+Clue #3 (human/network): ________________________________________________
+Clue #4 (technical): ________________________________________________
+False lead that is plausible but not dishonest: ________________________________________________
+How the case turns from investigation to pursuit: ________________________________________________
+How the team proves the truth rather than merely suspects it: ________________________________________________
+G. Narrative Consequences
+What does this episode require the Lore to answer?
+Question(s) this episode needs answered before scripting: ________________________________________________
+________________________________________________________________________________
+Answer(s) locked for this episode: ________________________________________________
+________________________________________________________________________________
+Answer(s) deliberately deferred / kept unknown: ________________________________________________
+________________________________________________________________________________
+What does this episode require the Show to answer?
+Character relationship or team dynamic advanced: ________________________________________________
+What does the audience learn about present-day Earth? ________________________________________________
+What does the audience learn about OATC’s operating world? ________________________________________________
+What question should pull viewers into the next episode? ________________________________________________
+What are the consequences for the show?
+Immediate character consequence: ________________________________________________
+New recurring contact, institution, or pressure point: ________________________________________________
+New Season One clue, complication, or ideological tension: ________________________________________________
+Does the case touch Drift, Prometheus, Carter’s legacy, HWC, IOC, or Reynolds? How much is visible now? ________________________________________________
+________________________________________________________________________________
+What are the consequences for the lore?
+New public technology or societal condition established: ________________________________________________
+New rule, limit, or precedent added to the world bible: ________________________________________________
+Does this create a future continuity obligation? ________________________________________________
+What must future writers remember because of this episode? ________________________________________________
+________________________________________________________________________________
+H. Episode Architecture
+Flexible pacing guide — Plan toward about 44 minutes of story within the World Bible’s roughly 40–45-minute format. The ranges below are planning windows, not required durations; move beats between acts and rebalance for the case.
+Suggested windows: Teaser 3–4 min; Act One 7–8; Act Two 8–9; Act Three 8–9; Act Four 8–9; Act Five 7–8. Record the working estimate for each act: Teaser ____  Act One ____  Act Two ____  Act Three ____  Act Four ____  Act Five ____  Total ____.
+Use the 39 beats as a menu and causal spine, not a formula. Combine, reorder, or omit a beat when the story remains clear. Keep the crime and evidence in front; let Stargate consequences emerge only where the case earns them. Use Sections B–G for the full technology, crime, suspect, evidence, character, and continuity design; this sheet tracks when those elements enter and change.
+Knowledge and lore boundaries: Public characters do not know the Stargate, alien civilizations, Earth’s hidden starships, or off-world colonies. Public descendant technology is human-developed through indirect, partial Drift; its makers need not know the source. Keep every character’s knowledge limited to what they have seen, responsibly inferred, or been told. The OATC team does not know the full scope of the hidden world or the origin of OATC. Barrett’s Stargate-era knowledge is dated and limited; he does not know Destiny’s eventual fate. Do not name Prometheus before the Season One finale. Do not make HWC the villain, make one figure responsible for all Drift, or use Atlantis, Destiny, legacy figures, or classified institutions as a convenient answer. Leave intentional unknowns open unless the World Bible or an approved story resolves them.
+TEASER — THE CRIME | Audience question: What just happened?
+01. Normal world — Show ordinary life around the technology, place, or people touched by the case. What detail makes this world specific? ________________________________________________
+02. Inciting incident — Stage the crime, disappearance, discovery, or failure that starts the case. What happens on screen? ________________________________________________
+03. Anomalous detail — Plant one concrete detail that makes the incident unusual but does not explain it. What is noticed? ________________________________________________
+04. Hook — End on a question that pulls us into the case. What does the audience want answered? ________________________________________________
+ACT ONE — THE ASSIGNMENT | Audience question: What makes this crime different?
+05. Team introduction — Establish the team through work and character dynamics. What interaction opens the episode? ________________________________________________
+06. Case assignment — Bring the case to OATC. What incident or lead triggers the assignment? ________________________________________________
+07. Jurisdiction — Make clear why the FBI and OATC have authority or a distinct role. What places this case in their remit? ________________________________________________
+08. Initial briefing — Lay out confirmed facts, losses, uncertainties, and immediate stakes. What is known, and what remains unknown? ________________________________________________
+09. Investigative assessment — Turn the briefing into testable leads. Which first steps will the team take? ________________________________________________
+10. Initial anomaly — Present evidence that conflicts with the obvious account. What does not fit, and whose attention catches it? ________________________________________________
+11. Act-out — Reframe the central question with a specific new fact. What changes the direction of the investigation? ________________________________________________
+ACT TWO — THE INVESTIGATION | Audience question: How are these pieces connected?
+12. Scene examination — Read the physical scene and reconstruct sequence, access, and method. What does the scene establish? ________________________________________________
+13. Witness interviews — Test timelines, relationships, and credibility. What useful account or discrepancy emerges? ________________________________________________
+14. Technical examination — Explain what the descendant technology can and cannot do in plain terms. What limitation matters to the case? ________________________________________________
+15. Parallel inquiries — Advance distinct human, financial, institutional, scientific, or digital lines. Which lead produces a verifiable result? ________________________________________________
+16. Preliminary suspect pool — Identify people with plausible access, means, or motive. Who enters consideration, and on what evidence? ________________________________________________
+17. Secondary discovery — Find a previously unseen link among evidence, people, or events. What connects the threads? ________________________________________________
+18. Act-out — Broaden or redirect the case with new evidence. What discovery makes the original theory insufficient? ________________________________________________
+ACT THREE — THE COMPLICATION | Audience question: What have the investigators been getting wrong?
+19. Working hypothesis — State the best current explanation and the facts supporting it. What does the team think happened? ________________________________________________
+20. Hypothesis testing — Put that explanation to a practical test. What can investigators check or reproduce? ________________________________________________
+21. Contradictory evidence — Introduce a reliable fact the hypothesis cannot explain. What breaks the theory? ________________________________________________
+22. Complication — Add a credible legal, evidentiary, institutional, operational, or personal obstacle. What delays or constrains the next step? ________________________________________________
+23. Reassessment — Revisit a witness, suspect, motive, or assumption in light of the contradiction. What interpretation changes? ________________________________________________
+24. Escalation — Raise the cost of delay or failure through a grounded consequence. What is now at risk? ________________________________________________
+25. Act-out — Reveal the fundamental misunderstanding or missing context. What has the team misread? ________________________________________________
+ACT FOUR — THE BREAKTHROUGH | Audience question: Can they prove it and stop what happens next?
+26. Evidence convergence — Bring separate investigative threads together without skipping the reasoning. Which facts now reinforce one another? ________________________________________________
+27. Key insight — Let a character make a bounded, earned inference from their expertise or experience. Who sees the connection, and what prompts it? ________________________________________________
+28. Corroboration — Find independent evidence that can confirm or disprove the insight. What verifies it? ________________________________________________
+29. Reconstruction — Rebuild the crime’s method and sequence from evidence. What happened, step by step? ________________________________________________
+30. Identification — Narrow the case to the responsible person or coalition. What evidence distinguishes them from alternatives? ________________________________________________
+31. Operational decision — Choose an investigative or protective action the evidence and law support. What action is justified now? ________________________________________________
+32. Act-out — Commit to that action with a clear, earned stake. What can still go wrong? ________________________________________________
+ACT FIVE — THE RESOLUTION | Audience question: What does this case mean beyond the crime?
+33. Intervention — Carry out a proportionate arrest, recovery, confrontation, safeguard, or other lawful resolution. What does OATC do? ________________________________________________
+34. Final revelation — Clarify motive or remaining ambiguity only as supported by evidence. What does the responsible party reveal or what does the evidence settle? ________________________________________________
+35. Case disposition — State the practical outcome: charges, referrals, recovered property, unresolved leads, or limits on proof. Where does the case stand? ________________________________________________
+36. Consequences — Show a concrete effect on victims, community, institution, or public life. What changed because of the crime and its resolution? ________________________________________________
+37. Team aftermath — Give the investigators a brief, character-specific response to the work. What do they carry forward? ________________________________________________
+38. Series advancement — If earned, add one bounded consequence or clue to the larger story without solving a season mystery early. What advances, and what remains unknown? ________________________________________________
+39. Closing image — End on an emotional or intellectual impression that grows from this case. What image or final beat stays with the audience? ________________________________________________
+Resolution may be intellectual, legal, operational, or moral. An arrest, chase, gunfight, rescue, or mythology reveal is not required. The case should reach a clear disposition even when some leads remain open.
+I. Pre-Draft Gate
+[ ] The source technology is concrete, lore-consistent, and not used as a magic solution.
+[ ] The descendant technology is human-made, plausible, and shaped by Drift rather than direct public alien disclosure.
+[ ] The crime makes practical sense: motive, means, opportunity, evidence, and solution are all defined.
+[ ] The perpetrator’s knowledge is bounded; nobody knows more than they reasonably could.
+[ ] OATC solves the case through distinct team contributions.
+[ ] The audience can follow the mystery without receiving a lore lecture.
+[ ] The episode advances the series narrative through a consequence, not a random mythology reference.
+[ ] Harold, Carter, HWC, the IOC, Prometheus, and legacy figures appear only if they earn their relevance.
+[ ] The case creates an Asimov-style human question, not merely a gadget plot.
+[ ] Lore additions and future continuity obligations have been recorded in the world bible.
+J. Approval / Next Step
+Status: [ ] Premise only   [ ] Crime locked   [ ] Lore cleared   [ ] Ready to outline   [ ] Ready to draft
+Open questions to resolve before writing pages: ________________________________________________
+________________________________________________________________________________
+Showrunner decision / notes: ________________________________________________
+________________________________________________________________________________
+World bible update required? [ ] No   [ ] Yes — change summary: ________________________________________________
