@@ -3,7 +3,7 @@
 Status: test reviewed by producer, December 9, 2026. Dialogue is a proposed test line, not an approved episode script.
 
 - Purpose: check Barrett's likeness, voice and delivery in motion.
-- Character references: `../references/barrett/head-draft.png` (image1), `../references/barrett/body-draft.png` (image2), `../voices/Barrett_voice_EN_short_draft.mp3` (audio1).
+- Character references: `../references/barrett/head.png` (image1), `../references/barrett/body.png` (image2), `../voices/Barrett_voice_EN_short_draft.mp3` (audio1).
 - Tool: Vidu Reference to Video, Q4 Preview, eight seconds, 720p free trial, 16:9, H265; one take. The producer subsequently requested the lowest available quality; 540p was selected for future tests.
 - Setting: contemporary Denver FBI briefing room, soft office lighting; one continuous medium close-up.
 - Test dialogue: “We have a crime scene, a missing device, and a lot of questions. Let’s start with what we know.”
