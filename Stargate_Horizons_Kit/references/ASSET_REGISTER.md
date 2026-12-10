@@ -5,6 +5,9 @@ Track production assets here as they are created. References should not be treat
 | Asset | Type and intended use | File path | Source / consent | Status | Approved by and date |
 |---|---|---|---|---|---|
 | OATC ensemble | Character head, body, wardrobe and voice | Not selected | Pending | Needed | — |
+| Rodney McKay | Character portrait | [portrait.png](mckay/portrait.png) | AI-generated from producer-supplied photo of David Hewlett and revised expression | Selected portrait reference | Producer, December 10, 2026 |
+| Rodney McKay | Head and shoulders sheet | [head.png](mckay/head.png) | AI-generated from selected portrait | Approved reference | Producer, December 10, 2026 |
+| Rodney McKay | Casual outfit sheet | [body.png](mckay/body.png) | AI-generated from selected portrait | Approved reference | Producer, December 10, 2026 |
 | Dr. Bill Lee | Character portrait | [portrait.png](lee/portrait.png) | AI-generated from producer-supplied photo of Bill Dow | Approved reference | Producer, December 10, 2026 |
 | Dr. Bill Lee | Head and shoulders sheet | [head.png](lee/head.png) | AI-generated from approved portrait | Approved reference | Producer, December 10, 2026 |
 | Dr. Bill Lee | Casual outfit sheet | [body.png](lee/body.png) | AI-generated from approved portrait | Approved reference | Producer, December 10, 2026 |
