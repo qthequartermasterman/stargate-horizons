@@ -5,6 +5,9 @@ Track production assets here as they are created. References should not be treat
 | Asset | Type and intended use | File path | Source / consent | Status | Approved by and date |
 |---|---|---|---|---|---|
 | OATC ensemble | Character head, body, wardrobe and voice | Not selected | Pending | Needed | — |
+| Harold Morgan | Original character portrait | [portrait.png](harold/portrait.png) | AI-generated from producer direction | Approved portrait reference | Producer, December 10, 2026 |
+| Harold Morgan | Head and shoulders sheet | [head.png](harold/head.png) | AI-generated from approved portrait | Approved reference | Producer, December 10, 2026 |
+| Harold Morgan | Casual outfit sheet | [body.png](harold/body.png) | AI-generated from approved portrait | Approved reference | Producer, December 10, 2026 |
 | Samantha Carter | Exploratory character portrait | [portrait-draft.png](carter/portrait-draft.png) | AI-generated from producer-linked recent photograph of Amanda Tapping | Draft; review required | — |
 | Samantha Carter | Casual blouse head reference | [head.png](carter/head.png) | AI-generated from Carter draft portrait and body reference | Approved reference | Producer, December 10, 2026 |
 | Samantha Carter | Casual blouse body and wardrobe reference | [body.png](carter/body.png) | AI-generated from Carter draft portrait | Approved reference | Producer, December 10, 2026 |
