@@ -5,6 +5,9 @@ Track production assets here as they are created. References should not be treat
 | Asset | Type and intended use | File path | Source / consent | Status | Approved by and date |
 |---|---|---|---|---|---|
 | OATC ensemble | Character head, body, wardrobe and voice | Not selected | Pending | Needed | — |
+| Owen Pierce | Character portrait | [portrait-draft-01.png](owen/portrait-draft-01.png) | AI-generated original character from producer direction | Approved portrait reference | Producer, December 10, 2026 |
+| Owen Pierce | Two-view clothed head and shoulders sheet | [head-draft.png](owen/head-draft.png) | AI-generated from approved portrait | Approved reference | Producer, December 10, 2026 |
+| Owen Pierce | Three-view field outfit sheet | [body-draft.png](owen/body-draft.png) | AI-generated from approved portrait, Malfoid body sheet for layout | Approved reference | Producer, December 10, 2026 |
 | Elena Reyes | Selected blonde highlights portrait | [portrait-blonde-draft.png](elena/portrait-blonde-draft.png) | AI edit from original character portrait | Selected portrait reference | Producer, December 10, 2026 |
 | Elena Reyes | Two-view head and shoulders sheet | [head-draft.png](elena/head-draft.png) | AI-generated from selected portrait | Approved reference | Producer, December 10, 2026 |
 | Elena Reyes | Three-view khaki outfit sheet | [body-khaki-draft.png](elena/body-khaki-draft.png) | AI edit of outfit sheet following producer direction | Selected canonical outfit reference | Producer, December 10, 2026 |

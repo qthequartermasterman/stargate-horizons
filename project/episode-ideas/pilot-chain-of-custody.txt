@@ -80,7 +80,7 @@ Why can OATC solve it? Assign the needed contribution:
 Marcus — people / field logic: Recognizes a suspect may have vanished from the collaboration ecosystem; asks who did not return after the blast.
 Maya — money / incentives / institutions: Finds no buyer, payoff, foreign handler, or transfer plan; Rachel’s failing startup creates a plausible but incomplete financial motive.
 Elena — science / assumptions / technical truth: Determines the extraction method reflects research obsession and a fatal misunderstanding of AE-9’s operating assumptions.
-Jamal — information / networks / public traces: Cross-references Asteria interns, university collaborators, badge records, academic activity, transit, and network traces to identify Ethan as missing.
+Owen — information / networks / public traces: Cross-references Asteria interns, university collaborators, badge records, academic activity, transit, and network traces to identify Ethan as missing.
 Whitaker — authority / pressure / resources: Secures the interagency access and Asteria cooperation needed to keep the case from becoming a corporate cover-up.
 Barrett — history / context only (not the solution): Offers the historical context only after the team has earned the connection; he does not solve the case.
 Perpetrator Map
@@ -104,7 +104,7 @@ Clue #3 (human/network): Ethan is the missing former collaborator rather than a 
 Clue #4 (technical): The target is AE-9, not the newest or most valuable product, because it is the oldest architecture likely to expose a missing principle.
 False lead that is plausible but not dishonest: A rival energy firm appears positioned to benefit from Asteria’s disruption.
 How the case turns from investigation to pursuit: The team realizes Ethan survived and is not looking for a buyer—he is pursuing a reproducible explanation and may target related archives or labs.
-How the team proves the truth rather than merely suspects it: Jamal’s traces, Ethan’s research trail, the failed rig, and Elena’s reconstruction establish his intent and method.
+How the team proves the truth rather than merely suspects it: Owen’s traces, Ethan’s research trail, the failed rig, and Elena’s reconstruction establish his intent and method.
 G. Narrative Consequences
 What does this episode require the Lore to answer?
 Question(s) this episode needs answered before scripting: What AE-9 can plausibly do; what records Ethan accessed; how Asteria’s security and archive practices work; and where the pilot ends Ethan’s immediate flight.
@@ -139,7 +139,7 @@ H. Episode Architecture
 Cold open: An Asteria Energy facility is infiltrated; a desperate extraction attempt ends in a lethal energy release.
 Act One turn: OATC learns the target was obsolete AE-9, and one intruder survived.
 Act Two turn: The team finds no buyer or foreign handler; the apparent theft begins to look like a hunt for a missing theory.
-Act Three turn: Elena identifies the false operating assumption, while Jamal ties the missing suspect to the collaboration network.
+Act Three turn: Elena identifies the false operating assumption, while Owen ties the missing suspect to the collaboration network.
 Act Four turn: Ethan is located and stopped before he can pursue a related archive or research target; the team proves the attack was a catastrophic act of curiosity, not ordinary espionage.
 Resolution: Ethan is taken into custody; the deaths are traced to his team’s incomplete model of AE-9; Asteria contains the immediate breach.
 Final tag — case closure plus one earned larger implication: Barrett recognizes the pattern as a consequence of accumulated partial knowledge, while the team sees that the public world has begun asking the right questions.

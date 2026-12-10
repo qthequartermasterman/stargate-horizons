@@ -418,7 +418,7 @@ Civilian physicist and OATC scientific adviser.
 * Blind spot: Can underestimate institutions, incentives, and politics.
 * Series function: Encounters evidence that modern science has hidden ancestry. She is interested in Harold because she recognizes his way of thinking, not because she idealizes him.
 * Voice: Direct, absorbed, occasionally oblivious to ordinary social rhythms; never merely an exposition machine.
-Special Agent Jamal Pierce
+Special Agent Owen Pierce
 Cybercrime and open-source intelligence specialist; youngest core team member.
 
 
@@ -426,7 +426,7 @@ Cybercrime and open-source intelligence specialist; youngest core team member.
 * Strengths: OSINT, online communities, data correlation, public sentiment, digital trails.
 * Blind spot: Can mistake visibility for truth and initially gives decentralized communities too much credit.
 * Series function: Finds patterns in networks rather than delivering magical computer answers.
-* Texture: Amateur astronomer; online but not defined by being online.
+* Texture: Amateur astronomer; online but not defined by being online. His go-to online handle is Parallax.
 Sarah Whitaker
 Director of OATC; career FBI executive.
 
@@ -533,7 +533,7 @@ No mole, official leak, or espionage service is needed.
 The operation fails because the public technical record omitted exactly the principle Ben needed to handle AE-9 safely. The blast pattern should indicate equipment failure and incorrect assumptions—not a planted bomb.
 Evidence trail
 * Marcus: notices a suspect may have vanished from the collaboration ecosystem; asks who did not return after the explosion.
-* Jamal: cross-references Asteria internship rosters, university collaborators, badge records, academic activity, transit and network traces; identifies Ethan as missing rather than magically “finding” him.
+* Owen: cross-references Asteria internship rosters, university collaborators, badge records, academic activity, transit and network traces; identifies Ethan as missing rather than magically “finding” him.
 * Maya: finds no buyer, fence, foreign contact, payoff, or transfer plan; Rachel’s failing startup initially suggests a monetary motive, making Ethan’s lack of one stranger.
 * Elena: sees that the target and extraction method reflect research obsession and a dangerous misunderstanding of AE-9.
 * Barrett: provides historical context only after the team has earned the connection.
