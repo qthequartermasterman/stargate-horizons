@@ -3,3 +3,5 @@
 `Barrett_interview_source.mp3` is the producer-supplied interview excerpt. `Barrett_voice_EN_draft.mp3` is an unchanged 20-second copy for testing as a long voice reference. `Barrett_voice_EN_short_draft.mp3` contains the first three seconds, cut at MP3 frame boundaries at the producer's request. The producer confirmed Flemming is the only speaker and approved the short clip. The short clip was used in a Vidu test whose voice and delivery the producer found fine; the long clip is untested.
 
 `Marcus_voice_EN_candidate.mp3` is a producer-supplied, approximately 4.1-second MP3. It has not been auditioned here or tested in a generator.
+
+`Maya_voice_EN_candidate.mp3` is a producer-supplied, approximately 4.3-second MP3. It has not been auditioned here or tested in a generator.

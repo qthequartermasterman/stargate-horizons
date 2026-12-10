@@ -5,7 +5,7 @@ Working summary of [World Bible v4.0](../project/world-bible-v4.txt), consulted 
 | Character | Role and dramatic approach | Visual and voice references |
 |---|---|---|
 | Marcus Reed | Senior investigator; follows people; former military intelligence. | Black man with an original face, short textured hair and a trimmed beard. [Approved portrait](references/marcus/portrait-draft-01.png), [head](references/marcus/head-draft.png) and [body](references/marcus/body-draft.png) sheets. [Voice sample](voices/Marcus_voice_EN_candidate.mp3) supplied by producer; untested in a generator. |
-| Maya Chen | Senior investigator; follows money; financial crimes background. | To be developed and approved. |
+| Maya Chen | Senior investigator; follows money; financial crimes background. | Original Asian American character with dark hair tied back. Approved [portrait](references/maya/portrait-draft-01.png), [head](references/maya/head-draft.png) and [body](references/maya/body-draft.png) sheets. [Voice sample](voices/Maya_voice_EN_candidate.mp3) supplied by producer; untested in a generator. |
 | Elena Reyes | Civilian physicist and scientific adviser; follows science. | To be developed and approved. |
 | Jamal Pierce | Cybercrime and open-source intelligence specialist; follows information. | To be developed and approved. |
 | Sarah Whitaker | OATC director, FBI executive and protector of the division. | To be developed and approved. |
@@ -19,6 +19,10 @@ For each recurring character, add an approved identity description, reference fi
 ## Marcus: visual and voice direction
 
 The producer approved the portrait and the two reference sheets. His field outfit consists of a dark jacket, dark collared shirt, practical dark trousers and black shoes. For a shot, attach the head sheet for identity and the body sheet for the outfit, adapting the order to the tool. A producer-supplied voice sample is available for testing; the target delivery is warm, low-to-mid register, textured, unhurried and conversational, with restrained dry humor.
+
+## Maya: visual and voice direction
+
+The producer approved Maya's portrait, head sheet and body sheet on December 9, 2026. Her professional outfit consists of a dark navy blazer, dark collared shirt, tailored trousers and practical black shoes. The head sheet includes the blazer; use it for identity and the body sheet for outfit details, adapting attachment order to the tool. A producer-supplied voice sample is available for testing.
 
 ## Barrett: casting and performance direction
 

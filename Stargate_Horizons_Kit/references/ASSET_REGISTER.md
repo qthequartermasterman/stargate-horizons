@@ -5,6 +5,9 @@ Track production assets here as they are created. References should not be treat
 | Asset | Type and intended use | File path | Source / consent | Status | Approved by and date |
 |---|---|---|---|---|---|
 | OATC ensemble | Character head, body, wardrobe and voice | Not selected | Pending | Needed | — |
+| Maya Chen | Character portrait | [portrait-draft-01.png](maya/portrait-draft-01.png) | AI-generated original character | Approved portrait reference | Producer, December 9, 2026 |
+| Maya Chen | Two-view clothed head and shoulders sheet | [head-draft.png](maya/head-draft.png) | AI-generated from approved portrait | Approved reference | Producer, December 9, 2026 |
+| Maya Chen | Three-view professional outfit sheet | [body-draft.png](maya/body-draft.png) | AI-generated from approved portrait, Malfoid body sheet for layout | Approved reference | Producer, December 9, 2026 |
 | Marcus Reed | Character portrait | [portrait-draft-01.png](marcus/portrait-draft-01.png) | AI-generated original character | Approved portrait reference | Producer, December 9, 2026 |
 | Marcus Reed | Two-view head sheet | [head-draft.png](marcus/head-draft.png) | AI-generated from approved portrait | Approved reference | Producer, December 9, 2026 |
 | Marcus Reed | Three-view field outfit sheet | [body-draft.png](marcus/body-draft.png) | AI-generated from approved portrait, Malfoid body sheet for layout | Approved reference | Producer, December 9, 2026 |
