@@ -14,7 +14,7 @@ Attach references in the stated order; the `@image1` etc. tags below assume Vidu
 
 ## Shot 1 — Establish the room
 
-Images: 1 [conference room](../references/locations/oatc/conference-room-skyline-v2.png), 2 [Marcus](../references/marcus/head.png), 3 [Maya](../references/maya/head.png), 4 [Elena](../references/elena/head.png), 5 [Owen](../references/owen/head.png), 6 [Barrett](../references/barrett/head.png). No voice reference. If six images are not supported, use fewer character references and generate additional close-ups separately.
+Images: 1 [conference room](../references/locations/oatc/conference-room-skyline-v2.png), 2 [Marcus](../references/characters/marcus/head.png), 3 [Maya](../references/characters/maya/head.png), 4 [Elena](../references/characters/elena/head.png), 5 [Owen](../references/characters/owen/head.png), 6 [Barrett](../references/characters/barrett/head.png). No voice reference. If six images are not supported, use fewer character references and generate additional close-ups separately.
 
 ```text
 Photorealistic live-action FBI procedural. Use @image1 for the conference room and Denver view. In a wide eye-level shot, Malcolm Barrett (@image6) sits at the head of the conference table, facing the foot. A large movable magnetic whiteboard stands at the foot. Marcus Reed (@image2) stands beside the whiteboard holding paper photographs. Maya Chen (@image3), Elena Reyes (@image4), and Owen Pierce (@image5) sit in separate seats around the table, engaged and attentive. Exactly five distinct people. Barrett wears a conservative suit; Marcus a dark jacket; Maya a dark blazer; Elena practical clothes; Owen a casual jacket. Natural, subtle movement; no one speaks. Soft office room tone. No captions, readable writing, music, or reference-sheet backgrounds.
@@ -22,7 +22,7 @@ Photorealistic live-action FBI procedural. Use @image1 for the conference room a
 
 ## Shot 2 — AE-9
 
-Images: 1 [Marcus head](../references/marcus/head.png), 2 [conference room](../references/locations/oatc/conference-room-skyline-v2.png), 3 [AE-9 test photo](../references/props/ae9/concept-1.png). Audio: 1 [Marcus voice](../voices/Marcus_voice_EN_candidate.mp3).
+Images: 1 [Marcus head](../references/characters/marcus/head.png), 2 [conference room](../references/locations/oatc/conference-room-skyline-v2.png), 3 [AE-9 test photo](../references/props/ae9/concept-1.png). Audio: 1 [Marcus voice](../voices/Marcus_voice_EN_candidate.mp3).
 
 ```text
 Photorealistic live-action FBI procedural. Marcus (@image1) stands at the foot of the conference table in the room from @image2, beside a large magnetic whiteboard. Barrett and the other investigators are off camera. Medium shot, eye level. Marcus places a printed photograph of the faceted amber prototype and its solar-panel connectors pictured in @image3 on the whiteboard, holds it with a magnet, and addresses the team. Use @audio1 as Marcus's voice reference. Only Marcus speaks, naturally: "This is the prototype. It's old." Natural lip sync and gestures; soft office room tone. No subtitles, music, readable text, extra people, or reference-sheet backgrounds.
@@ -30,7 +30,7 @@ Photorealistic live-action FBI procedural. Marcus (@image1) stands at the foot o
 
 ## Shot 3 — Harold
 
-Images: 1 [Marcus head](../references/marcus/head.png), 2 [conference room](../references/locations/oatc/conference-room-skyline-v2.png), 3 [Harold portrait](../references/harold/portrait.png), 4 [AE-9 test photo](../references/props/ae9/concept-1.png). Audio: 1 [Marcus voice](../voices/Marcus_voice_EN_candidate.mp3).
+Images: 1 [Marcus head](../references/characters/marcus/head.png), 2 [conference room](../references/locations/oatc/conference-room-skyline-v2.png), 3 [Harold portrait](../references/characters/harold/portrait.png), 4 [AE-9 test photo](../references/props/ae9/concept-1.png). Audio: 1 [Marcus voice](../voices/Marcus_voice_EN_candidate.mp3).
 
 ```text
 Same photorealistic conference room and scene. Marcus (@image1) stands at the board at the foot of the table; the photo of the prototype from @image4 is already on the board. He places a paper portrait of the man in @image3 beside it with a single magnet, then turns toward Barrett off camera. Marcus alone speaks in the voice of @audio1: "This man is nothing if not prolific." Focused, conversational delivery and natural lip sync. Soft room tone. No subtitles, readable text, music, extra people, or reference-sheet backgrounds.
@@ -38,7 +38,7 @@ Same photorealistic conference room and scene. Marcus (@image1) stands at the bo
 
 ## Shot 4 — Patents
 
-Images: 1 [Marcus head](../references/marcus/head.png), 2 [conference room](../references/locations/oatc/conference-room-skyline-v2.png), 3 [Harold portrait](../references/harold/portrait.png), 4 [AE-9 test photo](../references/props/ae9/concept-1.png). Audio: 1 [Marcus voice](../voices/Marcus_voice_EN_candidate.mp3).
+Images: 1 [Marcus head](../references/characters/marcus/head.png), 2 [conference room](../references/locations/oatc/conference-room-skyline-v2.png), 3 [Harold portrait](../references/characters/harold/portrait.png), 4 [AE-9 test photo](../references/props/ae9/concept-1.png). Audio: 1 [Marcus voice](../voices/Marcus_voice_EN_candidate.mp3).
 
 ```text
 Continuation of the same photorealistic conference-room briefing. Marcus (@image1) stands beside a whiteboard holding two paper pictures: the prototype from @image4 and the portrait from @image3. Medium close-up; he looks toward Barrett off camera. Use @audio1 for Marcus. Only Marcus speaks, clearly and conversationally: "He's got fingerprints on over fifty patents across dozens of companies over the last fifteen years." Natural lip sync, restrained gestures, quiet office ambience. No subtitles, music, readable board text, extra people, or reference-sheet backgrounds.
