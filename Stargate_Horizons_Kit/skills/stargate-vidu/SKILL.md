@@ -12,3 +12,7 @@ Adapted from the Malfoid Vidu and scene workflows. Start with `../stargate-scene
 - In a dialogue shot, show the speaker, give the listener an eyeline, use a single speaker's voice reference when available, and keep all other visible mouths silent. Carry the previous kept shot's positions and props into the next.
 - Test one short take, review the cast count, likenesses, furniture, blocking and orientation before spending credits on additional takes, then change the cause of a failure. Use the producer's preferred resolution and verify cost before submitting.
 - Record the actual prompt, image order, voice references, model, duration, aspect ratio, resolution, take count, cost, result and producer review in the scene file. Label unapproved assets and test dialogue clearly.
+
+## Original detailed workflow
+
+The full [Malfoid original](malfoid-original.md) is retained for techniques and examples. Its cast names, paths, tool limits and settings are historical examples; use Stargate sources and the current host instead. Follow current platform rules.

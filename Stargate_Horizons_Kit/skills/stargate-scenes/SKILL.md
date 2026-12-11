@@ -16,3 +16,7 @@ Adapted from the original Malfoid scene workflow for this project's cast, source
 7. Check cast count and likeness, furniture geometry, room orientation, prop continuity and performance separately. Fix only the failed element; if an image tool has a reference limit, plan a staged edit using the missing person's approved portrait rather than inventing their face.
 
 For the AE-9 test, see `../../scenes/ae9-conference-test.md`. The scene is a test; the selected AE-9 appearance is a pilot prop reference, while the stated patent and paper counts remain test dialogue rather than canon.
+
+## Original detailed workflow
+
+The full [Malfoid original](malfoid-original.md) is retained for techniques and examples. Its cast names, paths, tool limits and settings are historical examples; use Stargate sources and the current host instead. Follow current platform rules.
