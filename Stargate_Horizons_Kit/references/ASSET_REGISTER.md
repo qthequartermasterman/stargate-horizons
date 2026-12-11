@@ -52,6 +52,7 @@ Track production assets here as they are created. References should not be treat
 | Asteria facility | Exterior establishing view | [exterior.png](locations/asteria/exterior.png) | AI-generated from world bible; Colorado setting is a visual proposal | Selected reference | Producer, December 10, 2026 |
 | Asteria facility | Photographic exterior refinement | [exterior-photo-draft.png](locations/asteria/exterior-photo-draft.png) | AI edit of selected exterior | Draft; review required | — |
 | Asteria facility | Interior and evidence references | Not selected | Pending | Needed | — |
-| AE-9 architecture | Pilot prop and continuity views | Not selected | Pending | Needed | — |
+| AE-9 architecture | Pilot prop design and conference-test photo | [concept-1.png](props/ae9/concept-1.png) | AI-generated from producer direction | Approved pilot design | Producer, December 10, 2026 |
+| AE-9 architecture | Additional continuity views | Not selected | Pending | Needed | — |
 
 For a character, record the approved face and body references, wardrobe, consistent verbal identity description, voice sample and pronunciation. For a location, record a wide view, layout, entrances, windows, lighting and reusable angles. For a prop, record scale, materials, views and its narrative function. Check the current project sources before specifying designs.

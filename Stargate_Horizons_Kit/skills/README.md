@@ -1,3 +1,6 @@
 # Installable skills
 
-Reserved for project-specific assistant skills after the workflow and assets have been developed. Start with ../START_HERE.md in the meantime.
+Start with [START_HERE.md](../START_HERE.md). Project-specific workflows adapted from the original Malfoid kit:
+
+- [Scene planning and blocking](stargate-scenes/SKILL.md)
+- [Vidu production](stargate-vidu/SKILL.md)
