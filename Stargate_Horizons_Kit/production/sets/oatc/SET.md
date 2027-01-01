@@ -72,3 +72,7 @@ Build from [M](STAFFING.md). The N scene retains the original M staffing and pla
 ```
 
 Open build/N/OATC-N.blend. Use OPEN • Counsel → Open for the door and the scene’s Blinds • Counsel for the north shades. Both controls range from zero to one. Enable N • Desk marks for the three seated figures. Cameras 72–77 cover the office, consultation table, desk conversation, gallery and plan.
+
+## Visitor reception and interviews
+
+[Review O](arrivals.html) · [Rebuild and staging notes](ARRIVALS.md). Pending review, the visitor counter faces the elevators, observation opens to the north staff gallery, and Interview 4 is furnished for witness conversations.

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OATC • Reception and interviews</title>
+<style>
+body{background:#162125;color:#f4f1ea;font:16px/1.5 system-ui;margin:4vh auto;width:94vw;max-width:1920px}
+h1{font-size:22px;margin:0 auto 0 0}header,nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button{font:inherit;background:#223137;color:inherit;border:1px solid #4e666c;border-radius:5px;padding:6px 12px;cursor:pointer}
+button[aria-pressed=true]{background:#b4dbd3;color:#162125}
+main{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem auto}
+img{width:100%;display:block;margin-top:6px}
+a{color:#accecb}main a{text-decoration:none}footer{font-size:14px;color:#b8c9cb}
+@media(max-width:800px){main{grid-template-columns:1fr}}
+</style>
+<header><h1>OATC &nbsp; / &nbsp; Reception and interviews</h1><nav></nav></header>
+<main></main><p></p>
+<footer>O · Select a frame for full size. <a href="build/O/87_Plan.png">Plan</a> · <a href="ARRIVALS.md">Scene notes</a> · <a href="BLOCKOUT.md#source-credits-to-retain-with-derived-work">Credits</a></footer>
+<script>
+const views=[
+ ['Arrival','78_Arrival','Leaving the elevators','79_Reception','Approaching the desk','The sign wall hides the waiting area from the elevators. Follow a visitor around either end to reveal who else is waiting.'],
+ ['Desk','88_Desk','Visitor’s eye level','89_Lifts','Looking back toward the lifts','The lower writing surface leaves the seated receptionist visible. The monitors sit outboard of both work positions.'],
+ ['Escort','80_Waiting','East windows','86_Escort','Entering Interview 1','The four interview doors open off the public side. Observers enter from the staff gallery behind the north rooms.'],
+ ['Observation','81_Interview','Interview 1','84_Observation','Through the observation pane','The table runs across the room so an observer can read both sides in profile. The observation room also looks into Interview 2.'],
+ ['Dialogue','82_Agents','Two investigators','83_Visitor','Reverse on the visitor','Both cameras stay west of the conversation axis. The seated figures are scale references.'],
+ ['Witness and plan','85_Witness','Interview 4','87_Plan','Visitor side with north up','The southeast room uses a sofa and low table for a less formal conversation. Interview 3 keeps a conventional table.']
+]
+function show(i){
+ const [,a,label,b,title,note]=views[i]
+ document.querySelector('main').replaceChildren(...[[a,label],[b,title]].map(([file,caption])=>{
+  const link=document.createElement('a'),img=new Image()
+  link.textContent=img.alt=caption
+  img.src=link.href='build/O/'+file+'.png'
+  link.append(img)
+  return link
+ }))
+ document.querySelector('p').textContent=note
+ document.querySelectorAll('button').forEach((button,j)=>button.setAttribute('aria-pressed',i===j))
+}
+views.forEach(([name],i)=>{
+ const button=document.createElement('button')
+ button.textContent=name
+ button.onclick=()=>show(i)
+ document.querySelector('nav').append(button)
+})
+show(0)
+</script>
+</html>
