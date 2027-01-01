@@ -58,3 +58,17 @@ Compose, animate, render and finish in 16:9 for now. Use 1920 × 1080 for previe
 ## Supporting personnel
 
 [Review the M staffing study](STAFFING.md). Background density and desk dressing are proposed for review.
+
+## Counsel and prosecutors
+
+OATC has one dedicated FBI counsel. He is a recurring supporting character expected in roughly two or three episodes a season. He has a private office in Plan A’s former Meeting 1, directly east of Barrett. Meeting 2 stays available. A separate recurring federal prosecutor works with OATC. [Issue 4](https://github.com/qthequartermasterman/stargate-horizons/issues/4) tracks development of both characters. Defer any downstairs U.S. Attorney’s Office set until a script calls for it.
+
+[Review the N office study](counsel.html). The added desk brings the M floor estimate to 80 workstations. Furnishings, stand-ins and the office title plate are provisional. The private office is for consultations and ordinary case work. No classified access has been established for the character.
+
+Build from [M](STAFFING.md). The N scene retains the original M staffing and plants. From this directory run
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender -b build/M/OATC-M.blend --python-exit-code 1 -P counsel.py
+```
+
+Open build/N/OATC-N.blend. Use OPEN • Counsel → Open for the door and the scene’s Blinds • Counsel for the north shades. Both controls range from zero to one. Enable N • Desk marks for the three seated figures. Cameras 72–77 cover the office, consultation table, desk conversation, gallery and plan.
