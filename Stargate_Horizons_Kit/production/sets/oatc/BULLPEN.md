@@ -45,7 +45,7 @@ Build E first. Run the following from this directory to generate two separate sc
 
 ## F • Approved field station
 
-[Compare the open and furnished bay](field.html). Behind Elena and Owen the chairs are roughly 19 ft from the lounge along the window side. Owen’s return takes some of that depth. The cart leaves about 9 ft from the chair backs to its nearest edge. Keep the roughly 8 ft behind Marcus and Maya clear for actors and camera moves.
+[Compare the open and furnished bay](field.html#field). Behind Elena and Owen the chairs are roughly 19 ft from the lounge along the window side. Owen’s return takes some of that depth. The cart leaves about 9 ft from the chair backs to its nearest edge. Keep the roughly 8 ft behind Marcus and Maya clear for actors and camera moves.
 
 The 8 ft worktop gives the team somewhere to pack gear while discussing a lead. The route board reuses the existing map as a placeholder. Move each assembly with `MOVE • Field cart` or `MOVE • Route board`. Hide their F collections independently for coverage.
 
@@ -57,8 +57,20 @@ After the desk comparison, generate the approved layout in `build/F/OATC-F.blend
 
 ## Seated sightlines
 
-Run the following after F for the team and leadership views in [the review](field.html). The two temporary 40 mm cameras sit just forward of the seated marks at the same 4.27 ft eye height as the leadership cameras. Stand-ins are approximate. Check again with the cast rigs before locking monitor heights.
+Run the following after F for the team and leadership views in [the review](field.html#field). The two temporary 40 mm cameras sit just forward of the seated marks at the same 4.27 ft eye height as the leadership cameras. Stand-ins are approximate. Check again with the cast rigs before locking monitor heights.
 
 ```sh
 /Applications/Blender.app/Contents/MacOS/Blender -b build/F/OATC-F.blend --python-exit-code 1 -P sightlines.py
+```
+
+## G • Corner monitor arms
+
+[Review the displays](field.html#arms). The four primaries share a panel design. Each mount has three nested controls in G • Displays. Rotate SWING, ELBOW and TURN about Z to block a shot. Check clearance by eye when posing. These are manual pivots without collision limits or animated wiring.
+
+Maya’s requested map display sits on its own stand beside her ledger. Use MOVE • Maya map to reposition it. Owen’s standard screen takes the event graph from the E ultrawide. His portrait log and silver 4:3 screen remain on their original mounts. The silver screen partly obscures Owen from Maya’s seat. These choices are for review.
+
+Generate G from F to write build/G/OATC-G.blend and eight frames. The F scene stays unchanged.
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender -b build/F/OATC-F.blend --python-exit-code 1 -P arms.py
 ```

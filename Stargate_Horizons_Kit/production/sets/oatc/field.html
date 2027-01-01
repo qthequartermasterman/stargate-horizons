@@ -2,7 +2,7 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OATC • Behind the team</title>
+<title>OATC • West bullpen</title>
 <style>
 body{background:#162125;color:#f4f1ea;font:16px/1.5 system-ui;margin:4vh auto;width:94vw;max-width:1920px}
 h1{font-size:22px;margin:0 auto 0 0}header,nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
@@ -13,7 +13,7 @@ img{width:100%;display:block;margin-top:6px}
 a{color:#accecb}main a{text-decoration:none}footer{font-size:14px;color:#b8c9cb}
 @media(max-width:800px){main{grid-template-columns:1fr}}
 </style>
-<header><h1>OATC &nbsp; / &nbsp; Behind the team</h1><nav><button>Wide</button><button>Reverse</button><button>Details</button><button>Team eyes</button><button>Leadership</button></nav></header>
+<header><h1>OATC &nbsp; / &nbsp; West bullpen</h1><nav><button>Wide</button><button>Reverse</button><button>Details</button><button>Original screens</button><button>Leadership</button><button>Arm layout</button><button>Marcus &amp; Elena</button><button>Maya &amp; Owen</button><button>Desk details</button></nav></header>
 <main></main>
 <p>The four desks stay together. The approved cart and route board can roll away independently.</p>
 <footer>Click a frame for full size. &nbsp; <a href="facing.html">Approved cluster</a> · <a href="BLOCKOUT.md">Credits</a></footer>
@@ -21,20 +21,25 @@ a{color:#accecb}main a{text-decoration:none}footer{font-size:14px;color:#b8c9cb}
 const buttons=document.querySelectorAll('button')
 function show(i){
  const shot=['37_Bay','39_Reverse'][i]
- const pair=i===4?[['15_DeskView','Whitaker'],['20_Desk','Barrett']]:
+ const pair=i===8?[['40_Maya','Maya · ledger and offset map'],['41_Owen','Owen · portrait, silver and standard displays']]:
+ i===7?[['From-Maya','Maya looking toward Owen'],['From-Owen','Owen looking toward Maya']]:
+ i===6?[['From-Marcus','Marcus looking toward Elena'],['From-Elena','Elena looking toward Marcus']]:
+ i===5?[['36_Conversation','Seated conversation'],['42_Arms','Corner mounts from above']]:
+ i===4?[['15_DeskView','Whitaker'],['20_Desk','Barrett']]:
  i===3?[['From-Marcus','Marcus looking toward Elena'],['From-Maya','Maya looking toward Owen']]:
  i===2?[['38_Kit','Field kit'],['36_Conversation','Seated conversation']]:
  [[shot+'-empty','Clear floor'],[shot,'Approved field station']]
  document.querySelector('main').replaceChildren(...pair.map(([name,label])=>{
   const a=document.createElement('a'),img=new Image()
   a.textContent=img.alt=label
-  img.src=a.href='build/F/'+name+'.png'
+  img.src=a.href=(i>=5?'build/G/':'build/F/')+name+'.png'
   a.append(img)
   return a
  }))
+ document.querySelector('p').textContent=i>=5?'G · Monitor study. Seated views use the same 4.27 ft eye height as the original screen test.':'F · Approved cluster and field station with the original screens.'
  buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
 }
 buttons.forEach((b,i)=>b.onclick=()=>show(i))
-show(0)
+show(location.hash==='#field'?0:5)
 </script>
 </html>
