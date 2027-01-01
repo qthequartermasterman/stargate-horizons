@@ -13,16 +13,18 @@ img{width:100%;display:block;margin-top:6px}
 a{color:#accecb}main a{text-decoration:none}footer{font-size:14px;color:#b8c9cb}
 @media(max-width:800px){main{grid-template-columns:1fr}}
 </style>
-<header><h1>OATC &nbsp; / &nbsp; Behind the team</h1><nav><button>Wide</button><button>Reverse</button><button>Details</button></nav></header>
+<header><h1>OATC &nbsp; / &nbsp; Behind the team</h1><nav><button>Wide</button><button>Reverse</button><button>Details</button><button>Team eyes</button><button>Leadership</button></nav></header>
 <main></main>
-<p>The four desks stay together. The proposed cart and route board can roll away independently.</p>
+<p>The four desks stay together. The approved cart and route board can roll away independently.</p>
 <footer>Click a frame for full size. &nbsp; <a href="facing.html">Approved cluster</a> · <a href="BLOCKOUT.md">Credits</a></footer>
 <script>
 const buttons=document.querySelectorAll('button')
 function show(i){
  const shot=['37_Bay','39_Reverse'][i]
- const pair=i===2?[['38_Kit','Field kit'],['36_Conversation','Seated conversation']]:
- [[shot+'-empty','Clear floor'],[shot,'Field kit proposal']]
+ const pair=i===4?[['15_DeskView','Whitaker'],['20_Desk','Barrett']]:
+ i===3?[['From-Marcus','Marcus looking toward Elena'],['From-Maya','Maya looking toward Owen']]:
+ i===2?[['38_Kit','Field kit'],['36_Conversation','Seated conversation']]:
+ [[shot+'-empty','Clear floor'],[shot,'Approved field station']]
  document.querySelector('main').replaceChildren(...pair.map(([name,label])=>{
   const a=document.createElement('a'),img=new Image()
   a.textContent=img.alt=label

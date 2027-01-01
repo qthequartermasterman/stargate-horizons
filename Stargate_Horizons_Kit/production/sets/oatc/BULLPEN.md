@@ -4,7 +4,7 @@
 
 ## Approved team cluster
 
-Use `build/facing/OATC-Cluster.blend` for the team desks. Keep the four close enough for a seated exchange. The outer aisles carry foot traffic. See the build sequence below.
+Use `build/F/OATC-F.blend` as the approved bullpen layout. The cluster scene is an intermediate build. Keep the four close enough for a seated exchange. The outer aisles carry foot traffic. See the build sequence below.
 
 ## Original E blocking
 
@@ -43,14 +43,22 @@ Build E first. Run the following from this directory to generate two separate sc
 /Applications/Blender.app/Contents/MacOS/Blender -b build/E/OATC-E.blend --python-exit-code 1 -P facing.py
 ```
 
-## F • Field kit proposal
+## F • Approved field station
 
 [Compare the open and furnished bay](field.html). Behind Elena and Owen the chairs are roughly 19 ft from the lounge along the window side. Owen’s return takes some of that depth. The cart leaves about 9 ft from the chair backs to its nearest edge. Keep the roughly 8 ft behind Marcus and Maya clear for actors and camera moves.
 
-The proposed 8 ft worktop gives the team somewhere to pack gear while discussing a lead. The route board reuses the existing map as a placeholder. Move each assembly with `MOVE • Field cart` or `MOVE • Route board`. Hide their F collections independently for coverage.
+The 8 ft worktop gives the team somewhere to pack gear while discussing a lead. The route board reuses the existing map as a placeholder. Move each assembly with `MOVE • Field cart` or `MOVE • Route board`. Hide their F collections independently for coverage.
 
-After the desk comparison, generate the separate test scene in `build/F/OATC-F.blend` and six review frames with
+After the desk comparison, generate the approved layout in `build/F/OATC-F.blend` and six review frames with
 
 ```sh
 /Applications/Blender.app/Contents/MacOS/Blender -b build/facing/OATC-Cluster.blend --python-exit-code 1 -P field.py
+```
+
+## Seated sightlines
+
+Run the following after F for the team and leadership views in [the review](field.html). The two temporary 40 mm cameras sit just forward of the seated marks at the same 4.27 ft eye height as the leadership cameras. Stand-ins are approximate. Check again with the cast rigs before locking monitor heights.
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender -b build/F/OATC-F.blend --python-exit-code 1 -P sightlines.py
 ```
