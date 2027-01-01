@@ -45,3 +45,7 @@ The standing and seated figures are scale references. Furniture, boards, glass, 
 
 - [Building Roofprints 2024](https://data.drcog.org/MapDetail/building-roofprints-2024), Regional Data Catalog, Denver Regional Council of Governments (DRCOG), data.drcog.org. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Filtered, reprojected and extruded for this study. [Catalog terms](https://data.drcog.org/About/).
 - [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) via AWS, Terrarium zoom 10. Decoded, resampled and projected into a terrain mesh. United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey. [Attribution notes](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
+
+## Barrett sightline studies
+
+Whitaker’s office in C is approved. [Compare options for Barrett](barrett.html) before changing the standing set. After the geographic build step, run the Blender command above three times, appending one argument pair per run, `-- door`, `-- window` and `-- wide`. These render to build/barrett without saving over the scene. Each test shifts the gallery post 2.25 ft west, adds a standing figure in the aisle and increases transparent bounces for the layered glass. All options keep both private restrooms and wardrobes.

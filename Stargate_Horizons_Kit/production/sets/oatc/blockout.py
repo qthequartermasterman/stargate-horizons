@@ -9,6 +9,8 @@ import bpy
 from mathutils import Vector
 
 root = Path(__file__).resolve().parent / "build"
+args = sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else []
+option = args[0] if args and args[0] in ("door", "window", "wide") else None
 out = root / "C"
 out.mkdir(parents=True, exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -302,12 +304,17 @@ for left, right in [
     (1.25, 8.25),
     (8.25, 15.75),
     (15.75, 18.75),
-    (23.25, 30.75),
-    (30.75, 38.75),
+    (23.25, 28.5 if option else 30.75),
+    (28.5 if option else 30.75, 38.75),
 ]:
     reception_window(30, left, right, white, "Gallery", sill=1.75, head=9.5)
 wall(18.75, 30, 23.25, 30, [21], walnut)
-wall(38.75, 30, 165, 30, [65, 84, 99, 117, 145])
+files_x = {"window": 45, "wide": 52}.get(option, 39)
+if option in ("window", "wide"):
+    reception_window(30, 38.75, 44.75, white, "Gallery", sill=1.75, head=9.5)
+if option == "wide":
+    reception_window(30, 44.75, 51.75, white, "Gallery", sill=1.75, head=9.5)
+wall(files_x - 0.25, 30, 165, 30, [65, 84, 99, 117, 145])
 wall(165, 30, 210, 30, [175])
 for x in [52, 71, 90, 108, 126, 165, 186]:
     wall(x, 0, x, 30, [15] if x >= 165 else [])
@@ -316,12 +323,25 @@ group("03 • Executive suite")
 wall(29, 0, 29, 19)
 wall(0, 19, 9.5, 19, m=walnut)
 reception_window(19, 9.5, 14.75, walnut, "Director interior")
-wall(14.75, 19, 52, 19, [17, 35.5], walnut)
-wall(39, 19, 39, 30, [25])
-box("File room door", 39, 25, 0, 0.18, 3.8, 8, walnut)
-for x in [17, 35.5, 21]:
+entry = {"window": 42, "wide": 48}.get(option, 35.5)
+if option in ("window", "wide"):
+    right = entry - 2.5
+    wall(14.75, 19, 32.5, 19, [17], walnut)
+    reception_window(19, 32.5, right, walnut, "Barrett interior")
+    wall(right, 19, 52, 19, [entry], walnut)
+else:
+    wall(14.75, 19, 52, 19, [17, entry], walnut)
+if files_x < 52:
+    wall(files_x, 19, files_x, 30, [25])
+    box("File room door", files_x, 25, 0, 0.18, 3.8, 8, walnut)
+for x in [17, entry, 21]:
     y = 30 if x == 21 else 19
-    box("Executive door", x, y, 0, 3.8, 0.18, 8, oak)
+    if option == "door" and x == entry:
+        box("Vision panel", x, y, 2.6, 3.8, 0.08, 5.4, glass)
+        box("Kick panel", x, y, 0, 3.8, 0.18, 2.6, oak)
+        shade(x - 1.9, y, x + 1.9, y, "Barrett interior", 0, -0.3, top=8.4, sill=2.6)
+    else:
+        box("Executive door", x, y, 0, 3.8, 0.18, 8, oak)
     box("Lever", x + 1.3, y, 3.2, 0.6, 0.5, 0.14, metal)
 for sign, owner in [(-1, "Whitaker"), (1, "Barrett")]:
     outside = 29 + sign * 7
@@ -487,10 +507,21 @@ chair(27, 22.2, 0, 1)
 settee(5, 24.5, 6)
 settee(13, 24.5, 3.3, -1)
 desk(9, 24.5, 2.5, 4, walnut, 1.3)
-box("Copier", 45, 21, 0, 4, 2.8, 3.5, metal)
-box("Files", 45, 28.5, 0, 8, 2, 5, slate)
+if option != "wide":
+    box("Copier", 48.5 if option == "window" else 45, 21, 0, 4, 2.8, 3.5, metal)
+    box(
+        "Files",
+        48.5 if option == "window" else 45,
+        28.5,
+        0,
+        5 if option == "window" else 8,
+        2,
+        5,
+        slate,
+    )
+if files_x == 39:
+    box("Records", 50.5, 24.5, 0, 2.1, 8, 3.2, walnut)
 box("Rug", 9, 24.5, 0.03, 12, 8, 0.04, slate)
-box("Records", 50.5, 24.5, 0, 2.1, 8, 3.2, walnut)
 group("12 • Leadership")
 box("Inlaid rug", 11, 10, 0.02, 15, 12, 0.035, felt)
 for x in (3.25, 7.25, 21.25):
@@ -584,6 +615,10 @@ def figure(name, x, y, angle=0, seated=False, m=amber):
         )
 
 
+if option:
+    # Keep the same crossing mark and glass depth in each sightline test.
+    scene.cycles.transparent_max_bounces = 24
+    figure("Crossing", 16, 60, pi / 2)
 figure("Investigator", 34, 75.2, pi)
 figure("Analyst", 39, 83.8, -0.4, False, teal)
 figure("Secretary", 27, 22.2, pi, True, teal)
@@ -706,8 +741,15 @@ for area in bpy.context.screen.areas:
         area.spaces.active.overlay.show_overlays = False
         area.spaces.active.shading.color_type = "MATERIAL"
 scene.render.resolution_percentage = 100
-bpy.ops.wm.save_as_mainfile(filepath=str(out / "OATC-C.blend"))
-args = sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else []
+if option:
+    # Only render comparison frames. Do not replace the approved design or its previews.
+    out = root / "barrett"
+    out.mkdir(exist_ok=True)
+    camera("20_Desk", (42, 6.5, 4.27), (36.8, 19, 4.27), 32)
+    cams = {"20_" + option: cams["20_Desk"], "11_" + option: cams["11_Suite"]}
+    args = []
+else:
+    bpy.ops.wm.save_as_mainfile(filepath=str(out / "OATC-C.blend"))
 scene.render.resolution_percentage = 50
 for key, o in cams.items():
     if args and key[:2] not in args:
