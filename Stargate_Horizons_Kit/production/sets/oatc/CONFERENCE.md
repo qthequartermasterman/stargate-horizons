@@ -1,6 +1,6 @@
-# Glass conference room • K proposal
+# Glass conference room • K approved layout
 
-[Review the 13 frames](conference.html). This study starts from the I episode set and leaves the J walk rehearsal separate. It retains the 34 × 26 ft glass enclosure, the entrance and the existing conference shade control. The D furniture collection stays hidden. The K arrangement awaits review.
+[Review the conference room](conference.html). This study starts from the I episode set and leaves the J walk rehearsal separate. It retains the 34 × 26 ft glass enclosure, the entrance and the existing conference shade control. The D furniture collection stays hidden. The ten-seat arrangement, seating positions and glass enclosure are approved.
 
 ## Staging
 
@@ -22,3 +22,13 @@ Open `build/K/OATC-K.blend`. Append `-- 53 58` to the build command for just the
 - Use **MOVE • Conference** controls for the individual chairs, plant, table and magnetic board. The cups and portfolios have separate **PROP** controls parented to the table.
 - Use **MOVE • AV cabinet** for the display and **MOVE • Tripod** for the lamp. Swap the map on the **K • Briefing feed** material.
 - Keyframe **Open** on **SLIDE • Conference door** from 0 to 1. Raise the conference shades before sliding the door. Keyframe the scene property **Blinds • Conference** from 0 for raised to 1 for lowered.
+
+## L • Lounge proposal
+
+[Compare the plan and matched views](conference.html). Build L separately from I to keep K intact. The low two-cushion sofa sits beside the west glass. The coffee table leaves about 7 ft 3 in to the chair backs at their current marks.
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender -b build/I/OATC-I.blend --python-exit-code 1 -P conference.py -- lounge
+```
+
+Open `build/L/OATC-L.blend`. Hide **L • Lounge** for a clear floor. The sofa, coffee table and plant have individual MOVE controls. Each coaster moves with the table and can be repositioned separately. Cameras 62 and 63 cover the sofa and entrance. Use 55, 59 and 61 for comparisons with K.

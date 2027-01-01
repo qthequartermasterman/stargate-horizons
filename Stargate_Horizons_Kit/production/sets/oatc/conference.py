@@ -9,7 +9,10 @@ from mathutils import Vector
 
 s = bpy.context.scene
 assert "I • Controls" in bpy.data.collections and "K • Room" not in bpy.data.collections
-out = Path(__file__).resolve().parent / "build" / "K"
+args = sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else []
+lounge = "lounge" in args
+version = "L" if lounge else "K"
+out = Path(__file__).resolve().parent / "build" / version
 out.mkdir(exist_ok=True)
 ft = 0.3048
 
@@ -31,9 +34,9 @@ old = bpy.data.collections["11 • Conference"]
 old.hide_viewport = old.hide_render = True
 
 
-def obj(n, p, data=None, col=room, parent=None):
+def obj(n, p, data=None, col=None, parent=None):
     o = bpy.data.objects.new(n, data)
-    col.objects.link(o)
+    (col if col is not None else room).objects.link(o)
     o.parent = parent
     o.location = p
     if data is None:
@@ -344,15 +347,123 @@ plan.data.type = "ORTHO"
 plan.data.ortho_scale = 49 * ft
 plan.data.clip_start = 72 * ft
 s.camera = west
+if lounge:
+    room = bpy.data.collections.new("L • Lounge")
+    s.collection.children.link(room)
+    cloth = bpy.data.materials["Upholstery"].copy()
+    cloth.name = "L • Petrol weave"
+    nodes = cloth.node_tree.nodes
+    surface = nodes.get("Principled BSDF")
+    tex = nodes.new("ShaderNodeTexNoise")
+    tex.inputs["Scale"].default_value = 185
+    ramp = nodes.new("ShaderNodeValToRGB")
+    ramp.color_ramp.elements[0].color = (0.019, 0.043, 0.05, 1)
+    ramp.color_ramp.elements[1].color = (0.08, 0.18, 0.184, 1)
+    cloth.node_tree.links.new(tex.outputs[0], ramp.inputs[0])
+    cloth.node_tree.links.new(ramp.outputs[0], surface.inputs["Base Color"])
+    surface.inputs["Roughness"].default_value = 0.85
+    fabric = cloth.name
+    sofa = obj("MOVE • Conference sofa", pos(34.62, 54), col=room)
+    for side in [-1, 1]:
+        for end in [-1, 1]:
+            spindle(
+                "Sofa foot",
+                (side * 1.17, end * 3.29, 0.025),
+                (side * 1.09, end * 3.26, 0.45),
+                0.063,
+                metal,
+                0.087,
+                sofa,
+            )
+        box(
+            "Rounded arm", 0.01, side * 3.49, 0.54, 3.04, 0.42, 1.62, fabric, 0.16, sofa
+        )
+        box(
+            "Seat cushion",
+            0.275,
+            side * 1.637,
+            0.92,
+            2.49,
+            3.25,
+            0.58,
+            fabric,
+            0.175,
+            sofa,
+        )
+        pad = box(
+            "Back cushion",
+            -0.876,
+            side * 1.637,
+            1.43,
+            0.53,
+            3.25,
+            1.48,
+            fabric,
+            0.19,
+            sofa,
+        )
+        pad.rotation_euler.y = -0.126
+        for y in [-0.75, 0.75]:
+            spindle(
+                "Tuft",
+                (-0.619, side * 1.637 + y, 2.13),
+                (-0.602, side * 1.637 + y, 2.13),
+                0.043,
+                black,
+                parent=sofa,
+            )
+    box("Ash rail", 0, 0, 0.4, 2.91, 7.27, 0.17, wood, 0.045, sofa)
+    box("Upholstered deck", 0, 0, 0.55, 2.99, 6.66, 0.386, fabric, 0.085, sofa)
+    box("Low back", -1.327, 0, 0.55, 0.41, 7.35, 2.19, fabric, 0.14, sofa)
+    coffee = obj("MOVE • Conference coffee table", pos(38.68, 54), col=room)
+    box("Walnut coffee top", 0, 0, 1.277, 2.1, 4.6, 0.148, wood, 0.07, coffee)
+    for side in [-1, 1]:
+        box(
+            "Sled foot", 0, side * 1.84, 0.025, 1.58, 0.098, 0.083, metal, 0.026, coffee
+        )
+        for x in [-0.74, 0.74]:
+            box(
+                "Sled upright",
+                x,
+                side * 1.84,
+                0.07,
+                0.097,
+                0.098,
+                1.22,
+                metal,
+                0.024,
+                coffee,
+            )
+    for j in range(2):
+        coaster = obj(
+            "PROP • Coaster " + str(j + 1),
+            Vector((0.32, -0.83 + j * 0.77, 1.425)) * ft,
+            col=room,
+            parent=coffee,
+        )
+        spindle(
+            "Leather disc",
+            (0, 0, 0),
+            (0, 0, 0.026),
+            0.186,
+            "Cognac leather",
+            parent=coaster,
+        )
+    plant = obj("MOVE • Sofa plant", pos(35.35, 47.78), col=room)
+    duplicate_parts(pot, plant)
+    plant.scale = (0.86,) * 3
+    plant.rotation_euler.z = 1.7
+    close = shot("62_Sofa", (44, 59.7, 4.42), (35.55, 53.25, 1.98), 26)
+    approach = shot("63_Approach", (40.5, 65.1, 5.22), (41.7, 51.7, 3.2), 22)
+    s.camera = approach
 s.render.filepath = "//frame_"
 marks.hide_render = True
 bpy.context.preferences.filepaths.save_version = 0
-bpy.ops.wm.save_as_mainfile(filepath=str(out / "OATC-K.blend"))
+bpy.ops.wm.save_as_mainfile(filepath=str(out / f"OATC-{version}.blend"))
 s.render.resolution_percentage = 50
 s.render.use_persistent_data = True
 s.cycles.samples = 12
-args = sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else []
-for cam, cast, closed in [
+views = [
     (skyline, 0, 0),
     (skyline, 1, 0),
     (west, 0, 0),
@@ -366,13 +477,24 @@ for cam, cast, closed in [
     (hall, 1, 0),
     (hall, 1, 1),
     (west, 1, 1),
-]:
+]
+if lounge:
+    args.remove("lounge")
+    views = [
+        (close, 0, 0),
+        (approach, 1, 0),
+        (skyline, 0, 0),
+        (plan, 1, 0),
+        (cross, 1, 0),
+        (close, 0, 1),
+    ]
+for cam, cast, closed in views:
     if args and cam.name[:2] not in args:
         continue
     marks.hide_render = not cast
     s.camera = cam
     s["Blinds • Conference"] = float(closed)
-    door["Open"] = float(cam == doorway)
+    door["Open"] = float(cam in (doorway, approach) if lounge else cam == doorway)
     door.update_tag()
     s.update_tag()
     bpy.context.view_layer.update()
