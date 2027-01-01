@@ -76,3 +76,7 @@ Open build/N/OATC-N.blend. Use OPEN • Counsel → Open for the door and the sc
 ## Visitor reception and interviews
 
 [Review O](arrivals.html) · [Rebuild and staging notes](ARRIVALS.md). The visitor counter faces the elevators. Observation opens only to the north staff gallery. Interviews 1 and 2 each have a staff entrance on that gallery and a visitor entrance off the lobby. Interviews 3 and 4 open only to the lobby. Interview 4 is furnished for witness conversations. The Front Range mural above the waiting sofa is approved. Retain its illustrated style through final detailing.
+
+## Technical lab and evidence
+
+[Review P](lab.html) · [Scene notes](LAB.md). Proposed for review, a shared examination island sits between five smaller workstations. Intake connects the lab to evidence storage. Keep the origin of advanced components off the set.

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OATC • Device lab and evidence</title>
+<style>
+body{background:#162125;color:#f4f1ea;font:16px/1.5 system-ui;margin:4vh auto;width:94vw;max-width:1920px}
+h1{font-size:22px;margin:0 auto 0 0}header,nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button{font:inherit;background:#223137;color:inherit;border:1px solid #4e666c;border-radius:5px;padding:6px 12px;cursor:pointer}
+button[aria-pressed=true]{background:#b4dbd3;color:#162125}
+main{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem auto}
+img{width:100%;display:block;margin-top:6px}
+a{color:#accecb}main a{text-decoration:none}footer{font-size:14px;color:#b8c9cb}
+@media(max-width:800px){main{grid-template-columns:1fr}}
+</style>
+<header><h1>OATC &nbsp; / &nbsp; Device lab and evidence</h1><nav></nav></header>
+<main></main><p></p>
+<footer>P · Select a frame for full size. <a href="build/P/100_Plan.png">Plan</a> · <a href="LAB.md">Scene notes</a> · <a href="BLOCKOUT.md#source-credits-to-retain-with-derived-work">Credits</a></footer>
+<script>
+const views=[
+ ['Lab','94_Lab','Examination island','101_Reverse','Back toward the staff gallery','Five instrument and prep stations surround a standing workbench. The long side faces the windows so the two leads can share the frame.'],
+ ['Discovery','95_Pair','Examiner and investigator','96_Module','Exhibit insert','The ribbed module is a movable sample exhibit. The two marks leave space between them for someone to lean in.'],
+ ['Intake','97_Intake','Case handoff','102_Copy','Photography and logging','The agent enters from the staff gallery. The receiving position is on the north side of the counter, facing the agent.'],
+ ['Storage','98_Transfer','Through intake from the lab','100_Plan','Transfer doors and staff gallery','Both transfer doors are open for the sightline test. The storage room has a single entrance through intake.'],
+ ['Shelving','99_Archive','Cross aisle','103_Aisle','Looking north','Six shelf units flank the cross aisle. Both frames use the separate storage shades.']
+]
+function show(i){
+ const [,a,label,b,title,note]=views[i]
+ document.querySelector('main').replaceChildren(...[[a,label],[b,title]].map(([file,caption])=>{
+  const link=document.createElement('a'),img=new Image()
+  link.textContent=img.alt=caption
+  img.src=link.href='build/P/'+file+'.png'
+  link.append(img)
+  return link
+ }))
+ document.querySelector('p').textContent=note
+ document.querySelectorAll('button').forEach((button,j)=>button.setAttribute('aria-pressed',i===j))
+}
+views.forEach(([name],i)=>{
+ const button=document.createElement('button')
+ button.textContent=name
+ button.onclick=()=>show(i)
+ document.querySelector('nav').append(button)
+})
+show(0)
+</script>
+</html>
