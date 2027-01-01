@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OATC • Case review</title>
+<style>
+body{background:#162125;color:#f4f1ea;font:16px/1.5 system-ui;margin:4vh auto;width:94vw;max-width:1920px}
+h1{font-size:22px;margin:0 auto 0 0}header,nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button{font:inherit;background:#223137;color:inherit;border:1px solid #4e666c;border-radius:5px;padding:6px 12px;cursor:pointer}
+button[aria-pressed=true]{background:#b4dbd3;color:#162125}
+main{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem auto}
+img{width:100%;display:block;margin-top:6px}
+a{color:#accecb}main a{text-decoration:none}footer{font-size:14px;color:#b8c9cb}
+@media(max-width:800px){main{grid-template-columns:1fr}}
+</style>
+<header><h1>OATC &nbsp; / &nbsp; Evidence table</h1><nav>
+<button>Team coverage</button><button>Floor layout</button><button>From the table</button><button>From the aisle</button><button>Set details</button>
+</nav></header>
+<main></main>
+<p></p>
+<footer>H &nbsp; / &nbsp; Blocking study · Click a frame for full size. Fictional case inserts. &nbsp; <a href="field.html#arms">Approved desks</a> · <a href="BLOCKOUT.md">Credits</a></footer>
+<script>
+const buttons=document.querySelectorAll('button')
+const shots=['','43_Floor','45_Boards','44_Denver']
+function show(i){
+ const shot=shots[i]
+ const pair=i===0?[['44_Denver','Through the boards toward Denver'],['46_Table','Across the table']]:
+ i===4?[['44_Denver-clear','Table without stand-ins'],['47_Inserts-clear','Timeline detail']]:
+ [[shot+'-original','G · Original board positions'],[shot,'H · Angled boards']]
+ document.querySelector('main').replaceChildren(...pair.map(([name,label])=>{
+  const a=document.createElement('a'),img=new Image()
+  a.textContent=img.alt=label
+  img.src=a.href='build/H/'+name+'.png'
+  a.append(img)
+  return a
+ }))
+ document.querySelector('p').textContent=[
+ 'Four standing marks around the same 13 × 5 ft table. Both short ends stay open.',
+ 'Both boards turn inward by 18°. The table, camera and standing marks stay in place.',
+ 'Looking east from above the tabletop. Compare how much of the second board fits in the frame.',
+ 'The dark panel on the left is the back of the original timeline board. Both frames use the same 32 mm lens and camera position.',
+ 'The center stays available for episode props. The timeline and inventory are replaceable paper inserts.'
+ ][i]
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+}
+buttons.forEach((b,i)=>b.onclick=()=>show(i))
+show(0)
+</script>
+</html>

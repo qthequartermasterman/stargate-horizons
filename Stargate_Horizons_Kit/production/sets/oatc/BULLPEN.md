@@ -74,3 +74,18 @@ Generate G from F to write build/G/OATC-G.blend and eight frames. The F scene st
 ```sh
 /Applications/Blender.app/Contents/MacOS/Blender -b build/F/OATC-F.blend --python-exit-code 1 -P arms.py
 ```
+
+## H • Evidence table proposal
+
+[Compare the board positions](case.html). Keep the G table at 13 × 5 ft with its center clear. Marcus and Maya stand along the north edge, Elena and Owen along the south. These are sample marks. Both short ends remain open for an arrival or a move to the boards.
+
+The proposed boards sit 7.5 ft east of the table end at their centers, turned inward 18° each. Camera 44 looks through the opening toward the skyline. In the original positions, the back of a board blocks this particular angle. Camera 45 looks east from above the table. The three matched comparisons share lenses, marks and fictional paper inserts. The timeline and inventory are temporary graphics with no story continuity attached.
+
+Build after G from this directory.
+
+```sh
+uv run --with 'pillow>=10.1' python case_prints.py
+/Applications/Blender.app/Contents/MacOS/Blender -b build/G/OATC-G.blend --python-exit-code 1 -P case_review.py
+```
+
+Open build/H/OATC-H.blend. Use MOVE • Review table, MOVE • Board 78 and MOVE • Board 89 for independent placement. Board numbers refer to their original positions. Enable H • Marks for renders to show the four stand-ins and move each with its MARK control. Keep the original scale collection hidden to avoid duplicate people. H • Coverage contains the five cameras. The generated scene and nine stills stay local.
