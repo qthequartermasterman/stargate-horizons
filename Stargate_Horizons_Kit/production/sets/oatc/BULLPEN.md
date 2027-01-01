@@ -102,3 +102,13 @@ Build H first. The first pass photographs four props from the set. The second pa
 - Move the entire arrangement with MOVE • Review table. Its nine top-level PROP controls move four folders, two bins and three markers. Nested Report and Lid controls separate the reports and lids. Lift a prop before moving it across another one. For a handoff, preserve its world transform when changing parents.
 - MOVE • Board 78 and MOVE • Board 89 carry their dressing. Each PROP • Board card carries its own magnet. Move the yellow notes individually. MOVE • Writing controls the editable curves on each board.
 - MOVE • Smart board parks south of the physical pair. Keyframe its Signal view custom property from 0 (map) to 1 (plot). Use constant interpolation for a cut or linear for a dissolve. Time the change to the actor’s touch. There is no automatic touch detection. Replace the image textures in I • Map and signal for an episode.
+
+## Walk-and-talk proposals
+
+[Play or scrub five walks](routes.html) over the I floor. Start with the executive reception walk. Rehearse the plant beside the conference glass in single file and test a two-shot after the column. For the longer arrival, consider a cut in the north gallery. The map assumes 3.5 ft/s and omits pauses, door movement and acceleration. The lines are proposed paths for one person. Test the second actor and camera separately before locking a shot.
+
+Regenerate the overhead plate after building I. The script changes only the in-memory view and writes build/I/Routes.png.
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender -b build/I/OATC-I.blend --python-exit-code 1 -P routes.py
+```

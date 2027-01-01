@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OATC • Walk-and-talk routes</title>
+<style>
+body{background:#112023;color:#f5f1e9;font:16px/1.5 system-ui;margin:3vh auto;width:min(95vw,1450px)}
+h1{font-size:22px}h2{font-size:19px;margin-bottom:6px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:22px}
+svg{width:100%;max-height:82vh;background:#0c1618}
+button{background:#203538;color:inherit;font:inherit;border:1px solid #476065;border-radius:6px;padding:8px 11px;cursor:pointer;text-align:left}
+nav{display:grid;gap:5px}
+button[aria-pressed=true]{background:#a9dfd4;color:#142427}
+a,small,output{color:#b9dfd7}
+input{display:block;width:100%;accent-color:#ffd77c;margin:1rem 0}
+text{font:bold 2.1px system-ui;fill:white;paint-order:stroke;stroke:#142427;stroke-width:.64;stroke-linejoin:round}
+@media(max-width:800px){main{display:block}svg{max-height:49vh}nav{grid-template-columns:1fr 1fr}}
+</style>
+<h1>OATC &nbsp; / &nbsp; Walking the floor</h1>
+<main>
+<svg viewBox="-3 -3 216 166" role="img" aria-label="Top view of the set with a gold route from a white circle to a gold square. North is up.">
+<image href="build/I/Routes.png" x="-3" y="-3" width="216" height="166"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline id="under" stroke="#1a2429" stroke-width="1.7"/><polyline id="line" stroke="#ffcf62" stroke-width=".88"/></g>
+<circle id="start" r="1.25" fill="white" stroke="#142427" stroke-width=".4"/>
+<rect id="end" width="2.5" height="2.5" fill="#ffcf62" stroke="#142427" stroke-width=".4"/>
+<circle id="walker" r="1.5" fill="#66fff0" stroke="#142427" stroke-width=".5"/>
+<g id="labels"><text x="3" y="27">Executive reception</text><text x="37" y="50">Conference</text>
+<text x="4" y="70">Team desks</text><text x="31" y="86">Evidence</text><text x="3" y="98">Field kit</text>
+<text x="52" y="83">Boards</text><text x="108" y="85">Elevators</text><text x="88" y="34">North gallery</text><text x="150" y="66">Reception</text></g>
+</svg>
+<section>
+<nav></nav>
+<h2></h2><output></output>
+<input type="range" min="0" max="1000" value="0" aria-label="Position along route">
+<button id="play">Walk route</button>
+<p></p>
+<small>White circle to gold square. Timing assumes 3.5 ft/s with no pauses. The dot marks one path through the set. Door swings, actors and camera clearance still need rehearsal. North is up.</small>
+<br><br><a href="case.html">Case boards</a> · <a href="BLOCKOUT.md">Credits</a>
+</section>
+</main>
+<script>
+const routes=[
+ ['Executive reception → team','The everyday check-in',[[21,30],[24,38],[24,46],[30.15,53],[30.15,60],[25,66],[25,74]],
+ 'Start on Whitaker or Barrett at the shared doorway. Let the second person join in the gallery. Track alongside the conference glass, fall into single file at the plant and turn to reveal the desks at the column.'],
+ ['Desks → evidence table','The discovery',[[24.6,74],[26,75],[30,75],[36,75]],
+ 'Pick up Maya beside her chair. She can finish one short line before reaching the file. Hold the camera between the boards and let the others join the frame.'],
+ ['Evidence → conference','The change in tone',[[32,75],[36,72],[40.5,70],[40.5,66]],
+ 'Travel along the north edge of the table. Stop at the glass door and let the second person catch up. Save the sensitive line for inside, with privacy secured.'],
+ ['Evidence → field kit','The callout',[[39,83.7],[31,85],[25,89.5],[15,89.5],[11,91]],
+ 'Follow the pair around the south side of Owen’s bench. Let one peel off toward the gear while the other finishes the thought. Cut on the bag coming off the cart.'],
+ ['Elevators → evidence','The arrival',[[128,75],[128,80],[140,80],[140,35],[71.5,35],[71.5,68.4],[65,68.4],[54.5,69.5],[54.5,79.5],[45,79.5]],
+ 'Start facing reception. Cut on the turn into the north gallery. Pick up at the end of the core, then look west through the boards for the Denver reveal. A continuous take needs a substantial conversation.']
+]
+const el=s=>document.querySelector(s),line=el('#line'),slider=el('input'),play=el('#play')
+let duration,frame
+function stop(){cancelAnimationFrame(frame);play.textContent='Walk route'}
+function locate(){
+ const p=line.getPointAtLength(line.getTotalLength()*slider.value/1000)
+ el('#walker').setAttribute('transform','translate('+p.x+' '+p.y+')')
+}
+function select(i){
+ stop()
+ const [title,beat,pts,note]=routes[i]
+ el('svg').setAttribute('viewBox',i===4?'-3 -3 216 166':'0 15 74 90')
+ for(const path of [line,el('#under')])path.setAttribute('points',pts.join(' '))
+ el('#start').setAttribute('transform','translate('+pts[0]+')')
+ el('#end').setAttribute('transform','translate('+pts.at(-1)+') translate(-1.25 -1.25)')
+ duration=line.getTotalLength()/3.5
+ el('output').textContent=Math.round(line.getTotalLength())+' ft · about '+Math.round(duration)+' seconds'
+ el('h2').textContent=beat
+ el('p').textContent=note
+ slider.value=0
+ locate()
+ document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))
+}
+routes.forEach(([name],i)=>{const b=document.createElement('button');b.textContent=name;b.onclick=()=>select(i);el('nav').append(b)})
+slider.oninput=()=>{stop();locate()}
+play.onclick=()=>{
+ if(play.textContent==='Pause')return stop()
+ if(+slider.value===1000)slider.value=0
+ const t=performance.now()-slider.value*duration
+ play.textContent='Pause'
+ function step(now){slider.value=(now-t)/duration;locate();if(+slider.value<1000)frame=requestAnimationFrame(step);else stop()}
+ frame=requestAnimationFrame(step)
+}
+select(0)
+</script>
+</html>
