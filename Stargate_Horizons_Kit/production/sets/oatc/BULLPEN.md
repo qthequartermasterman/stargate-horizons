@@ -105,7 +105,7 @@ Build H first. The first pass photographs four props from the set. The second pa
 
 ## Walk-and-talk proposals
 
-[Play or scrub five walks](routes.html) over the I floor. Start with the executive reception walk. Rehearse the plant beside the conference glass in single file and test a two-shot after the column. For the longer arrival, consider a cut in the north gallery. The map assumes 3.5 ft/s and omits pauses, door movement and acceleration. The lines are proposed paths for one person. Test the second actor and camera separately before locking a shot.
+[Play or scrub five walks](routes.html) over the I floor. For Route 1 use the approved J blocking below. The I map predates the paired walk. For the longer arrival, consider a cut in the north gallery. The map assumes 3.5 ft/s and omits pauses, door movement and acceleration. The lines are proposed paths for one person. Test the second actor and camera separately before locking a shot.
 
 Regenerate the overhead plate after building I. The script changes only the in-memory view and writes build/I/Routes.png.
 
@@ -115,9 +115,9 @@ Regenerate the overhead plate after building I. The script changes only the in-m
 
 ## J • Executive reception to the bullpen
 
-[Review the continuous take](walk.html) with frame stepping or open build/J/OATC-J.blend. J is a blocking experiment derived from I. Only J moves the gallery plant from (26, 57) to (29.65, 62.1) ft. Use MOVE • Gallery plant to adjust the whole plant. The earlier map shows the I position.
+[Review the continuous take](walk.html) with frame stepping or open build/J/OATC-J.blend. J is the approved camera and blocking reference for Route 1. For this shot, J moves the gallery plant from (26, 57) to (29.65, 62.1) ft. Use MOVE • Gallery plant to adjust the whole plant. The earlier map shows the I position.
 
-Whitaker (teal) and Barrett (ochre) start outside executive reception already walking. They pass the first pier together. Whitaker looks toward the cluster at about 9.7 seconds. The 32 mm camera begins its pan just after her look and eases into the new composition. The last second holds for the team's response. The stand-ins have baked poses for judging movement and framing. The seated team is static. Replace the stand-ins with cast rigs for performance and recheck clearance in costume.
+Whitaker (teal) and Barrett (ochre) start outside executive reception already walking. They pass the first pier together. Whitaker looks toward the cluster at about 9.7 seconds. The 32 mm camera begins its pan at 10.85 seconds and settles at 14 seconds. The last second holds for the team's response. The stand-ins have baked poses for judging movement and framing. The seated team is static. Replace the stand-ins with cast rigs for performance and recheck clearance in costume.
 
 Run from this directory after building I. For a few test frames append `-- preview` to the Blender command. Render the complete sequence before encoding. The silent 640 × 360 Cycles proxy uses two samples per frame. The saved Blender scene retains the source render resolution. FFmpeg holds the last image for frames 337–360, matching the Blender timeline.
 

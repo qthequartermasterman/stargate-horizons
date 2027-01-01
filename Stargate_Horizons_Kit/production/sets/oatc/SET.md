@@ -45,7 +45,7 @@ The [evidence table layout](case.html) in H is approved. Preserve the opening to
 
 The director draws on classical cinematography and *The Expanse*. Favor smooth, sustained takes. Give each camera move a reason in the scene. An eyeline, a change of speaker or an emerging piece of evidence can lead the audience to the next composition. Let the camera settle when the information is clear. Use a cut or an orbit when the change of perspective serves a specific dramatic purpose.
 
-In the [gallery rehearsal](walk.html), Whitaker notices the team before the camera pans to include them. The desk cluster becomes the destination of the conversation.
+In the [approved gallery shot J](walk.html), Whitaker notices the team before the camera pans to include them. The desk cluster becomes the destination of the conversation.
 
 ## Working frame
 
