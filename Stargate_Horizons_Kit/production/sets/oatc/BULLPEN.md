@@ -4,7 +4,7 @@
 
 ## Approved team cluster
 
-Start future bullpen work from `build/G/OATC-G.blend`. It includes the approved desk cluster, field station and monitor layout. Keep the four close enough for a seated exchange. The outer aisles carry foot traffic. See the build sequence below.
+G is the desk baseline. Use the I scene below for episode dressing. It includes the approved desk cluster, field station and monitor layout. Keep the four close enough for a seated exchange. The outer aisles carry foot traffic. See the build sequence below.
 
 ## Original E blocking
 
@@ -75,11 +75,11 @@ Generate G from F to write build/G/OATC-G.blend and eight frames. The F scene st
 /Applications/Blender.app/Contents/MacOS/Blender -b build/F/OATC-F.blend --python-exit-code 1 -P arms.py
 ```
 
-## H • Evidence table proposal
+## H • Approved evidence table layout
 
 [Compare the board positions](case.html). Keep the G table at 13 × 5 ft with its center clear. Marcus and Maya stand along the north edge, Elena and Owen along the south. These are sample marks. Both short ends remain open for an arrival or a move to the boards.
 
-The proposed boards sit 7.5 ft east of the table end at their centers, turned inward 18° each. Camera 44 looks through the opening toward the skyline. In the original positions, the back of a board blocks this particular angle. Camera 45 looks east from above the table. The three matched comparisons share lenses, marks and fictional paper inserts. The timeline and inventory are temporary graphics with no story continuity attached.
+The approved boards sit 7.5 ft east of the table end at their centers, turned inward 18° each. Camera 44 looks through the opening toward the skyline. In the original positions, the back of a board blocks this particular angle. Camera 45 looks east from above the table. The three matched comparisons share lenses, marks and fictional paper inserts. The timeline and inventory are temporary graphics with no story continuity attached.
 
 Build after G from this directory.
 
@@ -89,3 +89,16 @@ uv run --with 'pillow>=10.1' python case_prints.py
 ```
 
 Open build/H/OATC-H.blend. Use MOVE • Review table, MOVE • Board 78 and MOVE • Board 89 for independent placement. Board numbers refer to their original positions. Enable H • Marks for renders to show the four stand-ins and move each with its MARK control. Keep the original scale collection hidden to avoid duplicate people. H • Coverage contains the five cameras. The generated scene and nine stills stay local.
+
+## I • Mobile boards and tabletop controls
+
+Build H first. The first pass photographs four props from the set. The second packs those pictures into build/I/OATC-I.blend and generates six [review frames](case.html). The imagery, handwriting and smart board pages are fictional placeholders.
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender -b build/H/OATC-H.blend --python-exit-code 1 -P board_photos.py
+/Applications/Blender.app/Contents/MacOS/Blender -b build/H/OATC-H.blend --python-exit-code 1 -P boards.py
+```
+
+- Move the entire arrangement with MOVE • Review table. Its nine top-level PROP controls move four folders, two bins and three markers. Nested Report and Lid controls separate the reports and lids. Lift a prop before moving it across another one. For a handoff, preserve its world transform when changing parents.
+- MOVE • Board 78 and MOVE • Board 89 carry their dressing. Each PROP • Board card carries its own magnet. Move the yellow notes individually. MOVE • Writing controls the editable curves on each board.
+- MOVE • Smart board parks south of the physical pair. Keyframe its Signal view custom property from 0 (map) to 1 (plot). Use constant interpolation for a cut or linear for a dissolve. Time the change to the actor’s touch. There is no automatic touch detection. Replace the image textures in I • Map and signal for an episode.

@@ -15,22 +15,25 @@ a{color:#accecb}main a{text-decoration:none}footer{font-size:14px;color:#b8c9cb}
 </style>
 <header><h1>OATC &nbsp; / &nbsp; Evidence table</h1><nav>
 <button>Team coverage</button><button>Floor layout</button><button>From the table</button><button>From the aisle</button><button>Set details</button>
-</nav></header>
+<button>Current layout</button><button>Whiteboards</button><button>Smart board</button></nav></header>
 <main></main>
 <p></p>
-<footer>H &nbsp; / &nbsp; Blocking study · Click a frame for full size. Fictional case inserts. &nbsp; <a href="field.html#arms">Approved desks</a> · <a href="BLOCKOUT.md">Credits</a></footer>
+<footer>H–I &nbsp; / &nbsp; Case review · Click a frame for full size. Fictional case inserts. &nbsp; <a href="field.html#arms">Approved desks</a> · <a href="BLOCKOUT.md">Credits</a></footer>
 <script>
 const buttons=document.querySelectorAll('button')
 const shots=['','43_Floor','45_Boards','44_Denver']
 function show(i){
  const shot=shots[i]
- const pair=i===0?[['44_Denver','Through the boards toward Denver'],['46_Table','Across the table']]:
+ const pair=i===5?[['48_All','Two whiteboards and the mobile display'],['44_Denver','Reverse through the opening']]:
+ i===6?[['49_Dock','Dock 2 · pickup window'],['50_Relay','Relay · signal check']]:
+ i===7?[['51_Smart','Map'],['51_Smart-signal','Signal plot']]:
+ i===0?[['44_Denver','Through the boards toward Denver'],['46_Table','Across the table']]:
  i===4?[['44_Denver-clear','Table without stand-ins'],['47_Inserts-clear','Timeline detail']]:
  [[shot+'-original','G · Original board positions'],[shot,'H · Angled boards']]
  document.querySelector('main').replaceChildren(...pair.map(([name,label])=>{
   const a=document.createElement('a'),img=new Image()
   a.textContent=img.alt=label
-  img.src=a.href='build/H/'+name+'.png'
+  img.src=a.href=(i>=5?'build/I/':'build/H/')+name+'.png'
   a.append(img)
   return a
  }))
@@ -39,11 +42,14 @@ function show(i){
  'Both boards turn inward by 18°. The table, camera and standing marks stay in place.',
  'Looking east from above the tabletop. Compare how much of the second board fits in the frame.',
  'The dark panel on the left is the back of the original timeline board. Both frames use the same 32 mm lens and camera position.',
- 'The center stays available for episode props. The timeline and inventory are replaceable paper inserts.'
+ 'The center stays available for episode props. The timeline and inventory are replaceable paper inserts.',
+ 'I · The smart board parks south of the two angled whiteboards. The tabletop props and all three boards move independently.',
+ 'I · Each photograph or report moves with its magnet. The marker strokes are editable curves.',
+ 'I · Keyframe Signal view on MOVE • Smart board. Set it to 0 for the map or 1 for the signal plot.'
  ][i]
  buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
 }
 buttons.forEach((b,i)=>b.onclick=()=>show(i))
-show(0)
+show(5)
 </script>
 </html>
