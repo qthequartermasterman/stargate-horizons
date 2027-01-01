@@ -1,12 +1,12 @@
 # OATC | Season 1 set direction
 
-Producer approved Plan A and City Park West. Use the full 20th floor of a fictional commercial tower, with real Denver geography and a west-facing skyline. Verify placement against actual heights and terrain before locking the site. The [plan](plan-A.svg) governs layout. The original reference images guide the look, followed by photographic drafts. Neither establishes exact geometry.
+Producer approved Plan A and the downtown view from City Park West site B. Use the full 20th floor of a fictional commercial tower, with real Denver geography and a west-facing skyline. Keep site B and the original window and column rhythm for the next pass. The [plan](plan-A.svg) governs layout. The original reference images guide the look, followed by photographic drafts. Neither establishes exact geometry.
 
 ## Denver and the floor plan
 
 The Office of Advanced Technology Crimes occupies 33,600 square feet (210 × 160 ft). The [floor plan preview](plan-A.png) shows the primary team on the west side, leadership along the north, shared investigations to the south and visitor reception to the east. Use the [location references](../../../references/locations/oatc/LAYOUT.md) for atmosphere and materials.
 
-Denver still looks mostly like real Denver. Two decades of advanced technology growth have changed parts of the city enough to support a new tower in City Park West. Proximity to Stargate Command helped drive that growth. That connection is classified. Test locations near East 17th Avenue with one shared 3D skyline and Front Range terrain. Check views from the bullpen, conference room and Whitaker’s office as the camera moves.
+Denver still looks mostly like real Denver. Two decades of advanced technology growth have changed parts of the city enough to support a new tower in City Park West. Proximity to Stargate Command helped drive that growth. That connection is classified. Use one shared 3D skyline and Front Range terrain. Check views from the bullpen, conference room and Whitaker’s office as the camera moves.
 
 ## Opening season
 
@@ -15,6 +15,10 @@ About 18 months in operation, 75–100 staff. Established routines and lived-in 
 Follow [the world bible](../../../../project/world-bible-v4.txt), section 10. Familiar 2026 silhouettes, remarkable power density, materials and specialized hardware. A quiet hover drone can appear as human engineering. Secret origins stay offscreen. No public teleportation or flying cars.
 
 Consumer computers should look ordinary. Show advances through what equipment can do, how long it runs and how little space it needs. Human industry has benefited indirectly from decades of access to Ancient and Asgard knowledge. Crystal storage in a specialized server is a possible design idea, pending review. Keep the origins of any such technology out of ordinary OATC scenes.
+
+## Leadership and privacy
+
+Whitaker and Barrett deliberately chose a warm working office that can accommodate sensitive conversations. They understand the proximity to classified work. Almost all employees are unaware of the Stargate connection. Use discreet built-ins, separate private restrooms and wardrobes, and one shared secretary and waiting area. Raise blinds by default. Lower them for glare or privacy as motivated by the scene. Sensitive conversations should play behind closed doors with sightlines controlled. Do not imply the office is cleared for every kind of classified briefing.
 
 ## Continuity props
 
@@ -27,7 +31,7 @@ Consumer computers should look ordinary. Show advances through what equipment ca
 
 Animate characters and camera moves in Blender before AI finishing. Use only free assets cleared for commercial use and track attribution. Organize rooms into Blender collections at real scale. Provide removable walls and ceilings, operable doors and blinds, movable chairs and case boards, editable screens and independently controlled practical lights. Keep named cameras, lightweight viewport settings and a full-quality Cycles setup. Plan morning, midday, golden hour, overcast and night. Seasons can wait.
 
-[Review A](BLOCKOUT.md) covers geographic sightlines and the architectural blockout. Detailed rooms follow approval.
+[Review B](BLOCKOUT.md) covers geographic sightlines and the architectural blockout. Detailed rooms follow approval.
 
 ## Working frame
 

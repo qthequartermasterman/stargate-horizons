@@ -1,4 +1,4 @@
-"""Blender 5 • OATC Plan A. Plan coordinates in feet, scene in metres."""
+"""Blender 5 • OATC Revision B. Plan coordinates in feet, scene in metres."""
 
 import json
 import sys
@@ -8,7 +8,9 @@ from pathlib import Path
 import bpy
 from mathutils import Vector
 
-out = Path(__file__).resolve().parent / "build"
+root = Path(__file__).resolve().parent / "build"
+out = root / "B"
+out.mkdir(parents=True, exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
 scene.unit_settings.system = "METRIC"
@@ -185,18 +187,91 @@ for y in (0, 160):
         box("Pier", x, y, 0, 2, 2, H)
 
 
+walnut = mat("Director • walnut", (0.24, 0.098, 0.046))
+linen = mat("Roll shade", (0.57, 0.53, 0.43))
+felt = mat("Upholstery", (0.08, 0.22, 0.21))
+shade_mesh = cube.copy()
+for v in shade_mesh.vertices:
+    v.co.z -= 0.5
+
+
+def shade(a, b, u, v, zone, dx, dy):
+    key = "Blinds • " + zone
+    if key not in scene:
+        scene[key] = 0.0
+        scene.id_properties_ui(key).update(
+            min=0.0, max=1.0, description="0 open / 1 lowered"
+        )
+    w, d = abs(u - a) or 0.055, abs(v - b) or 0.055
+    x, y = (a + u) / 2 + dx, (b + v) / 2 + dy
+    box("Cassette • " + zone, x, y, H - 0.54, max(0.35, w), max(0.35, d), 0.48, metal)
+    o = part(key, pos(x, y, H - 0.4), (w * ft, d * ft, 0.1 * ft), linen, shade_mesh)
+    drv = o.driver_add("scale", 2).driver
+    var = drv.variables.new()
+    var.name = "drop"
+    var.targets[0].id_type = "SCENE"
+    var.targets[0].id = scene
+    var.targets[0].data_path = f'["{key}"]'
+    drv.expression = f"{ft}*(0.14+{H - 0.56}*drop)"
+
+
 def glazing(x, y, X, Y, count, door=-1):
     for i in range(count):
         a = x + (X - x) * i / count
         b = y + (Y - y) * i / count
         u = x + (X - x) * (i + 1) / count
         v = y + (Y - y) * (i + 1) / count
+        if x == X and x in (0, 210):
+            zone = (
+                ("Whitaker" if b < 19 else "Executive reception" if b < 30 else "West")
+                if x == 0
+                else "East"
+            )
+            if x == 0 and b < 30 < v:
+                shade(a, b, u, 30, "Executive reception", 0.43, 0)
+                shade(a, 30, u, v, "West", 0.43, 0)
+            elif x == 0 and b < 19 < v:
+                shade(a, b, u, 19, "Whitaker", 0.43, 0)
+                shade(a, 19, u, v, "Executive reception", 0.43, 0)
+            else:
+                shade(a, b, u, v, zone, 0.43 if x == 0 else -0.43, 0)
+        elif y == Y and y in (0, 160):
+            zone = (
+                "South"
+                if y
+                else "Whitaker"
+                if a < 29
+                else "Barrett"
+                if a < 52
+                else "Meetings"
+                if a < 90
+                else "North"
+            )
+            if y == 0 and a < 29 < u:
+                shade(a, b, 29, v, "Whitaker", 0, 0.43)
+                shade(29, b, u, v, "Barrett", 0, 0.43)
+            elif y == 0 and a < 52 < u:
+                shade(a, b, 52, v, "Barrett", 0, 0.43)
+                shade(52, b, u, v, "Meetings", 0, 0.43)
+            else:
+                shade(a, b, u, v, zone, 0, 0.43 if y == 0 else -0.43)
+        else:
+            shade(
+                a,
+                b,
+                u,
+                v,
+                "Conference",
+                0.4 if x == X == 32 else -0.4 if x == X else 0,
+                0.4 if y == Y == 40 else -0.4 if y == Y else 0,
+            )
         box("Mullion", a, b, 0, 0.23, 0.23, H, black)
         segment("Transom", a, b, u, v, 8.9, 0.14, black, 0.16)
         if i != door:
             segment("Glazing", a, b, u, v, 0.22, H - 0.22, glass, 0.04)
             segment("Sill", a, b, u, v, 0, 0.22, black, 0.25)
         else:
+            segment("Closed glass door", a, b, u, v, 0, 8.9, glass, 0.06)
             segment("Door head", a, b, u, v, 8.95, H - 8.95, glass, 0.04)
 
 
@@ -208,10 +283,36 @@ for side, y in [("North", 0), ("South", 160)]:
     glazing(0, y, 210, y, 35)
 
 group("03 • North rooms")
-wall(0, 30, 165, 30, [20.3, 45, 65, 84, 99, 117, 145])
+wall(0, 30, 165, 30, [21, 65, 84, 99, 117, 145])
 wall(165, 30, 210, 30, [175])
-for x in [29, 52, 71, 90, 108, 126, 165, 186]:
+for x in [52, 71, 90, 108, 126, 165, 186]:
     wall(x, 0, x, 30, [15] if x >= 165 else [])
+group("03 • Executive suite")
+# One open reception across both offices. Offset office doors from the lobby entry.
+wall(29, 0, 29, 19)
+wall(0, 19, 52, 19, [17, 35.5], walnut)
+wall(39, 19, 39, 30, [25])
+box("File room door", 39, 25, 0, 0.18, 3.8, 8, walnut)
+for x in [17, 35.5, 21]:
+    y = 30 if x == 21 else 19
+    box("Executive door", x, y, 0, 3.8, 0.18, 8, oak)
+    box("Lever", x + 1.3, y, 3.2, 0.6, 0.5, 0.14, metal)
+for sign, owner in [(-1, "Whitaker"), (1, "Barrett")]:
+    outside = 29 + sign * 7
+    for y in (5, 13):
+        wall(min(29, outside), y, max(29, outside), y, [], walnut)
+    wall(outside, 5, outside, 13, [9], walnut)
+    box(owner + " • WC door", outside, 9, 0, 0.18, 3.8, 8, walnut)
+    box("Flush pull", outside + sign * 0.105, 10.45, 3, 0.055, 0.23, 0.52, metal)
+    box("WC floor", 29 + 3.5 * sign, 9, 0.02, 6.6, 7.6, 0.04, floor)
+    box("Basin", 29 + 4.7 * sign, 6.25, 0.08, 3, 1.9, 2.8, white)
+    box("WC", 29 + 1.6 * sign, 10.6, 0.08, 2.7, 1.6, 1.45, white)
+    box("Cistern", 29 + 0.6 * sign, 10.6, 1.5, 0.7, 1.7, 1.4, white)
+    box(owner + " • built-in wardrobe", 29 + sign * 1.55, 16, 0.02, 2.7, 5.6, 9, walnut)
+    for dy in [-1.4, 1.4]:
+        box("Wardrobe front", 29 + sign * 2.97, 16 + dy, 0.16, 0.14, 2.73, 8.7, oak)
+        box("Pull", 29 + sign * 3.1, 16 + dy * 0.22, 3, 0.1, 0.09, 1.8, metal)
+    box("Built-in shelves", 29 + sign * 1.3, 2.85, 0, 2, 3.9, 8, walnut)
 group("04 • Briefing glass")
 glazing(32, 40, 66, 40, 6)
 glazing(32, 40, 32, 66, 5)
@@ -304,25 +405,48 @@ def board(x, y, across=False):
     box("Case board", x, y, 2.6, 7 if across else 0.18, 0.18 if across else 7, 4)
 
 
+def settee(x, y, width, side=1):
+    box("Sofa", x, y, 0.2, 3, width, 1.25, felt)
+    box("Sofa back", x - side * 1.25, y, 1.4, 0.55, width, 1.5, felt)
+    for sign in [-1, 1]:
+        box("Arm", x, y + sign * (width / 2 - 0.22), 1.4, 3, 0.44, 0.77, felt)
+
+
 group("10 • Investigation")
+# Keep the west line across the review table open.
+for x in (9, 18):
+    for y in (49, 54):
+        desk(x, y, 7, 2.8)
+        sign = 1 if y == 54 else -1
+        chair(x, y + sign * 2.65, 0, -sign)
+        computer(x, y - sign * 0.55, sign)
+    box("File pedestal", x, 51.5, 0, 7, 2, 3, slate)
+settee(5, 106, 7)
+settee(15, 106, 4, -1)
+desk(10, 106, 3, 5, oak, 1.35)
+for x in [23, 27, 31]:
+    box("Team lockers", x, 100, 0, 3.9, 2.25, 3.25, oak)
+for x in (9, 18):
+    box("Shared reference shelf", x, 63, 0, 8, 2, 3.35, oak)
+
 for x, y, name in [
-    (9, 69.5, "Marcus"),
-    (20, 69.5, "Maya"),
-    (9, 88.5, "Elena"),
-    (20, 88.5, "Owen"),
+    (10, 72, "Marcus"),
+    (19, 72, "Maya"),
+    (10, 84, "Elena"),
+    (19, 84, "Owen"),
 ]:
     desk(x, y, 8, 3, oak, name=name)
     chair(x, y + 2.6)
     computer(x, y - 0.55)
-desk(23, 93, 2, 6, h=2.5, name="Owen • soldering return")
-box("ESD mat", 23, 92, 2.51, 1.9, 3, 0.04, teal)
-box("Station", 23, 91, 2.55, 1.1, 0.75, 0.7, black)
-box("Forms", 11.5, 69.5, 2.51, 1.3, 1, 0.29)
+desk(22, 88.5, 2, 6, h=2.5, name="Owen • soldering return")
+box("ESD mat", 22, 88, 2.51, 1.9, 3, 0.04, teal)
+box("Station", 22, 87, 2.55, 1.1, 0.75, 0.7, black)
+box("Forms", 12.5, 72, 2.51, 1.3, 1, 0.29)
 desk(36.5, 79.5, 13, 5, metal, 3, "Review table")
 for x in [32, 41]:
     box("Case", x, 79, 0.1, 2.8, 3, 1.7, black)
 for y in [78, 89]:
-    board(55, y)
+    board(49, y)
 for x, y in [(33, 78.5), (37, 80.7), (38, 78.8)]:
     box("File", x, y, 3.01, 1.5, 1, 0.08, oak)
 box("Sample bin", 40.9, 79.8, 3.01, 2, 1.5, 0.86, slate)
@@ -330,8 +454,37 @@ group("11 • Conference")
 meeting(54, 53, 3)
 board(54, 63, True)
 group("12 • Offices and lab")
-for x in [14.5, 40.5]:
-    desk(x, 9.5, 8, 3, oak)
+group("12 • Shared reception")
+desk(27, 25, 8, 3, oak)
+computer(29, 25.4, -1)
+chair(27, 22.2, 0, 1)
+settee(5, 24.5, 6)
+settee(13, 24.5, 3.3, -1)
+desk(9, 24.5, 2.5, 4, walnut, 1.3)
+box("Copier", 45, 21, 0, 4, 2.8, 3.5, metal)
+box("Files", 45, 28.5, 0, 8, 2, 5, slate)
+box("Rug", 9, 24.5, 0.03, 12, 8, 0.04, slate)
+box("Records", 50.5, 24.5, 0, 2.1, 8, 3.2, walnut)
+group("12 • Leadership")
+box("Inlaid rug", 11, 10, 0.02, 15, 12, 0.035, felt)
+for x in (5, 9, 13):
+    box("Director library", x, 18, 0.04, 3.95, 1.4, 6, walnut)
+    box("Library light", x, 17.1, 5.86, 3.85, 0.17, 0.1, light)
+    for j in range(6):
+        box(
+            "Briefing binder",
+            x - 1.6 + j * 0.32,
+            17.05,
+            2.6,
+            0.28,
+            0.42,
+            1.1,
+            slate if j % 3 else black,
+        )
+    for z in (1, 2.5, 4, 5.5):
+        box("Shelf", x, 17.18, z, 3.9, 0.25, 0.09, oak)
+for x in [11, 42]:
+    desk(x, 9.5, 8, 3, walnut if x == 11 else oak)
     computer(x + 2, 10, -1)
     chair(x, 6.5, 0, 1)
     for dx in [-2, 2]:
@@ -407,19 +560,22 @@ def figure(name, x, y, angle=0, seated=False, m=amber):
 
 figure("Investigator", 34, 75.2, pi)
 figure("Analyst", 39, 83.8, -0.4, False, teal)
-figure("Owen", 20, 91.1, 0, True)
+figure("Secretary", 27, 22.2, pi, True, teal)
+figure("Support", 9, 46.35, pi, True, teal)
+figure("Marcus", 10, 74.6, 0, True)
+figure("Owen", 19, 86.6, 0, True)
 figure("Briefing", 54, 45.55, pi, True)
 figure("Presenter", 50, 59, -0.1)
 figure("Attendee", 57.4, 53, -pi / 2, True, teal)
-figure("Director", 14.5, 6.5, pi, True)
-figure("Visitor", 12.5, 14, 0, True, teal)
+figure("Director", 11, 6.5, pi, True)
+figure("Visitor", 9, 14, 0, True, teal)
 figure("Walking", 70, 54, 0.15, False, teal)
 figure("Reception", 156, 79, -pi / 2)
 for x in [13, 48, 83]:
     figure("Staff", x, 132, pi, True, teal)
 
 group("20 • Denver")
-blocks, terrain, elevation = json.loads((out / "geo.json").read_text())
+blocks, terrain, elevation = json.loads((root / "geo.json").read_text())
 scene["site"] = "B | 39.7451 N 104.964 W"
 scene["floor_m"] = elevation
 sky = mat("Distant blue", (0.29, 0.43, 0.55), 0.5)
@@ -493,10 +649,10 @@ def camera(name, eye, target, lens):
 
 
 camera("01_Bullpen", (41, 102, 5.25), (26, 74, 4.25), 24)
-camera("02_Review", (50, 80, 5.25), (18, 80, 3.5), 30)
+camera("02_Review", (47, 80, 5.25), (18, 80, 3.5), 30)
 camera("03_Briefing", (64, 43, 5.2), (50, 54, 4.1), 23)
-camera("04_Whitaker", (27, 15.5, 5.1), (12, 9, 4), 28)
-camera("05_West", (16, 76.6, 5.25), (0, 76.6, 5.25), 40)
+camera("04_Whitaker", (24, 15.5, 5.1), (10, 9.5, 4), 26)
+camera("05_West", (11, 76.6, 5.25), (0, 76.6, 5.25), 40)
 camera("06_Overview", (105, 80, 240), (105, 80, 0), 40)
 cams["06_Overview"].data.type = "ORTHO"
 cams["06_Overview"].data.ortho_scale = 92
@@ -506,6 +662,12 @@ camera("09_City", (1.4, 77, 5.25), (-100, 77, 5.25), 65)
 camera("10_Cutaway", (-36, 140, 94), (32, 68, 0), 40)
 cams["10_Cutaway"].data.type = "ORTHO"
 cams["10_Cutaway"].data.ortho_scale = 52
+camera("11_Suite", (26, 15, 130), (26, 15, 0), 35)
+cams["11_Suite"].data.type = "ORTHO"
+cams["11_Suite"].data.ortho_scale = 18.4
+camera("12_Secretary", (37.5, 28.6, 5.1), (22, 23, 4.1), 23)
+camera("13_Director", (3, 4, 5.2), (16, 14, 4), 24)
+camera("14_Barrett", (49, 17, 5.2), (39, 9, 4), 24)
 scene.camera = cams["01_Bullpen"]
 for area in bpy.context.screen.areas:
     if area.type == "VIEW_3D":
@@ -513,20 +675,39 @@ for area in bpy.context.screen.areas:
         area.spaces.active.overlay.show_overlays = False
         area.spaces.active.shading.color_type = "MATERIAL"
 scene.render.resolution_percentage = 100
-bpy.ops.wm.save_as_mainfile(filepath=str(out / "OATC-A.blend"))
+bpy.ops.wm.save_as_mainfile(filepath=str(out / "OATC-B.blend"))
 args = sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else []
 scene.render.resolution_percentage = 50
 for key, o in cams.items():
     if args and key[:2] not in args:
         continue
-    overview = key.startswith(("06", "10"))
+    overview = key.startswith(("06", "10", "11"))
     groups["02 • West"].hide_render = key.startswith("10")
     for name in ["08 • Fly ceiling", "20 • Denver"]:
         groups[name].hide_render = overview
     for fixture in groups["21 • Lighting"].objects:
         if fixture.data.type == "AREA":
             fixture.hide_render = overview
+    # Expose circulation in plan views, including the two private toilet doors.
+    for item in scene.objects:
+        if (
+            item.name.startswith(
+                ("Lintel", "Executive door", "File room door", "Lever", "Flush pull")
+            )
+            or "WC door" in item.name
+        ):
+            item.hide_render = key.startswith(("06", "11"))
     sun.data.energy = 1 if overview else 4
     scene.camera = o
     scene.render.filepath = str(out / (key + ".png"))
     bpy.ops.render.render(write_still=True)
+    # Separate privacy checks. The saved scene always opens with raised blinds.
+    if key[:2] in ("03", "04"):
+        prop = "Blinds • " + ("Conference" if key[:2] == "03" else "Whitaker")
+        for value in (1.0, 0.0):
+            scene[prop] = value
+            scene.update_tag()
+            bpy.context.view_layer.update()
+            if value:
+                scene.render.filepath = str(out / (key + "-privacy.png"))
+                bpy.ops.render.render(write_still=True)
