@@ -1,0 +1,30 @@
+# OATC • West bullpen E
+
+[Review 17 frames](bullpen.html) locally after building. [Full floor D](review.html) remains the architectural baseline. The executive suite is unchanged. The character props and day lighting are proposed for producer review.
+
+## Blocking
+
+The two parallel pairs follow Plan A. Each pair faces north. In D and E the centers are 9 ft apart across each row and 12 ft between rows. The gap from worktop to worktop is 9 ft before chairs. The clear aisle leads the eye west from the evidence table. Dialogue across rows requires turning or standing. The table gives the four a place to gather when the investigation shifts from individual work to a shared problem.
+
+Shots 01 and 02 have matching versions 32 and 33 with scale figures. Shots 15 and 20 test the two leadership sightlines. The amber and teal figures are proportion guides. Show the 15 • Scale figures collection in the viewport and render to use them in other shots. The saved scene opens without them.
+
+## Set dressing and continuity
+
+- Marcus has an interview report open, a modest pile awaiting signatures, a coffee mug, a framed landscape and three coins. The keepsakes imply no specific biography.
+- Maya keeps the ledger and a location study side by side, with indexed binders, a calculator and paired reports.
+- Elena has an inspection scope, sample rack, reference journals and spectral comparison screen.
+- Owen uses a portrait session log, a thin ultrawide event graph and a thicker silver 4:3 signal screen. The left laptop is active. A closed spare sits on the right and the tower is below it. Shot 34 rolls the chair aside for a hardware insert. The return is a permanent electronics bench.
+- The rolling table has a clear center for episode dressing. The cases, folders, sample bins and mobile boards are staging props. Screen graphics and paperwork are fictional placeholders. No episode evidence, actual personal data or classified imagery is included.
+
+Select the seven empties named **MOVE •** to position each chair, case board or the table with its contents. New collections begin with E. For camera tests the new screens use packed images, some shared. Duplicate a material and its image for a unique insert. The office uses an afternoon light pass. The tower facades are procedural stand-ins on the existing geographic geometry. Streets, low-rise buildings, secondary desks and surrounding rooms need further detailing. This pass is for composition and continuity, not final photography.
+
+## Build
+
+Generate D with [the floor instructions](BLOCKOUT.md) first. From this directory run the following with Blender 5.3 and Pillow 10.1 or later.
+
+```sh
+uv run --with 'pillow>=10.1' python bullpen_graphics.py
+/Applications/Blender.app/Contents/MacOS/Blender -b build/D/OATC-D.blend --python-exit-code 1 -P bullpen.py
+```
+
+This writes build/E/OATC-E.blend and 960 × 540 Cycles previews. Append `-- 27 28 34` to render just Owen’s cameras. Always start from D. Save hand edits separately. The generated directory stays local. No additional downloaded assets are used. Retain [the underlying geographic credits](BLOCKOUT.md#source-credits-to-retain-with-derived-work).

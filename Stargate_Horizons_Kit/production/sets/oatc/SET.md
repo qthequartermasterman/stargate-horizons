@@ -26,7 +26,7 @@ Barrett has the wide 13 ft interior window and an independent shade. Keep the vi
 
 ## Continuity props
 
-- Owen has a semi-permanent soldering station. Reserve a desk return for mat, iron stand, extraction, magnifier and components.
+- Owen has a semi-permanent soldering station. Keep three mismatched external displays, one active laptop, a closed spare and a tower below the worktop. Reserve the right return for the ESD mat, iron, extractor, hand tools and components.
 - Marcus keeps a usable work surface, personal effects, coffee and a modest backlog of forms. He is competent and a little behind.
 - Maya tracks money with orderly records and transaction diagrams.
 - Elena works with instruments, papers and samples.
@@ -35,7 +35,7 @@ Barrett has the wide 13 ft interior window and an independent shade. Keep the vi
 
 Animate characters and camera moves in Blender before AI finishing. Use only free assets cleared for commercial use and track attribution. Organize rooms into Blender collections at real scale. Provide removable walls and ceilings, operable doors and blinds, movable chairs and case boards, editable screens and independently controlled practical lights. Keep named cameras, lightweight viewport settings and a full-quality Cycles setup. Plan morning, midday, golden hour, overcast and night. Seasons can wait.
 
-[Review D](BLOCKOUT.md) covers geographic sightlines and the architectural blockout. Detailed rooms follow approval.
+[Review D](BLOCKOUT.md) covers geographic sightlines and the architectural blockout. [Review E](BULLPEN.md) covers the first bullpen dressing and camera tests. The proposed workstation layout is pending review.
 
 ## Working frame
 

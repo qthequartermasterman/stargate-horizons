@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OATC • Bullpen review E</title>
+<style>
+body{font:16px/1.45 system-ui;background:#151e22;color:#e9ece7;max-width:1280px;margin:2vh auto;padding:0 3vw}header,nav{display:flex;align-items:center;gap:7px;flex-wrap:wrap}h1{font-size:20px;margin:0 auto 0 0}
+button{font:inherit;color:inherit;cursor:pointer;padding:6px 12px;border:1px solid #44575a;border-radius:5px;background:#202d31}button[aria-pressed=true]{background:#cce6d7;color:#162627}a{color:#a6daca}figure{margin:14px 0}img{display:block;height:62vh;width:100%;object-fit:contain;background:#0b1316}
+figcaption{margin-top:10px;min-height:3em}footer{margin:16px 0;color:#adbdc1;font-size:13px}small{font-size:13px;color:#dea470;font-weight:500}
+</style>
+<header><h1><small>OATC &nbsp; / &nbsp; FLOOR 20 &nbsp; / &nbsp; E</small><br>West bullpen</h1>
+<button id="compare">Show D</button><button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button></header>
+<figure><a id="full"><img alt="Bullpen review"></a><figcaption aria-live="polite"></figcaption></figure>
+<nav></nav>
+<footer>Use the arrow keys or select a view. Click the still for full size. Five matching views have a D comparison when available. <a href="review.html">Full floor D</a> · <a href="BULLPEN.md">Build notes</a> · <a href="BLOCKOUT.md">Credits</a> · DRCOG Building Roofprints 2024, CC BY 3.0 · Mapzen terrain, USGS.</footer>
+<script>
+const views=[
+['23_Team','Team','Four desks in two rows. The soldering return is nearest the camera.'],
+['24_Marcus','Marcus','Interview notes, a backlog of forms, coffee, a framed landscape and challenge coins.'],
+['25_Maya','Maya','Matched transaction records, two screens and indexed binders.'],
+['26_Elena','Elena','An inspection scope, capped samples, journals and spectral comparisons.'],
+['27_Owen','Owen','The return keeps bench work to Owen’s right, separate from the keyboard.'],
+['34_Rig','Owen • hardware','The chair is rolled aside for this insert. Left to right, a field laptop, a portrait display, an ultrawide, an older 4:3 display and a closed spare. The tower sits under the right end.'],
+['28_Bench','Soldering','Check space for the iron, extractor, board, hand tools and parts drawers.'],
+['29_Review','Review table','The center stays clear so the team can gather around a new piece of evidence.'],
+['30_Boards','Case boards','Temporary map and sample plots. Graphics are for staging.'],
+['31_Windows','West aisle','The space between desk pairs keeps the skyline visible.'],
+['32_Blocking','Wide blocking','Scale figures at work. Watch the space between the evidence table and the seated investigators.'],
+['33_Blocking','Table blocking','Two figures across the worktable, with the west windows behind them.'],
+['01_Bullpen','Wide','From the south aisle toward the glass briefing room.'],
+['02_Review','Table axis','Compare the sightline down the length of the work surface.'],
+['08_Desks','Desk rows','Looking north from the informal seating area.'],
+['15_DeskView','Whitaker','Seated view through the library window across reception.'],
+['20_Desk','Barrett','Seated view through the lounge toward the bullpen.']]
+const el=s=>document.querySelector(s)
+let index=0, prior=false
+function show(i,old=false){
+ index=(i+views.length)%views.length
+ const [file,name,desc]=views[index]
+ prior=old
+ el('#compare').hidden=Number(file.slice(0,2))>22
+ el('#compare').textContent=prior?'Show E':'Show D'
+ el('#full').href='build/'+(prior?'D':'E')+'/'+file+'.png'
+ el('img').src=el('#full').href
+ el('img').alt=name
+ el('figcaption').textContent=(prior?'D   /   ':'E   /   ')+name+'   ·   '+desc
+ Array.from(el('nav').children).forEach((b,j)=>b.setAttribute('aria-pressed',j===index))
+}
+views.forEach((v,i)=>{const b=document.createElement('button');b.textContent=v[1];b.onclick=()=>show(i);el('nav').append(b)})
+el('#compare').onclick=()=>show(index,!prior)
+el('#prev').onclick=()=>show(index-1)
+el('#next').onclick=()=>show(index+1)
+document.onkeydown=e=>{if(e.key==='ArrowRight')show(index+1);if(e.key==='ArrowLeft')show(index-1)}
+show(0)
+</script>
+</html>
