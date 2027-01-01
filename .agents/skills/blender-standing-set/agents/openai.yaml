@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Standing Set"
+  short_description: "Plan, block and review reusable television sets in Blender"
+  default_prompt: "Use $blender-standing-set to develop a reusable Blender set from the location references and review it with the director."
