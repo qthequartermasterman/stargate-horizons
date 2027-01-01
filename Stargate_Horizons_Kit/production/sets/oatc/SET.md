@@ -79,4 +79,4 @@ Open build/N/OATC-N.blend. Use OPEN • Counsel → Open for the door and the sc
 
 ## Technical lab and evidence
 
-[Review P](lab.html) · [Scene notes](LAB.md). Proposed for review, a shared examination island sits between five smaller workstations. Intake connects the lab to evidence storage. Keep the origin of advanced components off the set.
+[Review P](lab.html) · [Scene notes](LAB.md). Blockout P is approved. Retain the shared examination island and five peripheral stations. The technical lab is the primary OATC setting for showing the uneven diffusion of advanced technology. Follow the [equipment direction](LAB.md#equipment-direction) during detailing. Intake connects the lab to evidence storage. Keep the origin of advanced components off the set.
