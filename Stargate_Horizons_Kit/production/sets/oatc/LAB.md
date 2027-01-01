@@ -15,6 +15,8 @@ Plan A’s north rooms keep their footprints and existing door openings. The sha
 
 The producer wants the forensic lab in *Bones* and Rodney McKay’s lab in *Stargate Atlantis* as creative references. Bring the two influences together at the same bench. From *Bones*, take the care with which investigators handle, document and compare evidence. From McKay’s lab, take the sense that someone has adapted an extraordinary instrument to answer a question its designers never anticipated.
 
+Age the technology of *Stargate SG-1* and *Atlantis* forward roughly fifteen years. This is the room where viewers should most strongly recognize that engineering tradition. Let a once-experimental instrument look like a mature commercial product, complete with ordinary service labels and a worn adapter for its predecessor.
+
 This room gives the audience its clearest view of the uneven future of *Stargate Horizons*. Let a technician treat a remarkable capability as routine while struggling with a familiar practical nuisance. Keep the hardware human-built and the classified lineage invisible. A specialist can understand the instrument without knowing what made it possible.
 
 One possible beat for detailing is a compact scanner mapping a sealed power module’s internal layers while Owen uses a hand-marked shim and a mismatched bench clamp to keep the exhibit steady. Give the actor a physical adjustment to make and the audience a legible result. The scanner is a design suggestion pending review. Preserve the island sightlines and the gallery entrance in the reverse.

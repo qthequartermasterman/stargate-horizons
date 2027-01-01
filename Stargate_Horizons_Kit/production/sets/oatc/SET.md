@@ -80,3 +80,7 @@ Open build/N/OATC-N.blend. Use OPEN • Counsel → Open for the door and the sc
 ## Technical lab and evidence
 
 [Review P](lab.html) · [Scene notes](LAB.md). Blockout P is approved. Retain the shared examination island and five peripheral stations. The technical lab is the primary OATC setting for showing the uneven diffusion of advanced technology. Follow the [equipment direction](LAB.md#equipment-direction) during detailing. Intake connects the lab to evidence storage. Keep the origin of advanced components off the set.
+
+## Staff kitchen and break room
+
+[Review Q](kitchen.html) · [Staging notes](KITCHEN.md). The proposed southeast break room seats 19 across a coffee island, shared lunch table, smaller window table and upholstered booth.

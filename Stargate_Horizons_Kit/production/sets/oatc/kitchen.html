@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OATC • Kitchen and break room</title>
+<style>
+body{background:#162125;color:#f4f1ea;font:16px/1.5 system-ui;margin:4vh auto;width:94vw;max-width:1920px}
+h1{font-size:22px;margin:0 auto 0 0}header,nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button{font:inherit;background:#223137;color:inherit;border:1px solid #4e666c;border-radius:5px;padding:6px 12px;cursor:pointer}
+button[aria-pressed=true]{background:#b4dbd3;color:#162125}
+main{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem auto}
+img{width:100%;display:block;margin-top:6px}
+a{color:#accecb}main a{text-decoration:none}footer{font-size:14px;color:#b8c9cb}
+@media(max-width:800px){main{grid-template-columns:1fr}}
+</style>
+<header><h1>OATC &nbsp; / &nbsp; Kitchen and break room</h1><nav></nav></header>
+<main></main><p></p>
+<footer>Q · Select a frame for full size. <a href="build/Q/110_Plan.png">Plan</a> · <a href="KITCHEN.md">Scene notes</a> · <a href="BLOCKOUT.md#source-credits-to-retain-with-derived-work">Credits</a></footer>
+<script>
+const views=[
+ ['Kitchen','104_Break','From the entrance','105_Coffee','Coffee island','The island separates the coffee queue from the main path. Three stools let people linger while a colleague makes a fresh cup.'],
+ ['Conversation','106_Lunch','Lunch at the team table','107_Booth','Across the corner booth','The long table seats eight. The booth seats four and gives two actors a quieter place to talk within sight of the rest of the room.'],
+ ['Arrival','108_Entry','Entering from the staff gallery','109_Reverse','Looking back to the door','The open door gives an arriving colleague a mark between the island and the booth.'],
+ ['Layout','110_Plan','North up','111_East','Toward the east windows','The kitchen runs along the west wall. Two tables share the south windows. The booth occupies the northeast corner.']
+]
+function show(i){
+ const [,a,label,b,title,note]=views[i]
+ document.querySelector('main').replaceChildren(...[[a,label],[b,title]].map(([file,caption])=>{
+  const link=document.createElement('a'),img=new Image()
+  link.textContent=img.alt=caption
+  img.src=link.href='build/Q/'+file+'.png'
+  link.append(img)
+  return link
+ }))
+ document.querySelector('p').textContent=note
+ document.querySelectorAll('button').forEach((button,j)=>button.setAttribute('aria-pressed',i===j))
+}
+views.forEach(([name],i)=>{
+ const button=document.createElement('button')
+ button.textContent=name
+ button.onclick=()=>show(i)
+ document.querySelector('nav').append(button)
+})
+show(0)
+</script>
+</html>
