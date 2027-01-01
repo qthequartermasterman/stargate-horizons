@@ -83,4 +83,4 @@ Open build/N/OATC-N.blend. Use OPEN • Counsel → Open for the door and the sc
 
 ## Staff kitchen and break room
 
-[Review Q](kitchen.html) · [Staging notes](KITCHEN.md). The proposed southeast break room seats 19 across a coffee island, shared lunch table, smaller window table and upholstered booth.
+[Review Q](kitchen.html) · [Staging notes](KITCHEN.md). Blockout Q is approved. Preserve the warm, informal feel of a WeWork kitchen through detailing. The southeast break room seats 19 across a coffee island, shared lunch table, smaller window table and upholstered booth.

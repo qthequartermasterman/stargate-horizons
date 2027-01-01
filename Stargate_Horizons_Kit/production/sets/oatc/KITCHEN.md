@@ -2,7 +2,9 @@
 
 [Review eight frames](kitchen.html) · [North-up plan](build/Q/110_Plan.png)
 
-## Proposed layout
+## Approved layout and atmosphere
+
+The producer approved Q at blockout and identified a WeWork kitchen as the reference for the room’s atmosphere. Carry the spruce cabinetry, natural wood, warm pendant lighting and cinnamon booth upholstery into detailing. Keep the island inviting for a quick conversation and the long table comfortable for a shared meal.
 
 Keep Plan A’s 40 × 30 ft southeast corner, north staff entrance and west counter. Replace the three square tables with an eight-seat table for team meals, a four-seat table at the southeast windows, three island stools and a four-person booth. That gives 19 seats for staggered breaks. The booth is within earshot of the room.
 
