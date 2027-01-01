@@ -4,7 +4,7 @@
 
 ## Blocking choices for review
 
-From the elevators, the visitor sees the two-position counter against a freestanding sign wall. The north end has a lower writing surface. A camera can stay behind a visitor as they approach, pick up the receptionist over their shoulder, then follow them around the north edge of the sign to reveal someone waiting at the east windows. The lettering and finishes are provisional.
+From the elevators, the visitor sees the two-position counter against a freestanding sign wall. The north end has a lower writing surface. A camera can stay behind a visitor as they approach, pick up the receptionist over their shoulder, then follow them around the north edge of the sign to reveal someone waiting at the east windows. The lettering and finishes are provisional. Follow the [approved seal and reception hierarchy](SET.md#reception-identity-for-final-detailing) during detailing.
 
 The original 18 × 6 ft Front Range mural hangs above the sofa on the lobby side of the observation wall. The artwork is approved for the finished set. Preserve the layered mountain and skyline silhouettes, muted palette and FBI motto shown in frames 90 and 93 as the surrounding materials and lighting are refined. Move the framed artwork and lettering together with MOVE • Front Range. The two wash lights are separate.
 

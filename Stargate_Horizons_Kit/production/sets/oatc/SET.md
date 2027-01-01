@@ -10,11 +10,17 @@ Denver still looks mostly like real Denver. Two decades of advanced technology g
 
 ## Opening season
 
-About 18 months in operation, 75–100 staff. Established routines and lived-in workspaces, and room for improvisation. Some offices may still be full of moving boxes. Restrained FBI identity. Custom OATC branding is pending. Keep classified knowledge off public signage, desks and screens. Most employees have no knowledge of the program.
+About 18 months in operation, 75–100 staff. Established routines and lived-in workspaces, and room for improvisation. Some offices may still be full of moving boxes. Restrained FBI identity. Keep classified knowledge off public signage, desks and screens. Most employees have no knowledge of the program.
 
 Follow [the world bible](../../../../project/world-bible-v4.txt), section 10. Familiar 2026 silhouettes, remarkable power density, materials and specialized hardware. A quiet hover drone can appear as human engineering. Secret origins stay offscreen. No public teleportation or flying cars.
 
 Consumer computers should look ordinary. Show advances through what equipment can do, how long it runs and how little space it needs. Human industry has benefited indirectly from decades of access to Ancient and Asgard knowledge. Crystal storage in a specialized server is a possible design idea, pending review. Keep the origins of any such technology out of ordinary OATC scenes.
+
+## Reception identity for final detailing
+
+Use the [approved eagle and icosahedron seal](../../../references/locations/oatc/OATC-seal-concept-02.png). At the public reception desk, give **Office of Advanced Technology** the largest type. Keep **FBI** secondary and clearly legible. Include both the OATC seal and the FBI seal. The full office name remains **Office of Advanced Technology Crimes**. Resolve the treatment of “Crimes” in the lettering proof before fabricating final signage.
+
+Review the hierarchy from the elevators, the approach and visitor eye level using cameras 78, 79 and 88. Try the OATC seal on a few additional walls around the floor and review placements in context. Preserve the approved Front Range mural. The blockout retains its provisional sign until the detailing pass.
 
 ## Leadership and privacy
 
