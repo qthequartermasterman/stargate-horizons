@@ -226,14 +226,186 @@ for y in (73.8, 86.2):
 fixture("MOVE • Waiting plant", "MOVE • Sofa plant", 205.7, 80)
 # A second waiting group sits out of the direct lift sightline.
 fixture("MOVE • Waiting sofa", "MOVE • Conference sofa", 181.5, 67.8, -pi / 2)
-fixture("MOVE • Low table", "MOVE • Conference coffee table", 185.7, 67.8)
-fixture("MOVE • Waiting plant", "MOVE • Sofa plant", 176.1, 64.2)
+fixture("MOVE • Low table", "MOVE • Conference coffee table", 181.5, 71.9, -pi / 2)
+fixture("MOVE • Waiting plant", "MOVE • Sofa plant", 175.3, 65.3).scale = (0.72,) * 3
 for y in [96.4, 63.6]:
     box("Gallery console", 169, y, 0.1, 8, 1.58, 2.82, wood, 0.04)
     box("Stone top", 169, y, 2.91, 8.1, 1.66, 0.105, "Stone")
     fixture("MOVE • Console plant", "MOVE • Sofa plant", 171, y, 0, 3.02).scale = (
         0.31,
     ) * 3
+
+
+# Original layered landscape, in feet relative to the lower left of the panel.
+def mural():
+    from math import cos, sin
+
+    root = obj("MOVE • Front Range", pos(172.5, 62.21, 3.6))
+
+    def pigment(name, color):
+        mat = bpy.data.materials.new("O • " + name)
+        mat.node_tree.nodes.get("Principled BSDF").inputs[
+            "Base Color"
+        ].default_value = (*color, 1)
+        return mat.name
+
+    sky = pigment("Winter sky", (0.27, 0.46, 0.54))
+    gold = pigment("Ochre", (0.93, 0.57, 0.19))
+    snow = pigment("Alabaster", (0.93, 0.87, 0.72))
+    ridge = pigment("Slate", (0.12, 0.225, 0.32))
+    blue = pigment("Foothills", (0.038, 0.111, 0.16))
+    dark = pigment("Midnight", (0.009, 0.032, 0.064))
+
+    def layer(name, depth, points, m):
+        mesh = bpy.data.meshes.new(name)
+        mesh.from_pydata(
+            [(x * ft, -depth * ft, z * ft) for x, z in points],
+            [],
+            [tuple(range(len(points)))],
+        )
+        mesh.materials.append(bpy.data.materials[m])
+        return obj(name, Vector((0, 0, 0)), root, mesh)
+
+    box("Bronze frame", 9, 0.06, -0.09, 18.18, 0.12, 6.18, brass, 0.025, root)
+    box("Enamel", 9, 0.13, 0, 18, 0.06, 6, sky, 0.01, root)
+    layer(
+        "Sun",
+        0.17,
+        [
+            (12.7 + 1.43 * cos(i * pi / 48), 3.87 + 1.43 * sin(i * pi / 48))
+            for i in range(96)
+        ],
+        gold,
+    )
+    peaks = [
+        (0, 2.85),
+        (1.6, 3.63),
+        (2.1, 3.44),
+        (3.8, 4.7),
+        (4.28, 4.46),
+        (5.16, 5.27),
+        (6.84, 3.88),
+        (7.52, 4.25),
+        (9, 3.33),
+        (10.2, 3.78),
+        (11.4, 3.02),
+        (13.5, 3.63),
+        (14, 3.51),
+        (15.64, 4.4),
+        (18, 3.24),
+    ]
+    layer("Divide", 0.18, peaks + [(18, 0), (0, 0)], ridge)
+    layer(
+        "Snowfields",
+        0.19,
+        peaks[2:7]
+        + [(5.2, 4.82), (5.56, 4.25), (4.88, 4.8), (4.2, 4.14), (3.77, 4.48)],
+        snow,
+    )
+    layer(
+        "East snow",
+        0.19,
+        peaks[-3:] + [(15.58, 4.13), (15.76, 3.88), (15.34, 4.05)],
+        snow,
+    )
+    layer(
+        "Ridge",
+        0.20,
+        [
+            (0, 3.1),
+            (2, 2.62),
+            (4.6, 3.33),
+            (7.2, 2.39),
+            (10, 2.64),
+            (12, 2.23),
+            (16.9, 3.39),
+            (18, 3),
+            (18, 0),
+            (0, 0),
+        ],
+        blue,
+    )
+    box("Foreground", 9, 0.22, 0, 18, 0.02, 1.42, dark, 0, root)
+    x = 0
+    for j, h in enumerate(
+        [
+            1.6,
+            1.8,
+            1.66,
+            2,
+            2.28,
+            1.86,
+            2.54,
+            2.17,
+            3.19,
+            2.52,
+            2.72,
+            3.85,
+            2.19,
+            3,
+            2.48,
+            3.37,
+            2.33,
+            2.65,
+            2,
+            2.26,
+            1.94,
+            1.72,
+            1.84,
+            1.6,
+        ]
+    ):
+        w = 0.75
+        box("Tower", x + w / 2, 0.22, 1.4, w, 0.02, h - 1.4, dark, 0, root)
+        if j == 15:
+            layer(
+                "Crown",
+                0.23,
+                [
+                    (
+                        x + 0.375 + 0.375 * cos(i * pi / 32),
+                        h - 0.01 + 0.39 * sin(i * pi / 32),
+                    )
+                    for i in range(33)
+                ],
+                dark,
+            )
+        if j in (8, 11, 13):
+            box("Setback", x + 0.375, 0.22, h, 0.52, 0.02, 0.16, dark, 0, root)
+        for k in range(int((h - 1.61) / 0.16)):
+            if (k + 2 * j) % 5:
+                box(
+                    "Glint",
+                    x + 0.2,
+                    0.24,
+                    1.54 + 0.16 * k,
+                    0.22,
+                    0.012,
+                    0.042,
+                    gold if (j + k) % 4 == 0 else ridge,
+                    0,
+                    root,
+                )
+        x += w
+    box("Fine rule", 9, 0.25, 1.23, 17.32, 0.015, 0.025, gold, 0, root)
+    motto = text(
+        "Motto",
+        "F I D E L I T Y      •      B R A V E R Y      •      I N T E G R I T Y",
+        181.5,
+        62.48,
+        4.22,
+        0.43,
+        0,
+        snow,
+    )
+    motto.parent = root
+    motto.location -= root.location
+    for x in (176, 187):
+        light("Mural wash", x, 64.6, 10.84, 4, 68, (1, 0.88, 0.73))
+
+
+mural()
+
 # Elevator bank finish and floor identification.
 for y, sign in ((72, 1), (88, -1)):
     for x in (108, 118, 128):
@@ -278,10 +450,18 @@ for o in walls.objects:
     if abs(y - 62) < 0.01 and 176.8 < x < 181.2:
         o.hide_render = o.hide_viewport = True
 box("Lobby infill", 179, 62, 0, 4, 0.4, 11.5, white, 0)
-for x, w in [(159.5, 35), (195.5, 29)]:
-    box("Gallery wall", x, 40, 0, w, 0.4, 11.5, white, 0)
-box("Lintel", 179, 40, 8, 4, 0.4, 3.5, white, 0)
-door(179, 40, 1, "Observation")
+staff_entries = []
+left = 142
+for x, label in [(166, "Interview 1"), (179, "Observation"), (192.35, "Interview 2")]:
+    right = x - 2
+    box("Gallery wall", (left + right) / 2, 40, 0, right - left, 0.4, 11.5, white, 0)
+    box("Lintel", x, 40, 8, 4, 0.4, 3.5, white, 0)
+    leaf = door(x, 40, 1, label)
+    if label != "Observation":
+        leaf.name = "OPEN • Staff " + label
+        staff_entries.append(leaf)
+    left = x + 2
+box("Gallery wall", (left + 210) / 2, 40, 0, 210 - left, 0.4, 11.5, white, 0)
 door(179, 98, 1, "Support")
 for x, sign in [(169, 1), (190, -1)]:
     for y in (43, 59):
@@ -421,6 +601,13 @@ plan.data.ortho_scale = 165 * ft
 plan.data.clip_start = 82.8 * ft
 desk = shot("88_Desk", (149.75, 77.6, 5.2), (156, 77.4, 4.15), 32)
 lifts = shot("89_Lifts", (136, 80, 5.25), (111, 80, 4.6), 23)
+art = shot("90_Mural", (181.5, 87, 5.2), (181.5, 62, 4.47), 32)
+entry = shot("91_Staff", (161, 33, 5.2), (166, 40, 4.55), 22)
+access = shot("92_Access", (179, 51, 90), (179, 51, 0), 32)
+access.data.type = "ORTHO"
+access.data.ortho_scale = 70 * ft
+access.data.clip_start = 82.8 * ft
+approach = shot("93_Approach", (166, 80, 5.2), (181.5, 65, 4.7), 30)
 s.camera = check
 cast.hide_render = cast.hide_viewport = True
 s.render.filepath = "//frame_"
@@ -431,6 +618,10 @@ s.render.use_persistent_data = True
 s.cycles.samples = 9
 args = sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else []
 for cam in [
+    art,
+    entry,
+    access,
+    approach,
     check,
     desk,
     welcome,
@@ -447,7 +638,12 @@ for cam in [
     if args and cam.name[:2] not in args:
         continue
     s.camera = cam
-    cast.hide_render = cast.hide_viewport = cam == plan
+    cast.hide_render = cast.hide_viewport = cam in (plan, access)
+    for leaf in staff_entries:
+        leaf["Open"] = float(
+            cam == access or (cam == entry and leaf == staff_entries[0])
+        )
+        leaf.update_tag()
     doors[0]["Open"] = float(cam == gallery)
     doors[0].update_tag()
     bpy.context.view_layer.update()
