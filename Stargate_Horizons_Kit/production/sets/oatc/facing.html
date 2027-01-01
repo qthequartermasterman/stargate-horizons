@@ -9,11 +9,11 @@ button{font:inherit;background:#223137;color:inherit;border:1px solid #4e666c;bo
 button[aria-pressed=true]{background:#b4dbd3;color:#162125}
 img{width:100%;height:61vh;object-fit:contain;background:#0b1216;margin:15px 0}a{color:#accecb}footer{font-size:13px;color:#b8c9cb}
 </style>
-<header><h1>OATC &nbsp; / &nbsp; Four desks</h1><nav id="rows"><button>1 · Parallel</button><button>2 · Facing</button><button>3 · Cluster</button></nav></header>
+<header><h1>OATC &nbsp; / &nbsp; Four desks</h1><nav id="rows"><button>1 · Parallel</button><button>2 · Facing</button><button>3 · Cluster ✓</button></nav></header>
 <a id="full"><img alt="Bullpen comparison"></a>
 <nav id="angle"><button>Above the desks</button><button>Seated figures</button><button>Original camera</button></nav>
 <p></p>
-<footer>Keys 1–3 change the layout. Arrow keys change the camera. Click the still for full size. <a href="bullpen.html">Bullpen E</a> · <a href="BLOCKOUT.md">Credits</a></footer>
+<footer><a href="field.html">Field kit proposal</a> · Keys 1–3 change the layout. Arrow keys change the camera. Click the still for full size. <a href="bullpen.html">Bullpen E</a> · <a href="BLOCKOUT.md">Credits</a></footer>
 <script>
 let row=2, angle=0
 const layouts=['Parallel','Facing','Cluster'],shots=['35_Four','36_Conversation','23_Team']
@@ -21,7 +21,7 @@ const el=s=>document.querySelector(s)
 function show(){
  const file=row===0 && angle===2?'E/23_Team':'facing/'+layouts[row]+'-'+shots[angle]
  el('img').src=el('#full').href='build/'+file+'.png'
- el('p').textContent=['Original rows. All four face north.','Marcus faces Elena and Maya faces Owen across the original 9 ft aisle.','Same pairings, with a 6 in gap between the rows. The aisle moves to the outside.'][row]
+ el('p').textContent=['Original rows. All four face north.','Marcus faces Elena and Maya faces Owen across the original 9 ft aisle.','Approved cluster. Same pairings, with a 6 in gap between the rows. The aisle moves to the outside.'][row]
  for(const [id,index] of [['rows',row],['angle',angle]]) Array.from(el('#'+id).children).forEach((b,i)=>b.setAttribute('aria-pressed',i===index))
 }
 Array.from(el('#rows').children).forEach((b,i)=>b.onclick=()=>{row=i;show()})

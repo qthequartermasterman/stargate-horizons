@@ -35,7 +35,7 @@ Barrett has the wide 13 ft interior window and an independent shade. Keep the vi
 
 Animate characters and camera moves in Blender before AI finishing. Use only free assets cleared for commercial use and track attribution. Organize rooms into Blender collections at real scale. Provide removable walls and ceilings, operable doors and blinds, movable chairs and case boards, editable screens and independently controlled practical lights. Keep named cameras, lightweight viewport settings and a full-quality Cycles setup. Plan morning, midday, golden hour, overcast and night. Seasons can wait.
 
-[Review D](BLOCKOUT.md) covers geographic sightlines and the architectural blockout. [Review E](BULLPEN.md) covers the first bullpen dressing and camera tests. The proposed workstation layout is pending review.
+[Review D](BLOCKOUT.md) covers geographic sightlines and the architectural blockout. [Review E](BULLPEN.md) covers the first bullpen dressing and camera tests. The approved desk layout is the [four-person cluster](facing.html). Marcus faces Elena and Maya faces Owen across a 6 in gap between desktops. Keep the four together so everyday conversations feel like team scenes. This supersedes the parallel rows in Plan A and reviews D and E.
 
 ## Working frame
 

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OATC • Behind the team</title>
+<style>
+body{background:#162125;color:#f4f1ea;font:16px/1.5 system-ui;margin:4vh auto;width:94vw;max-width:1920px}
+h1{font-size:22px;margin:0 auto 0 0}header,nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button{font:inherit;background:#223137;color:inherit;border:1px solid #4e666c;border-radius:5px;padding:6px 12px;cursor:pointer}
+button[aria-pressed=true]{background:#b4dbd3;color:#162125}
+main{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem auto}
+img{width:100%;display:block;margin-top:6px}
+a{color:#accecb}main a{text-decoration:none}footer{font-size:14px;color:#b8c9cb}
+@media(max-width:800px){main{grid-template-columns:1fr}}
+</style>
+<header><h1>OATC &nbsp; / &nbsp; Behind the team</h1><nav><button>Wide</button><button>Reverse</button><button>Details</button></nav></header>
+<main></main>
+<p>The four desks stay together. The proposed cart and route board can roll away independently.</p>
+<footer>Click a frame for full size. &nbsp; <a href="facing.html">Approved cluster</a> · <a href="BLOCKOUT.md">Credits</a></footer>
+<script>
+const buttons=document.querySelectorAll('button')
+function show(i){
+ const shot=['37_Bay','39_Reverse'][i]
+ const pair=i===2?[['38_Kit','Field kit'],['36_Conversation','Seated conversation']]:
+ [[shot+'-empty','Clear floor'],[shot,'Field kit proposal']]
+ document.querySelector('main').replaceChildren(...pair.map(([name,label])=>{
+  const a=document.createElement('a'),img=new Image()
+  a.textContent=img.alt=label
+  img.src=a.href='build/F/'+name+'.png'
+  a.append(img)
+  return a
+ }))
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+}
+buttons.forEach((b,i)=>b.onclick=()=>show(i))
+show(0)
+</script>
+</html>

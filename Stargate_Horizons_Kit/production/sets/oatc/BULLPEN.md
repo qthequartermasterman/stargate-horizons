@@ -1,8 +1,12 @@
-# OATC • West bullpen E
+# OATC • West bullpen
 
 [Review 17 frames](bullpen.html) locally after building. [Full floor D](review.html) remains the architectural baseline. The executive suite is unchanged. The character props and day lighting are proposed for producer review.
 
-## Blocking
+## Approved team cluster
+
+Use `build/facing/OATC-Cluster.blend` for the team desks. Keep the four close enough for a seated exchange. The outer aisles carry foot traffic. See the build sequence below.
+
+## Original E blocking
 
 The two parallel pairs follow Plan A. Each pair faces north. In D and E the centers are 9 ft apart across each row and 12 ft between rows. The gap from worktop to worktop is 9 ft before chairs. The clear aisle leads the eye west from the evidence table. Dialogue across rows requires turning or standing. The table gives the four a place to gather when the investigation shifts from individual work to a shared problem.
 
@@ -37,4 +41,16 @@ Build E first. Run the following from this directory to generate two separate sc
 
 ```sh
 /Applications/Blender.app/Contents/MacOS/Blender -b build/E/OATC-E.blend --python-exit-code 1 -P facing.py
+```
+
+## F • Field kit proposal
+
+[Compare the open and furnished bay](field.html). Behind Elena and Owen the chairs are roughly 19 ft from the lounge along the window side. Owen’s return takes some of that depth. The cart leaves about 9 ft from the chair backs to its nearest edge. Keep the roughly 8 ft behind Marcus and Maya clear for actors and camera moves.
+
+The proposed 8 ft worktop gives the team somewhere to pack gear while discussing a lead. The route board reuses the existing map as a placeholder. Move each assembly with `MOVE • Field cart` or `MOVE • Route board`. Hide their F collections independently for coverage.
+
+After the desk comparison, generate the separate test scene in `build/F/OATC-F.blend` and six review frames with
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender -b build/facing/OATC-Cluster.blend --python-exit-code 1 -P field.py
 ```
