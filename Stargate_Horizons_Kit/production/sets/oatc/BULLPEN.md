@@ -28,3 +28,13 @@ uv run --with 'pillow>=10.1' python bullpen_graphics.py
 ```
 
 This writes build/E/OATC-E.blend and 960 × 540 Cycles previews. Append `-- 27 28 34` to render just Owen’s cameras. Always start from D. Save hand edits separately. The generated directory stays local. No additional downloaded assets are used. Retain [the underlying geographic credits](BLOCKOUT.md#source-credits-to-retain-with-derived-work).
+
+## Opposing desk study
+
+[Compare the desk orientations](facing.html) with the overhead angle, four seated stand-ins or the original team camera. The amber stand-ins are interchangeable scale references. Marcus faces Elena and Maya faces Owen. Facing keeps the 9 ft gap between the tops. Cluster brings the two rows in 4 ft 3 in each, leaving a 6 in gap. Furniture and dressing move together. The west aisle is lost in the cluster.
+
+Build E first. Run the following from this directory to generate two separate scenes and the comparison frames in build/facing. The original parallel shot 23 comes from E.
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender -b build/E/OATC-E.blend --python-exit-code 1 -P facing.py
+```
