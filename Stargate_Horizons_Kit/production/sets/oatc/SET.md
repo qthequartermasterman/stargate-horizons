@@ -1,0 +1,34 @@
+# OATC | Season 1 set direction
+
+Producer approved Plan A and City Park West. Use the full 20th floor of a fictional commercial tower, with real Denver geography and a west-facing skyline. Verify placement against actual heights and terrain before locking the site. The [plan](plan-A.svg) governs layout. The original reference images guide the look, followed by photographic drafts. Neither establishes exact geometry.
+
+## Denver and the floor plan
+
+The Office of Advanced Technology Crimes occupies 33,600 square feet (210 × 160 ft). The [floor plan preview](plan-A.png) shows the primary team on the west side, leadership along the north, shared investigations to the south and visitor reception to the east. Use the [location references](../../../references/locations/oatc/LAYOUT.md) for atmosphere and materials.
+
+Denver still looks mostly like real Denver. Two decades of advanced technology growth have changed parts of the city enough to support a new tower in City Park West. Proximity to Stargate Command helped drive that growth. That connection is classified. Test locations near East 17th Avenue with one shared 3D skyline and Front Range terrain. Check views from the bullpen, conference room and Whitaker’s office as the camera moves.
+
+## Opening season
+
+About 18 months in operation, 75–100 staff. Established routines and lived-in workspaces, and room for improvisation. Some offices may still be full of moving boxes. Restrained FBI identity. Custom OATC branding is pending. Keep classified knowledge off public signage, desks and screens. Most employees have no knowledge of the program.
+
+Follow [the world bible](../../../../project/world-bible-v4.txt), section 10. Familiar 2026 silhouettes, remarkable power density, materials and specialized hardware. A quiet hover drone can appear as human engineering. Secret origins stay offscreen. No public teleportation or flying cars.
+
+Consumer computers should look ordinary. Show advances through what equipment can do, how long it runs and how little space it needs. Human industry has benefited indirectly from decades of access to Ancient and Asgard knowledge. Crystal storage in a specialized server is a possible design idea, pending review. Keep the origins of any such technology out of ordinary OATC scenes.
+
+## Continuity props
+
+- Owen has a semi-permanent soldering station. Reserve a desk return for mat, iron stand, extraction, magnifier and components.
+- Marcus keeps a usable work surface, personal effects, coffee and a modest backlog of forms. He is competent and a little behind.
+- Maya tracks money with orderly records and transaction diagrams.
+- Elena works with instruments, papers and samples.
+
+## Production
+
+Animate characters and camera moves in Blender before AI finishing. Use only free assets cleared for commercial use and track attribution. Organize rooms into Blender collections at real scale. Provide removable walls and ceilings, operable doors and blinds, movable chairs and case boards, editable screens and independently controlled practical lights. Keep named cameras, lightweight viewport settings and a full-quality Cycles setup. Plan morning, midday, golden hour, overcast and night. Seasons can wait.
+
+Next review covers geographic sightlines and the architectural blockout. Detailed rooms follow approval.
+
+## Working frame
+
+Compose, animate, render and finish in 16:9 for now. Use 1920 × 1080 for previews and 3840 × 2160 for UHD. Check the full frame for headroom, props and movement. Use optional centered 2:1 guides to check alternate framing where practical. Keep guides out of renders and AI inputs. Reframe individual cameras in Blender if the delivery ratio changes. See the [framing comparison](framing.html).
