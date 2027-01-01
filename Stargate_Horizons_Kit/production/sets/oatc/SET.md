@@ -37,7 +37,7 @@ Animate characters and camera moves in Blender before AI finishing. Use only fre
 
 [Review D](BLOCKOUT.md) covers geographic sightlines and the architectural blockout. [Review E](BULLPEN.md) covers the first bullpen dressing and camera tests. The approved desk layout is the [four-person cluster](facing.html). Marcus faces Elena and Maya faces Owen across a 6 in gap between desktops. Keep the four together so everyday conversations feel like team scenes. [Review F](field.html#field) is approved for the west bullpen. Keep the mobile field cart and route board behind Elena and Owen. This supersedes the parallel rows in Plan A and reviews D and E.
 
-Use matching monitors on articulated arms at the four outer desk corners. Offset the working gaze so eye contact is a choice. Maya requested a second display beside her primary. Owen added two mismatched screens and can stay partly hidden behind them. See the [monitor study](field.html#arms).
+The monitor layout in G is approved. Use matching monitors on articulated arms at the four outer desk corners. Offset the working gaze so eye contact is a choice. Maya requested a second display beside her primary. Owen added two mismatched screens and can stay partly hidden behind them. See the [approved seated views](field.html#arms).
 
 ## Working frame
 

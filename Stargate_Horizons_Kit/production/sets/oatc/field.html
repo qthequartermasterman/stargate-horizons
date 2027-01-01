@@ -36,7 +36,7 @@ function show(i){
   a.append(img)
   return a
  }))
- document.querySelector('p').textContent=i>=5?'G · Monitor study. Seated views use the same 4.27 ft eye height as the original screen test.':'F · Approved cluster and field station with the original screens.'
+ document.querySelector('p').textContent=i>=5?'G · Approved monitor layout. Seated views use the same 4.27 ft eye height as the original screen test.':'F · Approved cluster and field station with the original screens.'
  buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
 }
 buttons.forEach((b,i)=>b.onclick=()=>show(i))

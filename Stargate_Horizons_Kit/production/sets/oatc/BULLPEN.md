@@ -4,7 +4,7 @@
 
 ## Approved team cluster
 
-Use `build/F/OATC-F.blend` as the approved bullpen layout. The cluster scene is an intermediate build. Keep the four close enough for a seated exchange. The outer aisles carry foot traffic. See the build sequence below.
+Start future bullpen work from `build/G/OATC-G.blend`. It includes the approved desk cluster, field station and monitor layout. Keep the four close enough for a seated exchange. The outer aisles carry foot traffic. See the build sequence below.
 
 ## Original E blocking
 
@@ -17,7 +17,7 @@ Shots 01 and 02 have matching versions 32 and 33 with scale figures. Shots 15 an
 - Marcus has an interview report open, a modest pile awaiting signatures, a coffee mug, a framed landscape and three coins. The keepsakes imply no specific biography.
 - Maya keeps the ledger and a location study side by side, with indexed binders, a calculator and paired reports.
 - Elena has an inspection scope, sample rack, reference journals and spectral comparison screen.
-- Owen uses a portrait session log, a thin ultrawide event graph and a thicker silver 4:3 signal screen. The left laptop is active. A closed spare sits on the right and the tower is below it. Shot 34 rolls the chair aside for a hardware insert. The return is a permanent electronics bench.
+- Owen uses a portrait session log, an event graph on the standard arm-mounted display and a thicker silver 4:3 signal screen. The left laptop is active. A closed spare sits on the right and the tower is below it. Shot 34 rolls the chair aside for a hardware insert. The return is a permanent electronics bench.
 - The rolling table has a clear center for episode dressing. The cases, folders, sample bins and mobile boards are staging props. Screen graphics and paperwork are fictional placeholders. No episode evidence, actual personal data or classified imagery is included.
 
 Select the seven empties named **MOVE •** to position each chair, case board or the table with its contents. New collections begin with E. For camera tests the new screens use packed images, some shared. Duplicate a material and its image for a unique insert. The office uses an afternoon light pass. The tower facades are procedural stand-ins on the existing geographic geometry. Streets, low-rise buildings, secondary desks and surrounding rooms need further detailing. This pass is for composition and continuity, not final photography.
@@ -63,11 +63,11 @@ Run the following after F for the team and leadership views in [the review](fiel
 /Applications/Blender.app/Contents/MacOS/Blender -b build/F/OATC-F.blend --python-exit-code 1 -P sightlines.py
 ```
 
-## G • Corner monitor arms
+## G • Approved corner monitor arms
 
 [Review the displays](field.html#arms). The four primaries share a panel design. Each mount has three nested controls in G • Displays. Rotate SWING, ELBOW and TURN about Z to block a shot. Check clearance by eye when posing. These are manual pivots without collision limits or animated wiring.
 
-Maya’s requested map display sits on its own stand beside her ledger. Use MOVE • Maya map to reposition it. Owen’s standard screen takes the event graph from the E ultrawide. His portrait log and silver 4:3 screen remain on their original mounts. The silver screen partly obscures Owen from Maya’s seat. These choices are for review.
+Maya’s requested map display sits on its own stand beside her ledger. Use MOVE • Maya map to reposition it. Owen’s standard screen takes the event graph from the E ultrawide. His portrait log and silver 4:3 screen remain on their original mounts. The silver screen partly obscures Owen from Maya’s seat. Preserve this partial view and the clear seated sightline between Marcus and Elena in the default setup.
 
 Generate G from F to write build/G/OATC-G.blend and eight frames. The F scene stays unchanged.
 
