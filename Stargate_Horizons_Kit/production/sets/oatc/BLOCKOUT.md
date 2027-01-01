@@ -1,6 +1,12 @@
-# OATC architectural review B
+# OATC architectural review C
 
 [Review the set locally](review.html) after building. [Set direction](SET.md) records producer decisions. The downtown view at Site B is approved. The new interior layout is for review. Use **Show A** on the original ten views to compare when the earlier renders are available. The original generator is in commit 43554c3.
+
+## Revision C · Reception sightline
+
+The reception front has 33 ft of glazing across a 39 ft wall, with a 21 in sill. The wood door remains opaque. A 5 ft 3 in interior window beside Whitaker’s library frames the bullpen. Her monitor moved to the left. Three library bays remain, two beside the window and one beyond the door. The waiting area is still visible to people walking past when the inner shade is down.
+
+Compare cameras 15 and 16 for the seated view and its reverse. **Blinds • Director interior** controls the inner opening. Cameras 18 and 19 test **Blinds • Gallery** on the corridor side. Both controls are independent of the outside windows. Use **Show B** on shots 01–14 for the previous version when available locally (generator at 0f8db4f).
 
 ## Changes from A
 
@@ -29,7 +35,7 @@ uv run --with 'pillow>=10.1' python skyline.py
 /Applications/Blender.app/Contents/MacOS/Blender -b --python-exit-code 1 -P blockout.py
 ```
 
-Downloads are cached. Use a fresh build directory after changing the query. The generator replaces build/B/OATC-B.blend and renders fourteen 960 × 540 Cycles previews plus two privacy tests. Append `-- 01 03` to render just those two shots. Save manual Blender edits separately before rebuilding. Keep generated binaries, renders and downloaded data out of Git.
+Downloads are cached. Use a fresh build directory after changing the query. The generator replaces build/C/OATC-C.blend and renders nineteen 960 × 540 Cycles previews plus six privacy tests. Append `-- 01 03` to render just those two shots. Save manual Blender edits separately before rebuilding. Keep generated binaries, renders and downloaded data out of Git.
 
 The floor is 210 × 160 ft with an 11.5 ft ceiling. Blender coordinates use metres, with the floor center at the origin. Plan input uses feet from the northwest corner, positive south on the page. Use the numbered collections to fly walls, glass, ceiling or scale figures. For 06 and 11 hide the ceiling and Denver collections. For 10 also hide the west facade. The generator handles these switches during review rendering.
 

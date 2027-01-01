@@ -18,7 +18,7 @@ Consumer computers should look ordinary. Show advances through what equipment ca
 
 ## Leadership and privacy
 
-Whitaker and Barrett deliberately chose a warm working office that can accommodate sensitive conversations. They understand the proximity to classified work. Almost all employees are unaware of the Stargate connection. Use discreet built-ins, separate private restrooms and wardrobes, and one shared secretary and waiting area. Raise blinds by default. Lower them for glare or privacy as motivated by the scene. Sensitive conversations should play behind closed doors with sightlines controlled. Do not imply the office is cleared for every kind of classified briefing.
+Whitaker and Barrett deliberately chose a warm working office that can accommodate sensitive conversations. They understand the proximity to classified work. Almost all employees are unaware of the Stargate connection. Use discreet built-ins, separate private restrooms and wardrobes, and one shared secretary and waiting area. Reception faces the corridor through broad glazing. A smaller interior window beside the library lets Whitaker see the bullpen from her desk. Raise blinds by default. Lower them for glare or privacy as motivated by the scene. Sensitive conversations should play behind closed doors with sightlines controlled. Do not imply the office is cleared for every kind of classified briefing.
 
 ## Continuity props
 
@@ -31,7 +31,7 @@ Whitaker and Barrett deliberately chose a warm working office that can accommoda
 
 Animate characters and camera moves in Blender before AI finishing. Use only free assets cleared for commercial use and track attribution. Organize rooms into Blender collections at real scale. Provide removable walls and ceilings, operable doors and blinds, movable chairs and case boards, editable screens and independently controlled practical lights. Keep named cameras, lightweight viewport settings and a full-quality Cycles setup. Plan morning, midday, golden hour, overcast and night. Seasons can wait.
 
-[Review B](BLOCKOUT.md) covers geographic sightlines and the architectural blockout. Detailed rooms follow approval.
+[Review C](BLOCKOUT.md) covers geographic sightlines and the architectural blockout. Detailed rooms follow approval.
 
 ## Working frame
 

@@ -1,4 +1,4 @@
-"""Blender 5 • OATC Revision B. Plan coordinates in feet, scene in metres."""
+"""Blender 5 • OATC Revision C. Plan coordinates in feet, scene in metres."""
 
 import json
 import sys
@@ -9,7 +9,7 @@ import bpy
 from mathutils import Vector
 
 root = Path(__file__).resolve().parent / "build"
-out = root / "B"
+out = root / "C"
 out.mkdir(parents=True, exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
@@ -195,7 +195,7 @@ for v in shade_mesh.vertices:
     v.co.z -= 0.5
 
 
-def shade(a, b, u, v, zone, dx, dy):
+def shade(a, b, u, v, zone, dx, dy, top=H, sill=0):
     key = "Blinds • " + zone
     if key not in scene:
         scene[key] = 0.0
@@ -204,15 +204,15 @@ def shade(a, b, u, v, zone, dx, dy):
         )
     w, d = abs(u - a) or 0.055, abs(v - b) or 0.055
     x, y = (a + u) / 2 + dx, (b + v) / 2 + dy
-    box("Cassette • " + zone, x, y, H - 0.54, max(0.35, w), max(0.35, d), 0.48, metal)
-    o = part(key, pos(x, y, H - 0.4), (w * ft, d * ft, 0.1 * ft), linen, shade_mesh)
+    box("Cassette • " + zone, x, y, top - 0.54, max(0.35, w), max(0.35, d), 0.48, metal)
+    o = part(key, pos(x, y, top - 0.4), (w * ft, d * ft, 0.1 * ft), linen, shade_mesh)
     drv = o.driver_add("scale", 2).driver
     var = drv.variables.new()
     var.name = "drop"
     var.targets[0].id_type = "SCENE"
     var.targets[0].id = scene
     var.targets[0].data_path = f'["{key}"]'
-    drv.expression = f"{ft}*(0.14+{H - 0.56}*drop)"
+    drv.expression = f"{ft}*(0.14+{top - sill - 0.56}*drop)"
 
 
 def glazing(x, y, X, Y, count, door=-1):
@@ -282,15 +282,41 @@ for side, y in [("North", 0), ("South", 160)]:
     group("02 • " + side)
     glazing(0, y, 210, y, 35)
 
+
+def reception_window(y, left, right, finish, zone, sill=2.8, head=8.5):
+    width = right - left
+    x = (left + right) / 2
+    box("Dado", x, y, 0, width, 0.4, sill, finish)
+    box("Lintel • reception", x, y, head, width, 0.4, H - head, finish)
+    box("Interior glass", x, y, sill, width, 0.06, head - sill, glass)
+    for edge in (left + 0.065, right - 0.065):
+        box("Reveal", edge, y, sill, 0.13, 0.46, head - sill, black)
+    box("Walnut sill", x, y, sill, width, 0.85, 0.16, oak)
+    shade(left, y, right, y, zone, 0, -0.32, top=head + 0.4, sill=sill)
+
+
 group("03 • North rooms")
-wall(0, 30, 165, 30, [21, 65, 84, 99, 117, 145])
+# Leave the bay centered on x=12 clear of posts on the director's seated axis.
+wall(0, 30, 1.25, 30)
+for left, right in [
+    (1.25, 8.25),
+    (8.25, 15.75),
+    (15.75, 18.75),
+    (23.25, 30.75),
+    (30.75, 38.75),
+]:
+    reception_window(30, left, right, white, "Gallery", sill=1.75, head=9.5)
+wall(18.75, 30, 23.25, 30, [21], walnut)
+wall(38.75, 30, 165, 30, [65, 84, 99, 117, 145])
 wall(165, 30, 210, 30, [175])
 for x in [52, 71, 90, 108, 126, 165, 186]:
     wall(x, 0, x, 30, [15] if x >= 165 else [])
 group("03 • Executive suite")
 # One open reception across both offices. Offset office doors from the lobby entry.
 wall(29, 0, 29, 19)
-wall(0, 19, 52, 19, [17, 35.5], walnut)
+wall(0, 19, 9.5, 19, m=walnut)
+reception_window(19, 9.5, 14.75, walnut, "Director interior")
+wall(14.75, 19, 52, 19, [17, 35.5], walnut)
 wall(39, 19, 39, 30, [25])
 box("File room door", 39, 25, 0, 0.18, 3.8, 8, walnut)
 for x in [17, 35.5, 21]:
@@ -467,7 +493,7 @@ box("Rug", 9, 24.5, 0.03, 12, 8, 0.04, slate)
 box("Records", 50.5, 24.5, 0, 2.1, 8, 3.2, walnut)
 group("12 • Leadership")
 box("Inlaid rug", 11, 10, 0.02, 15, 12, 0.035, felt)
-for x in (5, 9, 13):
+for x in (3.25, 7.25, 21.25):
     box("Director library", x, 18, 0.04, 3.95, 1.4, 6, walnut)
     box("Library light", x, 17.1, 5.86, 3.85, 0.17, 0.1, light)
     for j in range(6):
@@ -485,7 +511,7 @@ for x in (5, 9, 13):
         box("Shelf", x, 17.18, z, 3.9, 0.25, 0.09, oak)
 for x in [11, 42]:
     desk(x, 9.5, 8, 3, walnut if x == 11 else oak)
-    computer(x + 2, 10, -1)
+    computer(8.5 if x == 11 else x + 2, 10, -1)
     chair(x, 6.5, 0, 1)
     for dx in [-2, 2]:
         chair(x + dx, 14)
@@ -668,6 +694,11 @@ cams["11_Suite"].data.ortho_scale = 18.4
 camera("12_Secretary", (37.5, 28.6, 5.1), (22, 23, 4.1), 23)
 camera("13_Director", (3, 4, 5.2), (16, 14, 4), 24)
 camera("14_Barrett", (49, 17, 5.2), (39, 9, 4), 24)
+camera("15_DeskView", (11, 7.1, 4.27), (13, 25, 4.35), 42)
+camera("16_FromFloor", (15, 43, 5.25), (11, 7, 4.3), 63)
+camera("17_Library", (12, 3.6, 5.45), (12, 19, 4.45), 22)
+camera("18_Gallery", (36, 39, 5.2), (19, 29, 4.4), 22)
+camera("19_Front", (21, 46, 5.15), (20, 30, 4.6), 16)
 scene.camera = cams["01_Bullpen"]
 for area in bpy.context.screen.areas:
     if area.type == "VIEW_3D":
@@ -675,7 +706,7 @@ for area in bpy.context.screen.areas:
         area.spaces.active.overlay.show_overlays = False
         area.spaces.active.shading.color_type = "MATERIAL"
 scene.render.resolution_percentage = 100
-bpy.ops.wm.save_as_mainfile(filepath=str(out / "OATC-B.blend"))
+bpy.ops.wm.save_as_mainfile(filepath=str(out / "OATC-C.blend"))
 args = sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else []
 scene.render.resolution_percentage = 50
 for key, o in cams.items():
@@ -702,8 +733,16 @@ for key, o in cams.items():
     scene.render.filepath = str(out / (key + ".png"))
     bpy.ops.render.render(write_still=True)
     # Separate privacy checks. The saved scene always opens with raised blinds.
-    if key[:2] in ("03", "04"):
-        prop = "Blinds • " + ("Conference" if key[:2] == "03" else "Whitaker")
+    tests = {
+        "03": "Conference",
+        "04": "Whitaker",
+        "15": "Director interior",
+        "16": "Director interior",
+        "18": "Gallery",
+        "19": "Gallery",
+    }
+    if key[:2] in tests:
+        prop = "Blinds • " + tests[key[:2]]
         for value in (1.0, 0.0):
             scene[prop] = value
             scene.update_tag()

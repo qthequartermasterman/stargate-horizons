@@ -2,7 +2,7 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>OATC • Floor 20 • Blockout B</title>
+<title>OATC • Floor 20 • Blockout C</title>
 <style>
 body{color:#e8f1ef;background:#10212a;font:16px/1.45 system-ui;margin:3vh auto;padding:0 3vw;max-width:1200px}
 header,nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}h1{font-size:20px;margin:0 auto 0 0}
@@ -11,13 +11,18 @@ button[aria-pressed=true]{background:#a5d9c9;color:#10212a}
 figure{margin:2vh 0}img{display:block;object-fit:contain;width:100%;height:62vh;background:#0b1720}
 figcaption{padding:12px 0 0;min-height:2.9em}footer{font-size:13px;color:#acc1c9;margin-top:16px}
 </style>
-<header><h1>OATC &nbsp; / &nbsp; Floor 20 &nbsp; · &nbsp; Blockout B</h1>
-<button id="compare">Show A</button><button id="privacy">Lower shades</button><button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button></header>
+<header><h1>OATC &nbsp; / &nbsp; Floor 20 &nbsp; · &nbsp; Blockout C</h1>
+<button id="compare">Show A</button><button id="previousBuild">Show B</button><button id="privacy">Lower shades</button><button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button></header>
 <figure><a id="full"><img alt="Blockout review"></a><figcaption aria-live="polite"></figcaption></figure>
 <nav></nav>
 <footer>Use the arrow keys or select a view. Click the image for full size. Renders require a local build. <a href="BLOCKOUT.md">Rebuild and credits</a> · DRCOG Building Roofprints 2024, CC BY 3.0 · Mapzen terrain, USGS.</footer>
 <script>
 const views=[
+['18_Gallery','Gallery','The waiting area and secretary face the corridor through five glazed bays. Lower the outer shades to screen reception.'],
+['15_DeskView','Sarah’s view','At seated eye height, the two openings line up with the bullpen. Lower the inner shade to screen just the director.'],
+['16_FromFloor','Reverse','Looking toward Sarah from the north end of the bullpen. The inner blind can close while reception stays visible.'],
+['17_Library','Library wall','All three bookcases remain. Two are beside the interior window and one sits beyond the office door.'],
+['19_Front','Front elevation','Wide view of the reception frontage. Lower the gallery shades without changing the exterior windows.'],
 ['11_Suite','Leadership','Whitaker is on the left, Barrett on the right. Two private WCs share a plumbing wall. Below them are the paired closets, shared reception and the file room.'],
 ['12_Secretary','Waiting area','One secretary serves both offices. Visitors enter opposite the desk. The waiting area gets west light.'],
 ['13_Director','Library','A built-in walnut library, reading lights and a darker desk distinguish the director’s office.'],
@@ -36,36 +41,41 @@ const views=[
 ['plan-A','Plan A','Approved schematic. Use this for room names and adjacency.']]
 let index=0
 const el=s=>document.querySelector(s)
-let original=false, closed=false
+let original=false, previous=false, closed=false
 function show(i){
- if(i!==index){original=false;closed=false}
+ if(i!==index){original=false;previous=false;closed=false}
  index=(i+views.length)%views.length
  const [file,name,desc]=views[index]
  const comparable=Number(file.slice(0,2))<=10
- const privateView=['03_Briefing','04_Whitaker'].includes(file)
+ const privateView=['03_Briefing','04_Whitaker','15_DeskView','16_FromFloor','18_Gallery','19_Front'].includes(file)
  el('#compare').hidden=!comparable
- el('#privacy').hidden=!privateView || original
- el('#compare').textContent=original?'Show B':'Show A'
+ el('#previousBuild').hidden=!(Number(file.slice(0,2))<=14)
+ el('#previousBuild').textContent=previous?'Show C':'Show B'
+ el('#privacy').hidden=!privateView || original || previous
+ el('#compare').textContent=original?'Show C':'Show A'
  el('#privacy').textContent=closed?'Raise shades':'Lower shades'
- el('#full').href=(file==='plan-A'?'':file==='sites'||original?'build/':'build/B/')+file+(closed?'-privacy':'')+'.png'
+ el('#full').href=(file==='plan-A'?'':file==='sites'||original?'build/':previous?'build/B/':'build/C/')+file+(closed?'-privacy':'')+'.png'
  el('img').src=el('#full').href
  el('img').alt=name
- el('figcaption').textContent=original?'A   /   '+name+'   ·   Original local blockout':name+'   /   '+desc
+ el('figcaption').textContent=(original||previous)?(original?'A':'B')+'   /   '+name+'   ·   Earlier blockout':name+'   /   '+desc
  Array.from(el('nav').children).forEach((b,j)=>b.setAttribute('aria-pressed',j===index))
 }
 views.forEach((v,i)=>{const b=document.createElement('button');b.textContent=v[1];b.onclick=()=>show(i);el('nav').append(b)})
-el('#compare').onclick=()=>{original=!original;closed=false;show(index)}
+el('#compare').onclick=()=>{original=!original;previous=false;closed=false;show(index)}
+el('#previousBuild').onclick=()=>{previous=!previous;original=false;closed=false;show(index)}
 el('#privacy').onclick=()=>{closed=!closed;show(index)}
 el('#prev').onclick=()=>show(index-1)
 el('#next').onclick=()=>show(index+1)
 document.onkeydown=e=>{if(e.key==='ArrowRight')show(index+1);if(e.key==='ArrowLeft')show(index-1)}
+for (const [version,limit,id] of [['',10,'#compare'],['B/',14,'#previousBuild']]){
 Promise.all(views.map(([file])=>new Promise(resolve=>{
- if(!(Number(file.slice(0,2))<=10))return resolve(true)
+ if(!(Number(file.slice(0,2))<=limit))return resolve(true)
  const img=new Image()
  img.onload=()=>resolve(true)
  img.onerror=()=>resolve(false)
- img.src='build/'+file+'.png'
-}))).then(results=>{if(!results.every(Boolean))el('#compare').disabled=true})
+ img.src='build/'+version+file+'.png'
+}))).then(results=>{if(!results.every(Boolean))el(id).disabled=true})
+}
 show(0)
 </script>
 </html>
