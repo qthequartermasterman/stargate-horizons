@@ -87,4 +87,4 @@ Open build/N/OATC-N.blend. Use OPEN • Counsel → Open for the door and the sc
 
 ## Operations briefing
 
-[Review R](briefing.html) · [Staging notes](BRIEFING.md). The proposed south briefing room west of Stair B seats 32 for multi-team operations. The glass conference room beside the bullpen remains a separate set.
+[Review R](briefing.html) · [Staging notes](BRIEFING.md). Blockout R is approved. Retain the 32-seat classroom layout west of Stair B for multi-team operations. The glass conference room beside the bullpen remains a separate set.

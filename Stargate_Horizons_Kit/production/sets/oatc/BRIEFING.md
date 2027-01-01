@@ -2,7 +2,7 @@
 
 [Compare ten camera tests](briefing.html) · [North-up floor plan](build/R/118_Plan.png)
 
-## Proposal for review
+## Approved blockout
 
 Retain the 24 × 30 ft room immediately west of Stair B. The north gallery door opens beside row B. Four rows of eight face west, with daylight from the south and a central aisle at least 3.7 ft wide between tabletops. The room seats a multi-team operation. An all-hands meeting for 75–100 staff needs another venue or a remote feed.
 
