@@ -50,3 +50,7 @@ In the [approved gallery shot J](walk.html), Whitaker notices the team before th
 ## Working frame
 
 Compose, animate, render and finish in 16:9 for now. Use 1920 × 1080 for previews and 3840 × 2160 for UHD. Check the full frame for headroom, props and movement. Use optional centered 2:1 guides to check alternate framing where practical. Keep guides out of renders and AI inputs. Reframe individual cameras in Blender if the delivery ratio changes. See the [framing comparison](framing.html).
+
+## Glass conference room
+
+[Review the K seating and privacy study](CONFERENCE.md). The room layout is proposed for approval.

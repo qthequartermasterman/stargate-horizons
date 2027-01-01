@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OATC • Glass conference room</title>
+<style>
+body{background:#162125;color:#f4f1ea;font:16px/1.5 system-ui;margin:4vh auto;width:94vw;max-width:1920px}
+h1{font-size:22px;margin:0 auto 0 0}header,nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button{font:inherit;background:#223137;color:inherit;border:1px solid #4e666c;border-radius:5px;padding:6px 12px;cursor:pointer}
+button[aria-pressed=true]{background:#b4dbd3;color:#162125}
+main{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem auto}
+img{width:100%;display:block;margin-top:6px}
+a{color:#accecb}main a{text-decoration:none}footer{font-size:14px;color:#b8c9cb}
+@media(max-width:800px){main{grid-template-columns:1fr}}
+</style>
+<header><h1>OATC &nbsp; / &nbsp; Glass conference room</h1><nav></nav></header>
+<main></main>
+<p></p>
+<footer>K · Seating and camera study · Click any image for full size. <a href="walk.html">Gallery walk</a> · <a href="case.html">Evidence table</a> · <a href="BLOCKOUT.md">Credits</a></footer>
+<script>
+const views=[
+ ['Denver','61_Skyline','Empty room','61_Skyline-six','Team and leadership','The west view keeps the bullpen and Denver in the same frame. Teal marks the two leads. Amber marks the four investigators.'],
+ ['Layout','59_Plan-six','North up · 34 × 26 ft','54_Entry','From the open door','The 14 × 5 ft table sits east of center. The open west side connects the door to the north end and leaves room for a moving two-shot.'],
+ ['Table','53_West','From the southeast corner','53_West-six','Six at the table','Whitaker and Barrett sit opposite each other. The four investigators occupy the middle seats, leaving four places for visitors.'],
+ ['Leadership','56_Lead-six','Whitaker · north end','57_Reverse-six','Barrett · south end','The display stands to one side so the map can stay visible during discussion without filling the background behind Whitaker.'],
+ ['Discussion','55_Cross-six','Looking across the team','60_Display-six','Turning to the display','Test a shift of attention from the four investigators to a briefing. The map and board contents are temporary.'],
+ ['Inside','53_West-six','Shades raised','53_West-private','Shades lowered','Same camera and seats. The room loses its view of the office when the conference shades come down.'],
+ ['Outside','58_Hall-six','From the bullpen','58_Hall-private','Visual privacy','The closed-door view can hold on the team outside as the shades drop. This tests visual cover only.']
+]
+function show(i){
+ const [,a,label,b,title,note]=views[i]
+ document.querySelector('main').replaceChildren(...[[a,label],[b,title]].map(([file,caption])=>{
+  const link=document.createElement('a'),img=new Image()
+  link.textContent=img.alt=caption
+  img.src=link.href='build/K/'+file+'.png'
+  link.append(img)
+  return link
+ }))
+ document.querySelector('p').textContent=note
+ document.querySelectorAll('button').forEach((button,j)=>button.setAttribute('aria-pressed',i===j))
+}
+views.forEach(([name],i)=>{
+ const button=document.createElement('button')
+ button.textContent=name
+ button.onclick=()=>show(i)
+ document.querySelector('nav').append(button)
+})
+show(0)
+</script>
+</html>
