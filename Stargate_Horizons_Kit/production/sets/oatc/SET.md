@@ -88,3 +88,7 @@ Open build/N/OATC-N.blend. Use OPEN • Counsel → Open for the door and the sc
 ## Operations briefing
 
 [Review R](briefing.html) · [Staging notes](BRIEFING.md). Blockout R is approved. Retain the 32-seat classroom layout west of Stair B for multi-team operations. The glass conference room beside the bullpen remains a separate set.
+
+## Whole-floor review
+
+[Open the interactive floor index](support.html) · [Support spaces and rebuild instructions](SUPPORT.md). Study S completes the first architectural blockout of the remaining rooms, stairs and elevator interiors. Use build/S/OATC-S.blend for the combined set. Approval of the new support rooms and final detailing remain open.

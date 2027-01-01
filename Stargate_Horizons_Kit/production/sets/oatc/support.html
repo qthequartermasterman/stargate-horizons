@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OATC • Level 20</title>
+<style>
+*{box-sizing:border-box}body{margin:2vh auto;width:96vw;max-width:1900px;background:#121f24;color:#ebefee;font:16px/1.45 system-ui}
+header,nav,footer{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+header{margin-bottom:12px}h1{margin:0 auto 0 0;font-size:22px}
+a{color:#ace1d4;text-decoration:none}a:hover{text-decoration:underline}
+button,nav a{font:inherit;font-size:14px;color:#eff6f5;background:#233639;padding:5px 11px;border:1px solid #496363;border-radius:6px;cursor:pointer}
+[aria-current=true],button:hover,nav a:hover{background:#b0dacd;color:#102324}
+#floor{position:relative;width:min(100%,108vh);margin:0 auto;aspect-ratio:210/160;overflow:hidden;container-type:inline-size}
+#floor img{position:absolute;width:139.04762%;left:-19.52381%;top:-1.328125%;display:block}
+#floor a{position:absolute;transform:translate(-50%,-50%);font-size:clamp(10px,1.31cqw,16px);text-align:center;color:#fff;background:#0c2028e8;padding:.21em .47em;border-radius:.35em;white-space:nowrap}
+#floor a[data-new]{color:#152323;background:#bae8dafa}
+#floor a:hover,#floor a:focus{background:#ffe4ab;color:#122025;z-index:2}
+main{margin:16px auto}#views{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#views img{width:100%;display:block;margin-top:6px}
+[hidden]{display:none!important}footer,p{font-size:14px;color:#cad6d5}footer{border-top:1px solid #3d5458;padding-top:10px}
+@media(max-width:850px){#views{grid-template-columns:1fr}#floor{width:790px}#scroll{overflow:auto}}
+</style>
+<header><h1>OATC &nbsp; / &nbsp; Level 20</h1><a href="build/S/136_Level.png">Full plan</a> · <a href="build/S/137_Core.png">Core</a> · <a href="SUPPORT.md">Scene notes</a></header>
+<nav aria-label="Room reviews"><a href="#plan">Floor plan</a></nav>
+<main>
+<div id="scroll"><div id="floor"><img src="build/S/136_Level.png" alt="Level 20 from above, north up"></div></div>
+<div id="views" hidden></div>
+<p></p>
+</main>
+<footer>Study S · Select any still to enlarge it. <a href="SET.md">Set direction</a> · <a href="BLOCKOUT.md#source-credits-to-retain-with-derived-work">Credits</a></footer>
+<script>
+const pages={
+ meeting:['Meeting 2','120_Meeting','From the door','121_Consult','From the windows','Six seats, a separate display and a writing wall. The existing north shade control is independent of counsel.'],
+ files:['Records & print','122_Records','Records and retrieval','123_Print','Copy, print and mail','The two west-facing entrances open from the gallery. The original file cabinets flank a freestanding sorting table.'],
+ stores:['Supply & utility','124_Supply','Supply, north gallery','125_Utility','Utility, south gallery','Supply has shelving, a stock cart and a packing table. Utility holds cleaning supplies, lockers, rolling bins and a service sink.'],
+ plant:['IT & mechanical','126_IT','Equipment racks','127_Plant','Mechanical end','Five equipment racks face the shared work aisle. The east end holds air handlers and overhead ductwork.'],
+ wash:['Restrooms','128_North','North vanity','129_South','South stalls','Each room has an offset entrance screen, three sinks and four private stalls.'],
+ stairs:['Stairs','130_StairA','Stair A, looking up','131_StairB','Stair B, looking back to 20','The flights continue to landing stubs on levels 19 and 21. Both level 20 doors swing into their stairwells.'],
+ lifts:['Passenger lifts','132_Car','Boarding N2','138_Inside','From N2 toward reception’s lift bank','All six cars have independent sliding doors. N1–N3 and S1–S3 run west to east.'],
+ cargo:['Freight','134_Freight','Service vestibule','135_Loading','Through both doors toward the staff gallery','The service entrance separates the loading area from the south gallery. The car and gallery doors operate independently.'],
+ gallery:['Circulation','133_Bank','Passenger lobby','139_Gallery','West staff gallery','The lobby opens toward reception. The west staff route connects the north and south galleries past print, records and the restrooms.'],
+ core:['Core plan','137_Core','Central rooms','136_Level','Entire floor','North is up. The whole-floor image includes all prior blockouts and the new support spaces.']
+}
+const points=[
+ [12,10,'Whitaker','review.html'],[39,10,'Barrett','barrett.html'],[61,14,'Counsel','counsel.html'],[80,14,'Meeting 2','#meeting'],[99,14,'Stair A','#stairs'],[117,14,'Supply','#stores'],[145,14,'Device lab','lab.html'],[176,14,'Intake','lab.html'],[198,14,'Evidence','lab.html'],
+ [18,76,'Bullpen','facing.html'],[40,87,'Case boards','case.html'],[49,52,'Conference','conference.html'],[89,51,'Restrooms','#wash'],[89,69,'Copy / print','#files'],[89,87,'Records','#files'],[89,109,'Restrooms','#wash'],[118,51,'IT / plant','#plant'],[118,75,'Lifts','#lifts'],[118,109,'Freight','#cargo'],[153,81,'Reception','arrivals.html'],[181,51,'Observation','arrivals.html'],[180,108,'Interviews','arrivals.html'],[55,144,'Shared investigations','staffing.html'],[120,144,'Briefing','briefing.html'],[142,144,'Stair B','#stairs'],[161,144,'Utility','#stores'],[190,144,'Kitchen','kitchen.html']
+]
+const el=q=>document.querySelector(q)
+for(const [key,[title]] of Object.entries(pages)){
+ const a=document.createElement('a')
+ a.href='#'+key;a.textContent=title;el('nav').append(a)
+}
+for(const [x,y,title,url] of points){
+ const a=document.createElement('a')
+ a.href=url;a.textContent=title;a.style.left=x/2.1+'%';a.style.top=y/1.6+'%'
+ if(url.startsWith('#'))a.dataset.new='true'
+ el('#floor').append(a)
+}
+function show(){
+ const key=location.hash.slice(1),page=pages[key]
+ el('#scroll').hidden=!!page;el('#views').hidden=!page
+ for(const a of document.querySelectorAll('nav a'))a.setAttribute('aria-current',String(a.hash==='#'+(page?key:'plan')))
+ el('p').textContent=page?page[5]:'North is up. Mint labels open support rooms. Dark labels open earlier room studies. Use Full plan for the unmarked render.'
+ el('#views').replaceChildren()
+ if(!page)return
+ for(const i of [1,3]){
+   const a=document.createElement('a'),img=new Image()
+   a.textContent=img.alt=page[i+1];img.src=a.href='build/S/'+page[i]+'.png';a.append(img);el('#views').append(a)
+ }
+}
+window.addEventListener('hashchange',show);show()
+</script>
+</html>
