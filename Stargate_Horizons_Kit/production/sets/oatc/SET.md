@@ -53,4 +53,4 @@ Compose, animate, render and finish in 16:9 for now. Use 1920 × 1080 for previe
 
 ## Glass conference room
 
-[Review the K seating and privacy study](CONFERENCE.md). The glass enclosure and ten-seat layout are approved. Whitaker and Barrett sit at opposite ends with the four investigators in the middle. The west lounge in L is a furnishing proposal.
+[Review the approved conference room](CONFERENCE.md). The glass enclosure and ten-seat layout are approved. Whitaker and Barrett sit at opposite ends with the four investigators in the middle. Use L as the baseline, including the low sofa, walnut coffee table and plant beside the west glass.

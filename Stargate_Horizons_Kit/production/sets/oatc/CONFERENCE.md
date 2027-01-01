@@ -1,4 +1,4 @@
-# Glass conference room • K approved layout
+# Glass conference room • L approved layout
 
 [Review the conference room](conference.html). This study starts from the I episode set and leaves the J walk rehearsal separate. It retains the 34 × 26 ft glass enclosure, the entrance and the existing conference shade control. The D furniture collection stays hidden. The ten-seat arrangement, seating positions and glass enclosure are approved.
 
@@ -23,9 +23,9 @@ Open `build/K/OATC-K.blend`. Append `-- 53 58` to the build command for just the
 - Use **MOVE • AV cabinet** for the display and **MOVE • Tripod** for the lamp. Swap the map on the **K • Briefing feed** material.
 - Keyframe **Open** on **SLIDE • Conference door** from 0 to 1. Raise the conference shades before sliding the door. Keyframe the scene property **Blinds • Conference** from 0 for raised to 1 for lowered.
 
-## L • Lounge proposal
+## L • Approved west lounge
 
-[Compare the plan and matched views](conference.html). Build L separately from I to keep K intact. The low two-cushion sofa sits beside the west glass. The coffee table leaves about 7 ft 3 in to the chair backs at their current marks.
+[Compare the plan and matched views](conference.html). Use `build/L/OATC-L.blend` as the conference room baseline. Build L separately from I to keep K intact. The low two-cushion sofa sits beside the west glass. The coffee table leaves about 7 ft 3 in to the chair backs at their current marks.
 
 ```sh
 /Applications/Blender.app/Contents/MacOS/Blender -b build/I/OATC-I.blend --python-exit-code 1 -P conference.py -- lounge
