@@ -112,3 +112,16 @@ Regenerate the overhead plate after building I. The script changes only the in-m
 ```sh
 /Applications/Blender.app/Contents/MacOS/Blender -b build/I/OATC-I.blend --python-exit-code 1 -P routes.py
 ```
+
+## J • Executive reception to the bullpen
+
+[Review the continuous take](walk.html) with frame stepping or open build/J/OATC-J.blend. J is a blocking experiment derived from I. Only J moves the gallery plant from (26, 57) to (29.65, 62.1) ft. Use MOVE • Gallery plant to adjust the whole plant. The earlier map shows the I position.
+
+Whitaker (teal) and Barrett (ochre) start outside executive reception already walking. They pass the first pier together. Whitaker looks toward the cluster at about 9.7 seconds. The 32 mm camera begins its pan just after her look and eases into the new composition. The last second holds for the team's response. The stand-ins have baked poses for judging movement and framing. The seated team is static. Replace the stand-ins with cast rigs for performance and recheck clearance in costume.
+
+Run from this directory after building I. For a few test frames append `-- preview` to the Blender command. Render the complete sequence before encoding. The silent 640 × 360 Cycles proxy uses two samples per frame. The saved Blender scene retains the source render resolution. FFmpeg holds the last image for frames 337–360, matching the Blender timeline.
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender -b build/I/OATC-I.blend --python-exit-code 1 -P walk.py
+uv run --with imageio-ffmpeg python walk_encode.py
+```
