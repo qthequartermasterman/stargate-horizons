@@ -98,3 +98,7 @@ Open build/N/OATC-N.blend. Use OPEN • Counsel → Open for the door and the sc
 ## Whole-floor review
 
 [Open the interactive floor index](support.html) · [Support spaces and rebuild instructions](SUPPORT.md). Study S completes the first architectural blockout of the remaining rooms, stairs and elevator interiors. Use build/S/OATC-S.blend for the combined set. Approval of the new support rooms and final detailing remain open.
+
+## Whole-floor camera test
+
+[Review T](tracking.html) · [Shot notes](TRACKING.md). Arrival is a separate continuous camera rehearsal from elevator S3 to Owen’s desk, pending review. Keep S as the combined set master.

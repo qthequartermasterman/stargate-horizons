@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OATC • Arrival</title>
+<style>
+*{box-sizing:border-box}body{background:#101b21;color:#f6f3ed;font:16px/1.5 system-ui;margin:3vh auto;width:min(95vw,1560px)}
+header,nav,footer,.key{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+header{justify-content:space-between}h1{font-size:1.34rem;margin:0}h2{font-size:1rem;margin:1.4rem 0 .6rem}small,a,output{color:#b0d9ce;text-decoration:none}
+main{display:grid;grid-template-columns:2fr 1fr;gap:1rem;align-items:center;margin:1.15rem 0}
+video,svg,img{display:block;width:100%}video{background:black;aspect-ratio:16/9}svg{background:#22323b}
+button{border:1px solid #48626b;border-radius:.32rem;background:#203239;color:inherit;padding:.4rem .7rem;font:inherit;font-size:.9rem;cursor:pointer}button:hover,button[aria-current=true]{background:#b0d9ce;color:#101b21}output{font-variant-numeric:tabular-nums}
+.key,footer{font-size:.85rem;margin-top:.8rem;justify-content:space-between}
+.key span:before{content:"";display:inline-block;width:.65rem;height:.65rem;background:var(--dot);border-radius:50%;margin-right:.28rem}
+#stills{display:grid;grid-template-columns:repeat(5,1fr);gap:.65rem;font-size:.85rem}img{margin-bottom:.22rem}a:hover{text-decoration:underline}
+@media(max-width:940px){main{grid-template-columns:1fr}aside{width:min(100%,500px);margin:auto}#stills{grid-template-columns:repeat(2,1fr)}}
+</style>
+<header><h1>OATC &nbsp; / &nbsp; Arrival</h1><small>Continuous take &nbsp; · &nbsp; 24 mm &nbsp; · &nbsp; 24 fps &nbsp; · &nbsp; 53.2 s</small></header>
+<main>
+<video controls playsinline preload="auto" poster="build/T/frame_0001.png" src="build/T/OATC-Arrival.mp4"></video>
+<aside>
+<svg viewBox="0 0 210 101" role="img" aria-label="North is up. Positions on the floor move with the shot.">
+<image href="build/S/136_Level.png" x="-41" y="-2.125" width="292" height="164.25" opacity=".73"/>
+<polyline id="trail" fill="none" stroke="#f3eac6" stroke-width="1" opacity=".76"/>
+<g stroke="#121c28" stroke-width=".62">
+<circle r="2.1" fill="white"/><circle r="2.4" fill="#669cff"/><circle r="2.4" fill="#53e7c5"/><circle r="2.4" fill="#ffb44d"/>
+</g></svg>
+<div class="key"><span style="--dot:white">Camera</span><span style="--dot:#669cff">Marcus</span><span style="--dot:#53e7c5">Whitaker</span><span style="--dot:#ffb44d">Owen</span></div>
+</aside></main>
+<nav aria-label="Jump to a beat"></nav>
+<nav style="margin-top:.68rem"><button data-step="-1">−1 frame</button><button data-step="1">+1 frame</button><output></output></nav>
+<h2>Cycles lighting checks</h2>
+<div id="stills"></div>
+<footer><small>Silent Workbench preview with scale stand-ins. Select a lighting check for full size.</small>
+<a href="build/T/OATC-Arrival.mp4">MP4</a><a href="support.html">Floor index</a><a href="TRACKING.md">Shot notes</a><a href="BLOCKOUT.md#source-credits-to-retain-with-derived-work">Credits</a></footer>
+<script src="build/T/path.js"></script>
+<script>
+const v=document.querySelector('video'),dots=document.querySelectorAll('circle')
+const beats=[[1,'Doors'],[93,'Reception'],[322,'Staff entrance'],[420,'North gallery'],[670,'Glass room'],[935,'Bullpen'],[1090,'Owen'],[1202,'Whitaker']]
+const frames=[[31,'Elevator'],[130,'Reception'],[365,'Threshold'],[530,'Gallery'],[790,'Conference room'],[999,'West bay'],[1132,'First glimpse'],[1194,'Owen turns'],[1240,'Approach'],[1277,'Settle']]
+function frame(){return Math.min(1276,Math.floor(v.currentTime*24+.0001))}
+function go(i){v.pause();v.currentTime=(Math.max(0,Math.min(i,1276))+.02)/24}
+for(const [f,label] of beats){
+ const b=document.createElement('button')
+ b.textContent=label;b.onclick=()=>go(f-1);document.querySelector('nav').append(b)
+}
+for(const b of document.querySelectorAll('[data-step]'))b.onclick=()=>go(frame()+Number(b.dataset.step))
+for(const [f,title] of frames){
+ const a=document.createElement('a'),img=new Image()
+ img.src=a.href='build/T/light_'+String(f).padStart(4,'0')+'.png'
+ img.alt=title;a.append(img,title);document.querySelector('#stills').append(a)
+}
+const buttons=document.querySelectorAll('nav:first-of-type button')
+document.querySelector('#trail').setAttribute('points',tracks.filter((_,i)=>i%5===0).map(row=>row.slice(2,4).join(',')).join(' '))
+let previous=-1
+function update(){
+ const i=frame()
+ if(i!==previous){
+ previous=i
+ document.querySelector('output').textContent='Frame '+(i+1)+' / 1277'
+ dots.forEach((dot,k)=>{dot.setAttribute('cx',tracks[i][2*k]);dot.setAttribute('cy',tracks[i][2*k+1])})
+ buttons.forEach((b,k)=>b.setAttribute('aria-current',i+1>=beats[k][0]&&(!beats[k+1]||i+1<beats[k+1][0])))
+ }
+ requestAnimationFrame(update)
+}
+update()
+</script>
+</html>
