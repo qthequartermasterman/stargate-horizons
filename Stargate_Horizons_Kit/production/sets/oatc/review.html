@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OATC • Floor 20 • Blockout A</title>
+<style>
+body{color:#e8f1ef;background:#10212a;font:16px/1.45 system-ui;margin:3vh auto;padding:0 3vw;max-width:1200px}
+header,nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}h1{font-size:20px;margin:0 auto 0 0}
+button,a{font:inherit;color:#aadcd4}button{border:1px solid #46606b;border-radius:6px;background:#19323c;padding:.35em .65em;cursor:pointer}
+button[aria-pressed=true]{background:#a5d9c9;color:#10212a}
+figure{margin:2vh 0}img{display:block;object-fit:contain;width:100%;height:62vh;background:#0b1720}
+figcaption{padding:12px 0 0;min-height:2.9em}footer{font-size:13px;color:#acc1c9;margin-top:16px}
+</style>
+<header><h1>OATC &nbsp; / &nbsp; Floor 20 &nbsp; · &nbsp; Blockout A</h1>
+<button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button></header>
+<figure><a id="full"><img alt="Blockout review"></a><figcaption aria-live="polite"></figcaption></figure>
+<nav></nav>
+<footer>Use the arrow keys or select a view. Click the image for full size. Renders require a local build. <a href="BLOCKOUT.md">Rebuild and credits</a> · DRCOG Building Roofprints 2024, CC BY 3.0 · Mapzen terrain, USGS.</footer>
+<script>
+const views=[
+['10_Cutaway','Cutaway','The west wall and ceiling are out. Check the walk from the four desks to the table and the conference room.'],
+['01_Bullpen','Bullpen','24 mm · Owen on the left, case review on the right. How much space should the team have between stations?'],
+['02_Review','Evidence','30 mm · Looking down the table. A structural pier separates the tower clusters.'],
+['03_Briefing','Briefing','23 mm · Eight seats and a board at the south end. Check the presenter against office activity through the glass.'],
+['04_Whitaker','Whitaker','28 mm · The diagonal across the northwest office keeps downtown behind the visitor.'],
+['05_West','West','40 mm · Between the desk pairs, looking through one bay of the west windows.'],
+['08_Desks','Desks','26 mm · Looking north along the windows. Owen’s soldering bench returns along his right side.'],
+['07_Arrivals','Reception','32 mm · First view out of the lifts. Visitor interviews flank the waiting area.'],
+['06_Overview','Overhead','North is up. Support spaces are shells at this stage.'],
+['09_City','Skyline','65 mm · Site B from the west glass. Heights and roof outlines only. Low-rise fabric and landmark facades come later.'],
+['sites','Sites','Three candidate sightlines at the same scale. B is the working location. Copper marks the three tallest roof sections.'],
+['plan-A','Plan A','Approved schematic. Use this for room names and adjacency.']]
+let index=0
+const el=s=>document.querySelector(s)
+function show(i){
+ index=(i+views.length)%views.length
+ const [file,name,desc]=views[index]
+ el('#full').href=(file==='plan-A'?'':'build/')+file+'.png'
+ el('img').src=el('#full').href
+ el('img').alt=name
+ el('figcaption').textContent=name+'   /   '+desc
+ Array.from(el('nav').children).forEach((b,j)=>b.setAttribute('aria-pressed',j===index))
+}
+views.forEach((v,i)=>{const b=document.createElement('button');b.textContent=v[1];b.onclick=()=>show(i);el('nav').append(b)})
+el('#prev').onclick=()=>show(index-1)
+el('#next').onclick=()=>show(index+1)
+document.onkeydown=e=>{if(e.key==='ArrowRight')show(index+1);if(e.key==='ArrowLeft')show(index-1)}
+show(0)
+</script>
+</html>

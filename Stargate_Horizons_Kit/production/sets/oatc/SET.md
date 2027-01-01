@@ -27,7 +27,7 @@ Consumer computers should look ordinary. Show advances through what equipment ca
 
 Animate characters and camera moves in Blender before AI finishing. Use only free assets cleared for commercial use and track attribution. Organize rooms into Blender collections at real scale. Provide removable walls and ceilings, operable doors and blinds, movable chairs and case boards, editable screens and independently controlled practical lights. Keep named cameras, lightweight viewport settings and a full-quality Cycles setup. Plan morning, midday, golden hour, overcast and night. Seasons can wait.
 
-Next review covers geographic sightlines and the architectural blockout. Detailed rooms follow approval.
+[Review A](BLOCKOUT.md) covers geographic sightlines and the architectural blockout. Detailed rooms follow approval.
 
 ## Working frame
 
