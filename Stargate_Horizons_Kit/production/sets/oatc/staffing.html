@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OATC • Working floor</title>
+<style>
+body{background:#162125;color:#f4f1ea;font:16px/1.5 system-ui;margin:4vh auto;width:94vw;max-width:1920px}
+h1{font-size:22px;margin:0 auto 0 0}header,nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button{font:inherit;background:#223137;color:inherit;border:1px solid #4e666c;border-radius:5px;padding:6px 12px;cursor:pointer}
+button[aria-pressed=true]{background:#b4dbd3;color:#162125}
+main{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem auto}
+img{width:100%;display:block;margin-top:6px}
+a{color:#accecb}main a{text-decoration:none}footer{font-size:14px;color:#b8c9cb}
+@media(max-width:800px){main{grid-template-columns:1fr}}
+</style>
+<header><h1>OATC &nbsp; / &nbsp; Working floor</h1><nav></nav></header>
+<main></main>
+<p></p>
+<footer>M &nbsp; / &nbsp; Click a frame for full size. &nbsp; <a href="build/M/70_Plan.png">Whole floor</a> · <a href="walk.html">Gallery walk</a> · <a href="conference.html">Conference room</a> · <a href="BLOCKOUT.md">Credits</a></footer>
+<script>
+const shift=(name,file,caption)=>[name,file,'Day shift · 40 background figures',file+'-busy','Busy shift · 58 background figures',caption]
+const views=[
+ shift('Shared investigations','66_South','Three teams share the south windows. These totals cover the whole background ensemble. The four amber leads are counted separately.'),
+ shift('Gallery','71_Gallery','The four support stations between the executive suite and the main desks. The walk past the glass stays clear.'),
+ shift('Support','65_Support','The eight desks south of the field cart. Compare the far side of the workstations and the gallery behind them.'),
+ shift('Behind Owen','69_Depth','Compare the activity over the monitors. The seated team stays fixed in both views.'),
+ ['Workstations','64_North','North support','67_Aisle','South gallery','The same equipment appears across the floor. Screen layouts, working files and personal items vary by station.'],
+ ['Team','68_Home','From the evidence table','61_Skyline','From the conference room','Check whether the team and the view west still hold your attention.'],
+ ['Barrett','20_Desk','Current plants','20_Desk-single','Shorter plant beside the tripod lamp','Look just right of the lamp. Changing this one plant opens a view into the bullpen while preserving the sofa and gallery plants.'],
+ ['Plant test','20_Desk-low','Barrett · all three plants shortened','53_West-single','Conference room · only the lamp-side plant shortened','The all-three option adds little visibility. The saved scene retains the original plants.'],
+ ['Sofa','62_Sofa','Current plants','62_Sofa-low','Shorter plants','The study keeps all three pots at their floor marks and scales all three plants to 51% of their current size. The original sizes remain in M.'],
+ ['Leadership','15_DeskView','Whitaker','20_Desk','Barrett','Seated views with the day shift present and the shades raised.']
+]
+function select(i){
+ const [,a,label,b,title,note]=views[i]
+ document.querySelector('main').replaceChildren(...[[a,label],[b,title]].map(([file,caption])=>{
+  const link=document.createElement('a'),img=new Image()
+  link.textContent=img.alt=caption
+  img.src=link.href='build/M/'+file+'.png'
+  link.append(img)
+  return link
+ }))
+ document.querySelector('p').textContent=note
+ document.querySelectorAll('button').forEach((button,j)=>button.setAttribute('aria-pressed',i===j))
+}
+views.forEach(([name],i)=>{
+ const button=document.createElement('button')
+ button.textContent=name
+ button.onclick=()=>select(i)
+ document.querySelector('nav').append(button)
+})
+select(0)
+</script>
+</html>

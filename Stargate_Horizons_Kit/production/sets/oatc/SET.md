@@ -54,3 +54,7 @@ Compose, animate, render and finish in 16:9 for now. Use 1920 × 1080 for previe
 ## Glass conference room
 
 [Review the approved conference room](CONFERENCE.md). The glass enclosure and ten-seat layout are approved. Whitaker and Barrett sit at opposite ends with the four investigators in the middle. Use L as the baseline, including the low sofa, walnut coffee table and plant beside the west glass.
+
+## Supporting personnel
+
+[Review the M staffing study](STAFFING.md). Background density and desk dressing are proposed for review.
