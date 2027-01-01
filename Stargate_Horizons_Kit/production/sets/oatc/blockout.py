@@ -1,4 +1,4 @@
-"""Blender 5 • OATC Revision C. Plan coordinates in feet, scene in metres."""
+"""Blender 5 • OATC Revision D. Plan coordinates in feet, scene in metres."""
 
 import json
 import sys
@@ -11,7 +11,8 @@ from mathutils import Vector
 root = Path(__file__).resolve().parent / "build"
 args = sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else []
 option = args[0] if args and args[0] in ("door", "window", "wide") else None
-out = root / "C"
+layout = option or "wide"
+out = root / "D"
 out.mkdir(parents=True, exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
@@ -304,15 +305,15 @@ for left, right in [
     (1.25, 8.25),
     (8.25, 15.75),
     (15.75, 18.75),
-    (23.25, 28.5 if option else 30.75),
-    (28.5 if option else 30.75, 38.75),
+    (23.25, 28.5),
+    (28.5, 38.75),
 ]:
     reception_window(30, left, right, white, "Gallery", sill=1.75, head=9.5)
 wall(18.75, 30, 23.25, 30, [21], walnut)
-files_x = {"window": 45, "wide": 52}.get(option, 39)
-if option in ("window", "wide"):
+files_x = {"window": 45, "wide": 52}.get(layout, 39)
+if layout in ("window", "wide"):
     reception_window(30, 38.75, 44.75, white, "Gallery", sill=1.75, head=9.5)
-if option == "wide":
+if layout == "wide":
     reception_window(30, 44.75, 51.75, white, "Gallery", sill=1.75, head=9.5)
 wall(files_x - 0.25, 30, 165, 30, [65, 84, 99, 117, 145])
 wall(165, 30, 210, 30, [175])
@@ -323,9 +324,9 @@ group("03 • Executive suite")
 wall(29, 0, 29, 19)
 wall(0, 19, 9.5, 19, m=walnut)
 reception_window(19, 9.5, 14.75, walnut, "Director interior")
-entry = {"window": 42, "wide": 48}.get(option, 35.5)
-if option in ("window", "wide"):
-    right = entry - 2.5
+entry = {"window": 42, "wide": 48 if option else 47.55}.get(layout, 35.5)
+if layout in ("window", "wide"):
+    right = 45.5 if layout == "wide" else entry - 2.5
     wall(14.75, 19, 32.5, 19, [17], walnut)
     reception_window(19, 32.5, right, walnut, "Barrett interior")
     wall(right, 19, 52, 19, [entry], walnut)
@@ -336,7 +337,7 @@ if files_x < 52:
     box("File room door", files_x, 25, 0, 0.18, 3.8, 8, walnut)
 for x in [17, entry, 21]:
     y = 30 if x == 21 else 19
-    if option == "door" and x == entry:
+    if layout == "door" and x == entry:
         box("Vision panel", x, y, 2.6, 3.8, 0.08, 5.4, glass)
         box("Kick panel", x, y, 0, 3.8, 0.18, 2.6, oak)
         shade(x - 1.9, y, x + 1.9, y, "Barrett interior", 0, -0.3, top=8.4, sill=2.6)
@@ -507,14 +508,14 @@ chair(27, 22.2, 0, 1)
 settee(5, 24.5, 6)
 settee(13, 24.5, 3.3, -1)
 desk(9, 24.5, 2.5, 4, walnut, 1.3)
-if option != "wide":
-    box("Copier", 48.5 if option == "window" else 45, 21, 0, 4, 2.8, 3.5, metal)
+if layout != "wide":
+    box("Copier", 48.5 if layout == "window" else 45, 21, 0, 4, 2.8, 3.5, metal)
     box(
         "Files",
-        48.5 if option == "window" else 45,
+        48.5 if layout == "window" else 45,
         28.5,
         0,
-        5 if option == "window" else 8,
+        5 if layout == "window" else 8,
         2,
         5,
         slate,
@@ -522,6 +523,168 @@ if option != "wide":
 if files_x == 39:
     box("Records", 50.5, 24.5, 0, 2.1, 8, 3.2, walnut)
 box("Rug", 9, 24.5, 0.03, 12, 8, 0.04, slate)
+
+
+def executive_lounge():
+    # Keep the seating south of the route from the secretary to Barrett's door.
+    group("12 • Executive lounge")
+    hide = mat("Cognac leather", (0.38, 0.135, 0.052))
+    edge = mat("Brushed brass", (0.48, 0.29, 0.11))
+    ceramic = mat("Cream enamel", (0.88, 0.81, 0.69))
+
+    def rounded(name, x, y, z, w, d, h, m, r=0.04):
+        o = box(name, x, y, z, w, d, h, m)
+        o.data = o.data.copy()
+        for v in o.data.vertices:
+            v.co.x *= o.scale.x
+            v.co.y *= o.scale.y
+            v.co.z *= o.scale.z
+        o.scale = (1, 1, 1)
+        bevel = o.modifiers.new("Soft edge", "BEVEL")
+        bevel.width = r * ft
+        bevel.segments = 3
+        return o
+
+    def drum(name, x, y, z, r, h, m):
+        vertices = [
+            (r * cos(i * pi / 20) * ft, r * sin(i * pi / 20) * ft, level * ft)
+            for level in (0, h)
+            for i in range(40)
+        ]
+        faces = [(i, (i + 1) % 40, (i + 1) % 40 + 40, i + 40) for i in range(40)]
+        faces.extend([tuple(reversed(range(40))), tuple(range(40, 80))])
+        data = mesh(name, vertices, faces)
+        data.materials.append(m)
+        o = obj(name, data)
+        o.location = pos(x, y, z)
+        bevel = o.modifiers.new("Rim", "BEVEL")
+        bevel.width = 0.012 * ft
+        bevel.segments = 2
+
+    box("Woven rug", 39.7, 26.6, 0.022, 10.9, 5.45, 0.045, felt)
+    for y in (24.2, 29):
+        box("Selvedge", 39.7, y, 0.068, 10.7, 0.055, 0.01, linen)
+    for x, sign in [(36.2, 1), (43.2, -1)]:
+        for dx in (-1, 1):
+            for dy in (-1, 1):
+                box(
+                    "Chair foot",
+                    x + dx * 1.03,
+                    26.6 + dy * 1.1,
+                    0.07,
+                    0.14,
+                    0.14,
+                    0.82,
+                    walnut,
+                )
+        rounded("Club chair • base", x, 26.6, 0.77, 2.8, 2.86, 0.32, walnut)
+        rounded(
+            "Club chair • seat",
+            x + 0.18 * sign,
+            26.6,
+            1.08,
+            2.22,
+            2.39,
+            0.5,
+            hide,
+            0.14,
+        )
+        rounded(
+            "Club chair • back", x - 1.12 * sign, 26.6, 1, 0.58, 2.92, 2.04, hide, 0.16
+        )
+        for y in (25.3, 27.9):
+            rounded("Club chair • arm", x, y, 1, 2.65, 0.4, 1.1, hide, 0.12)
+    drum("Table foot", 39.7, 26.6, 0.07, 0.87, 0.09, black)
+    drum("Table stem", 39.7, 26.6, 0.16, 0.23, 1.12, edge)
+    drum("Walnut coffee table", 39.7, 26.6, 1.28, 1.46, 0.17, walnut)
+
+    # Appliances face west. The copier stands apart from the food counter.
+    group("12 • Coffee counter")
+    box("Plinth", 50.82, 22.9, 0.02, 1.8, 6.35, 0.22, black)
+    box("Cabinet", 50.75, 22.9, 0.24, 2.04, 6.36, 2.62, walnut)
+    rounded("Quartz counter", 50.68, 22.9, 2.86, 2.22, 6.52, 0.15, ceramic)
+    for y in (20.3, 21.36, 24.44, 25.5):
+        box("Oak door", 49.69, y, 0.24, 0.1, 1.02, 2.56, oak)
+        box("Pull", 49.6, y, 2.49, 0.08, 0.52, 0.055, metal)
+    rounded("Mini fridge", 49.6, 22.9, 0.18, 0.24, 1.98, 2.63, metal)
+    box("Fridge handle", 49.43, 22.9, 2.51, 0.105, 1.68, 0.105, black)
+    rounded("Microwave", 50.58, 20.9, 3.01, 1.48, 1.95, 1.09, black)
+    box("Microwave glass", 49.827, 20.69, 3.15, 0.032, 1.34, 0.79, slate)
+    box("Microwave pull", 49.76, 21.43, 3.14, 0.09, 0.065, 0.82, metal)
+    box("Timer", 49.82, 21.65, 3.86, 0.045, 0.31, 0.115, blue)
+    for i in range(4):
+        box("Keypad", 49.82, 21.65, 3.22 + i * 0.14, 0.04, 0.25, 0.045, metal)
+    rounded("Coffee machine", 50.83, 25, 3.01, 1.09, 1.27, 1.67, black, 0.08)
+    rounded("Brew head", 50.19, 25, 3.96, 0.95, 1.25, 0.66, metal)
+    box("Coffee display", 49.7, 25, 4.21, 0.05, 0.62, 0.23, black)
+    box("Spout", 50.01, 25, 3.77, 0.16, 0.19, 0.2, black)
+    rounded("Drip tray", 50.15, 25, 3.01, 1, 1.25, 0.12, black)
+    for x, y, z in [(50.01, 25, 3.13), (39, 26.7, 1.45), (40.45, 26.3, 1.45)]:
+        drum("Cup", x, y, z, 0.155, 0.315, ceramic)
+        drum("Coffee", x, y, z + 0.315, 0.134, 0.006, walnut)
+    for y in (22.45, 23.05):
+        drum("Coffee tin", 51.1, y, 3.01, 0.23, 0.58, slate)
+        drum("Lid", 51.1, y, 3.59, 0.24, 0.07, oak)
+    group("12 • Copier")
+    rounded("Copy machine", 50.52, 28, 0.08, 2.25, 2.49, 2.48, white)
+    for z in (0.24, 0.78, 1.32):
+        box("Paper drawer", 49.37, 28, z, 0.08, 2.33, 0.5, metal)
+        box("Drawer pull", 49.31, 28, z + 0.28, 0.055, 0.73, 0.09, black)
+    box("Output slot", 49.35, 28, 1.92, 0.13, 2.12, 0.46, black)
+    box("Paper", 49.1, 28, 1.95, 0.74, 1.2, 0.055, white)
+    rounded("Flatbed", 50.45, 28, 2.56, 2.47, 2.61, 0.29, black)
+    rounded("Scanner lid", 50.45, 28, 2.85, 2.4, 2.55, 0.25, white)
+    rounded("Feeder", 50.65, 27.71, 3.1, 1.73, 1.7, 0.45, metal)
+    box("Document tray", 50.65, 28.64, 3.38, 1.6, 1.13, 0.08, black)
+    rounded("Control panel", 49.03, 28.57, 2.61, 0.52, 0.97, 0.36, black)
+    box("Touchscreen", 49.03, 28.57, 2.97, 0.4, 0.8, 0.025, blue)
+
+    # Small framed, original mountain studies until production photography is selected.
+    for j, y in enumerate((21.6, 24.55, 27.5)):
+        box("Gallery frame", 51.71, y, 5.35, 0.15, 2.58, 2.1, walnut)
+        box("Mat board", 51.62, y, 5.44, 0.05, 2.4, 1.92, white)
+        box("Sky", 51.58, y, 5.63, 0.05, 2.06, 1.54, metal)
+        for i, color in enumerate((slate, black)):
+            vertices = [
+                pos(51.53 - 0.02 * i, y - 1.03, 5.63),
+                pos(51.53 - 0.02 * i, y + 1.03, 5.63),
+            ]
+            for n in range(21):
+                vertices.append(
+                    pos(
+                        51.53 - 0.02 * i,
+                        y + 1.03 - n * 0.103,
+                        6.55
+                        - 0.44 * i
+                        + 0.16 * sin(n * 0.5 + j * 2 + i)
+                        + 0.04 * cos(n * 3),
+                    )
+                )
+            data = mesh("Ridge", vertices, [tuple(range(len(vertices)))])
+            data.materials.append(color)
+            obj("Front Range study", data)
+
+
+if not option:
+    executive_lounge()
+    group("05 • Central records")
+    # Existing Plan A records room. Leave the west entrance and center aisle clear.
+    for x in (80, 84, 88, 92, 96, 100):
+        for y in (79, 96):
+            box("Records cabinet", x, y, 0.05, 3.9, 2.2, 5.5, slate)
+            for z in (1, 2, 3, 4, 5):
+                box(
+                    "Drawer pull",
+                    x,
+                    y + (1.14 if y == 79 else -1.14),
+                    z,
+                    1,
+                    0.1,
+                    0.12,
+                    metal,
+                )
+
+
 group("12 • Leadership")
 box("Inlaid rug", 11, 10, 0.02, 15, 12, 0.035, felt)
 for x in (3.25, 7.25, 21.25):
@@ -615,9 +778,8 @@ def figure(name, x, y, angle=0, seated=False, m=amber):
         )
 
 
+scene.cycles.transparent_max_bounces = 24
 if option:
-    # Keep the same crossing mark and glass depth in each sightline test.
-    scene.cycles.transparent_max_bounces = 24
     figure("Crossing", 16, 60, pi / 2)
 figure("Investigator", 34, 75.2, pi)
 figure("Analyst", 39, 83.8, -0.4, False, teal)
@@ -734,7 +896,10 @@ camera("16_FromFloor", (15, 43, 5.25), (11, 7, 4.3), 63)
 camera("17_Library", (12, 3.6, 5.45), (12, 19, 4.45), 22)
 camera("18_Gallery", (36, 39, 5.2), (19, 29, 4.4), 22)
 camera("19_Front", (21, 46, 5.15), (20, 30, 4.6), 16)
-scene.camera = cams["01_Bullpen"]
+camera("20_Desk", (42, 6.5, 4.27), (36.8, 19, 4.27), 32)
+camera("21_Lounge", (30.1, 20.4, 5.15), (42.5, 26.3, 2.85), 21)
+camera("22_Appliances", (41.9, 24.6, 4.9), (51, 24.6, 3.55), 20)
+scene.camera = cams["21_Lounge"]
 for area in bpy.context.screen.areas:
     if area.type == "VIEW_3D":
         area.spaces.active.region_3d.view_perspective = "CAMERA"
@@ -745,11 +910,10 @@ if option:
     # Only render comparison frames. Do not replace the approved design or its previews.
     out = root / "barrett"
     out.mkdir(exist_ok=True)
-    camera("20_Desk", (42, 6.5, 4.27), (36.8, 19, 4.27), 32)
     cams = {"20_" + option: cams["20_Desk"], "11_" + option: cams["11_Suite"]}
     args = []
 else:
-    bpy.ops.wm.save_as_mainfile(filepath=str(out / "OATC-C.blend"))
+    bpy.ops.wm.save_as_mainfile(filepath=str(out / "OATC-D.blend"))
 scene.render.resolution_percentage = 50
 for key, o in cams.items():
     if args and key[:2] not in args:
@@ -782,6 +946,7 @@ for key, o in cams.items():
         "16": "Director interior",
         "18": "Gallery",
         "19": "Gallery",
+        "20": "Barrett interior",
     }
     if key[:2] in tests:
         prop = "Blinds • " + tests[key[:2]]
