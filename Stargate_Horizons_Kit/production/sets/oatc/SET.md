@@ -118,3 +118,5 @@ Open build/N/OATC-N.blend. Use OPEN • Counsel → Open for the door and the sc
 ## Four-desk daylight study
 
 The director approved W as the foreground finish reference. [Review X](cluster.html) applies it across the facing cluster with two wide views, four desks and four inserts. [Production notes](CLUSTER.md) cover the standalone prop library, seated marks and rebuild. X awaits review before adopting the changes more widely. Keep the adjustable monitors and Owen’s partial concealment.
+
+The director approved the four desk personalities in X. Photographic realism remains open. The original calipers broke the illusion in Elena’s insert. Retain her desk layout and use the revised measuring tool for close work.

@@ -6,7 +6,7 @@ import bpy
 
 s = bpy.context.scene
 assert "147 • Cluster" in s.objects
-target = Path(__file__).resolve().parent / "build" / "X" / "OATC-Props.blend"
+library_path = Path(__file__).resolve().parent / "build" / "X" / "OATC-Props.blend"
 sources = {
     "Compact keyboard": "Mechanical keyboard",
     "Wireless mouse": "Mouse",
@@ -34,6 +34,7 @@ assets = set()
 # Copy transforms in local space. Several older props store offsets in mesh data.
 def clone(old, parent=None):
     new = old.copy()
+    copies[old] = new
     collection.objects.link(new)
     new.parent = parent
     if not parent:
@@ -42,7 +43,6 @@ def clone(old, parent=None):
             "Mountain print": 0.31 * 0.3048,
             "Wireless mouse": -0.02 * 0.3048,
             "Compact keyboard": 0.0006,
-            "Digital calipers": -0.0015 * 0.3048,
         }
         new.location = (0, 0, base.get(name, 0))
         new.rotation_euler = (0, 0, 0)
@@ -53,7 +53,16 @@ def clone(old, parent=None):
 
 for name, source in sources.items():
     collection = bpy.data.collections.new("OATC • " + name)
+    copies = {}
     clone(s.objects["MOVE • " + source])
+    # Drivers in a copied prop must target its own hierarchy in a blank shot.
+    for member in copies.values():
+        if member.animation_data:
+            for driver in member.animation_data.drivers:
+                for var in driver.driver.variables:
+                    for target in var.targets:
+                        if target.id in copies:
+                            target.id = copies[target.id]
     collection.asset_mark()
     collection.asset_data.description = (
         "OATC west bullpen | " + name + " | place at support height"
@@ -76,7 +85,7 @@ for key in [
     m.asset_mark()
     m.asset_data.tags.new("OATC")
     assets.add(m)
-bpy.data.libraries.write(str(target), assets, fake_user=True, compress=True)
+bpy.data.libraries.write(str(library_path), assets, fake_user=True, compress=True)
 print(
     len(sources), "collections and", len(assets) - len(sources), "materials published"
 )

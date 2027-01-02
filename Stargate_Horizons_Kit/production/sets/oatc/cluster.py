@@ -1,5 +1,6 @@
 """X | Group look study, generated from W. Plan feet, local +Y away from the user."""
 
+import runpy
 import sys
 from math import cos, pi, sin
 from pathlib import Path
@@ -721,26 +722,9 @@ for j in range(5):
         )
         line.rotation_euler.z = a
     label(vial, "041", (0, -0.069, 0.094), 0.021, black, True)
-# Digital calipers lie beside the sample tray.
-gauge = root("Elena • calipers", (11.513, 79.325, 2.5), 1.14)
-box(gauge, "Rail", (0, 0, 0.031), (0.767, 0.058, 0.023), silver)
-for i in range(58):
-    box(
-        gauge,
-        "Graduation",
-        (-0.245 + 0.0105 * i, 0.015, 0.043),
-        (0.0018, 0.025 if i % 5 == 0 else 0.014, 0.001),
-        black,
-        0,
-    )
-for x in [-0.361, -0.224]:
-    box(gauge, "Jaw", (x, -0.048, 0.028), (0.038, 0.256, 0.053), silver)
-    box(gauge, "Beak", (x, -0.175, 0.028), (0.024, 0.075, 0.048), silver)
-box(gauge, "Reader", (-0.158, 0.005, 0.051), (0.222, 0.139, 0.086), black, 0.01)
-box(gauge, "Display", (-0.158, 0.022, 0.095), (0.17, 0.069, 0.004), ivory)
-label(gauge, "30.18", (-0.158, 0.022, 0.098), 0.051)
-for i, m in enumerate((red, teal, yellow)):
-    disk(gauge, "Preset", (-0.216 + i * 0.057, -0.031, 0.097), 0.013, 0.006, m)
+# Isolated precision prop. Load the sibling script by path in Blender.
+gauge = root("Elena • calipers", (11.213, 79.415, 2.5), 0.32)
+runpy.run_path(str(Path(__file__).with_name("calipers.py")))["build"](gauge, col)
 # Insert set of reusable steel clips tucked around the exposed corners.
 for who, x, y, z in [
     ("Marcus", 6.688, 75.338, 2.713),
@@ -857,6 +841,14 @@ shots = [
     camera("155 • Inspect", (10.22, 82.99, 4.71), (12.275, 80.02, 2.933), 40, 5),
     camera("156 • Repair", (18.81, 86.76, 4.98), (21.87, 83.59, 2.87), 46, 5.6),
 ]
+# Close inspection of the animated tool, outside the ten standard angles.
+loc = gauge.location
+eye = loc + Vector((-0.07, -0.34, 0.395))
+tool = obj("157 • Calipers", bpy.data.cameras.new("Calipers"))
+tool.location = eye
+tool.rotation_euler = (loc - eye).to_track_quat("-Z", "Y").to_euler()
+tool.data.lens = 61
+shots.append(tool)
 # The inherited mouse mesh starts 0.02 ft above its pivot. Seat it on the pad.
 for who in seats:
     mouse = O["MOVE • Mouse" if who == "Owen" else "MOVE • " + who + " mouse"]
@@ -879,6 +871,16 @@ if not quick:
     s.render.filepath = "//frame_"
     bpy.ops.wm.save_as_mainfile(filepath=str(out / "OATC-X.blend"))
 for c in shots:
+    if "tool" in sys.argv and c.name[:3] not in {
+        "147",
+        "148",
+        "149",
+        "150",
+        "151",
+        "155",
+        "157",
+    }:
+        continue
     s.camera = c
     file = c.name.replace(" • ", "_")
     s.render.filepath = str(out / (("test" if quick else "") + file + ".png"))

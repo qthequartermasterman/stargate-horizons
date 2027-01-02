@@ -65,6 +65,53 @@ for name in roots:
 bpy.context.view_layer.update()
 assert all((o.matrix_world.translation - p - delta).length < 0.0001 for o, p in pairs)
 print(len(roots), "moving assemblies verified")
+
+
+def check_calipers(control):
+    slide = next(
+        o for o in control.children_recursive if o.name.startswith("Measuring slide")
+    )
+    depth = next(o for o in slide.children if o.name.startswith("Depth blade"))
+    segments = {o.name[4:6]: o for o in slide.children if o.name.startswith("LCD ")}
+    assert len(segments) == 35
+    patterns = [
+        "012345",
+        "12",
+        "01346",
+        "01236",
+        "1256",
+        "02356",
+        "023456",
+        "012",
+        "0123456",
+        "012356",
+    ]
+    for value in (0.0, 1.23, 54.67, 89.01, 150.0, 30.18):
+        control["opening_mm"] = value
+        control.update_tag()
+        bpy.context.view_layer.update()
+        assert abs(slide.location.x * 1000 - value) < 0.001
+        tip = depth.matrix_world @ Vector((0.098, 0, 0))
+        assert (
+            abs((slide.parent.matrix_world.inverted() @ tip).x * 1000 - 219 - value)
+            < 0.01
+        )
+        digits = f"{value:6.2f}".replace(".", "")
+        for j, digit in enumerate(digits):
+            visible = "".join(
+                str(k) for k in range(7) if segments[f"{j}{k}"].scale.x > 0.5
+            )
+            assert visible == ("" if digit == " " else patterns[int(digit)]), (
+                value,
+                j,
+                visible,
+                digit,
+            )
+    print("Caliper slide, depth rod and digits passed")
+
+
+check_calipers(s.objects["MOVE • Elena • calipers"])
+
 target = Path(__file__).resolve().parent / "build" / "X" / "OATC-Props.blend"
 bpy.ops.wm.read_factory_settings(use_empty=True)
 with bpy.data.libraries.load(str(target), link=False, assets_only=True) as (src, dst):
@@ -89,4 +136,5 @@ for c in dst.collections:
         assert abs(min(v.z for v in coords)) < 0.001, c.name
     print(c.name, "lowest mesh point", round(min(v.z for v in coords), 4))
 assert all(i.packed_file for i in bpy.data.images if i.source == "FILE" and i.users)
+check_calipers(next(o for o in bpy.context.scene.objects if "opening_mm" in o))
 print("Library append passed")
