@@ -25,7 +25,7 @@ p{color:#bfc8cc;max-width:75ch}
 <header><h1>Marcus Reed</h1> Casting &nbsp; / &nbsp; Camera match</header>
 <nav>
 <div id="angle"><button>Portrait</button><button>Three-quarter</button></div>
-<div id="pass"><button>Reed03</button><button>Reed04</button><button>Reed03 clay</button></div>
+<div id="pass"><button>Reed03</button><button>Reed04</button><button>Reed05</button><button>Reed03 clay</button></div>
 </nav>
 <section>
 <figure><figcaption>Approved reference</figcaption><a id="left"><img id="target" alt="Character reference"></a></figure>
@@ -35,14 +35,14 @@ p{color:#bfc8cc;max-width:75ch}
 <p>Fade the reference over the right image to check alignment. Compare the brow ridge, eye corners and jaw separately from the expression and gaze. The neutral studies share the same estimated camera for each view. Select either image for full size.</p>
 <script>
 const get=id=>document.getElementById(id), folder='Saved/fitting/';
-let angle=0,pass=1;
+let angle=1,pass=2;
 function update(){
  const key=angle?'three_quarter':'portrait';
  const target=angle?folder+key+'.png':'../../references/characters/marcus/portrait.png';
- const file=folder+(pass===2?key+'-clay':['Reed03','Reed04'][pass]+'-'+key)+'.png';
+ const file=folder+(pass===3?key+'-clay':['Reed03','Reed04','Reed05'][pass]+'-'+key)+'.png';
  get('stage').href=get('render').src=file;
  get('left').href=get('target').src=get('overlay').src=target;
- get('caption').textContent=['Unreal · Reed03','Unreal · Reed04','Blender · Reed03 surface'][pass];
+ get('caption').textContent=['Unreal · Reed03','Unreal · Reed04','Unreal · Reed05','Blender · Reed03 surface'][pass];
  for(const [id,idx] of [['angle',angle],['pass',pass]]){
  Array.from(get(id).children).forEach((btn,i)=>{btn.setAttribute('aria-pressed',i===idx);btn.onclick=()=>{if(id==='angle')angle=i;else pass=i;update()}});
  }

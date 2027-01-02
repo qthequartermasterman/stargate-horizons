@@ -1,6 +1,6 @@
 # Marcus Reed · two-view likeness test
 
-[Open the local comparison](match.html). Switch between Reed03 and Reed04, then fade the reference over each. Start with the three-quarter view for brow projection. Use the portrait for eye spacing and mouth height. The clay view isolates the Reed03 facial surface. It has no eyeballs, teeth, hair or rig.
+[Open the local comparison](match.html). Switch between Reed03, Reed04 and Reed05, then fade the reference over each. Start with the three-quarter view for brow projection. Use the portrait for eye spacing and mouth height. The clay view isolates the Reed03 facial surface. It has no eyeballs, teeth, hair or rig.
 
 Tested on an Apple M4 Max with Blender 5.3.1 and Unreal 5.9.0. Both add-ons ran in isolated Blender sessions. No permanent installation, cloud rig request or portrait upload was needed.
 
@@ -35,10 +35,11 @@ bash fit_export.sh
 bash fit_match.sh
 MATCH_REED=1 bash portrait.sh
 MATCH_REED=1 STUDY_PRESET=Reed04 bash portrait.sh
+MATCH_REED=1 STUDY_PRESET=Reed05 bash portrait.sh
 open match.html
 ```
 
-The setup script pins the upstream checkout and runs its tests. The export reads Reed03. The matching script crops the left panel of the Marcus head sheet and generates Saved/fitting/Reed03-photo-match.blend, results.json, match.log and two clay renders. The Unreal captures reuse the fixed cameras for both studies. Generated assets, dependencies and screenshots stay local. A clean checkout needs the steps above to populate the viewer.
+The setup script pins the upstream checkout and runs its tests. The export reads Reed03. The matching script crops the left panel of the Marcus head sheet and generates Saved/fitting/Reed03-photo-match.blend, results.json, match.log and two clay renders. The Unreal captures reuse the fixed cameras for all three studies. Generated assets, dependencies and screenshots stay local. A clean checkout needs the steps above to populate the viewer.
 
 ## Reed04 review
 
@@ -47,3 +48,11 @@ Photo Match supplied camera positions. I made the shape changes separately in [l
 The first capture with a preview hair length scale of 0.67 showed stretched strands across the background. After removing that adjustment and reopening Reed04, both angles rendered cleanly. The hair remains too tall and clips the portrait frame. The unchanged beard needs more density and definition. The neutral gaze and upper lids still differ from the reference. Use this for visual review only. No separate error score was measured for Reed04, and no animation or final rig was tested.
 
 Keep Photo Match for repeatable comparisons. Next, test a shorter close-cropped groom and denser beard at the same cameras before making further anatomy changes.
+
+## Reed05 review
+
+Reed05 starts from a duplicate of Reed04. It lowers the inner brow and upper lids, raises the lower lids slightly and lifts the mouth corners and lower lip. The changes are baked into the neutral study. Check eyelid closure during rig testing. Both angles use the same cameras and lighting as Reed04.
+
+The short curly beard gives the chin more coverage. It also extends farther below the jaw than in the reference. The short curly mustache still looks light at the corners. The dense eyebrows give the ridge a clearer outline. The Coil Buzz Cut exposed too much scalp, so I tried the short Coil groom with the same facial settings.
+
+The Coil groom added too much height and partly clipped the frame. I kept 360 Waves for its even coverage and clear hairline in both views. It sits closer to the scalp than the approved curls. A custom short coil would better match the silhouette. The eyes still look more open than the reference, especially in three-quarter view. This is a visual comparison with a neutral gaze.

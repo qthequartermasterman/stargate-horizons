@@ -24,7 +24,7 @@ fit = preset.startswith("Reed")
 source = "Omari" if fit else preset
 
 dest = "/Game/Trial/Study" + preset
-adjusted = preset == "Reed04"
+adjusted = preset in ("Reed04", "Reed05")
 fresh = not assets.does_asset_exist(dest)
 if not all(assets.does_asset_exist("/Game/Trial/" + m) for m in ("Graphite", "Slate")):
     raise RuntimeError("Run export.sh and render.sh before the portrait study")
@@ -32,7 +32,7 @@ if adjusted:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import likeness
 
-    char = likeness.duplicate()
+    char = likeness.duplicate(preset)
     fit = False
 elif not fresh:
     char = assets.load_asset(dest)
@@ -92,7 +92,7 @@ if fit and fresh:
     settings.skin = skin
     editor.commit_skin_settings(char, settings)
 if adjusted and fresh:
-    likeness.sculpt(editor, char)
+    likeness.sculpt(editor, char, preset)
 editor.assemble_for_preview(char)
 if ((adjusted and fresh) or (fit and fresh)) and not assets.save_loaded_asset(
     char, False

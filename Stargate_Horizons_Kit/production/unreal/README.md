@@ -27,6 +27,6 @@ The character check uses a synthetic depth adjustment on a default face. It neve
 
 Epic's Omari preset is the base for a local editable MetaHuman Character. The script changes facial landmarks, skin and grooming on a duplicate. It keeps the standard outfit. Hair shading and the dark shirt are applied to the transient preview actor for photography. Opening the character alone can show different colors. A warm-up capture lets the groom bindings finish before the review frames. The source portrait and head sheet are used for visual comparison only. These are stills from the Unreal editor. There is no AI finishing, production wardrobe, cloud rig or verified dialogue animation.
 
-For a fresh variation set STUDY_PRESET to a new name beginning with Reed, such as `STUDY_PRESET=Reed05 bash portrait.sh`. Keep the accepted study under its own name. The default script reuses an existing character without reapplying sculpt changes. Review links target Reed03.
+For a fresh variation set STUDY_PRESET to a new name beginning with Reed, such as `STUDY_PRESET=Reed06 bash portrait.sh`. Keep the accepted study under its own name. The default script reuses an existing character without reapplying sculpt changes. Review links target Reed03.
 
-Reed04 is reserved for the [two-view fitting experiment](FITTING.md). [Compare both Unreal studies at matched angles](match.html) after generating the local images.
+Reed04 and Reed05 are reserved for the [two-view fitting experiment](FITTING.md). [Compare all three Unreal studies at matched angles](match.html) after generating the local images.
