@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OATC • West bullpen | Daylight</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#12161a;color:#f3efe6;font:15px/1.5 system-ui}main{width:min(96%,164vh,1920px);margin:2vh auto}
+header,footer,nav{display:flex;align-items:center;gap:.65em;flex-wrap:wrap}header,footer{justify-content:space-between}
+h1{font:500 clamp(19px,2.7vw,30px)/1.25 Georgia;margin:.15em 0}
+small{letter-spacing:.18em;color:#d5b587;font:12px monospace}
+button,a{color:inherit;font:inherit}button{padding:.47em .9em;border:1px solid #596068;border-radius:4px;background:transparent;cursor:pointer}button[aria-pressed=true]{background:#ebd1a7;color:#191b1c;border-color:#ebd1a7}
+figure{position:relative;margin:1em 0;aspect-ratio:16/9;background:#090b0d}img{display:block;width:100%;height:100%;position:absolute;inset:0}#mask{clip-path:inset(0 50% 0 0)}#rule{position:absolute;left:50%;height:100%;border-left:2px solid white;pointer-events:none}
+input{width:100%;position:absolute;top:0;left:0;height:100%;margin:0;opacity:0;cursor:ew-resize}figure:focus-within{outline:2px solid #ebd1a7}
+[hidden]{display:none}footer{color:#c6cbd1}
+</style>
+<main>
+<header><div><small>OATC &nbsp; / &nbsp; 20 WEST &nbsp; · &nbsp; STUDY U</small><h1>Afternoon in the bullpen</h1></div>
+<nav><button aria-pressed="true">Four desks</button><button aria-pressed="false">Compare</button><button aria-pressed="false">Owen’s bench</button></nav></header>
+<figure>
+<img id="base" src="build/U/140_Daylight.png" alt="Four team desks looking west toward downtown Denver">
+<img id="mask" src="build/U/139_Blockout.png" hidden alt="Original blockout">
+<div id="rule" hidden></div>
+<input hidden type="range" min="0" max="100" value="50" aria-label="Percentage showing original blockout">
+</figure>
+<footer><span id="note" aria-live="polite">140 &nbsp; / &nbsp; 28 mm · City Park West looking toward downtown Denver</span><a href="build/U/140_Daylight.png">Open full resolution ↗</a></footer>
+</main>
+<script>
+const buttons=document.querySelectorAll('button'),slider=document.querySelector('input'),picture=document.querySelector('#base'),original=picture.alt;
+buttons.forEach((button,i)=>button.onclick=()=>{
+ buttons.forEach(b=>b.setAttribute('aria-pressed',b===button));
+ for(const el of document.querySelectorAll('#mask,#rule,input'))el.hidden=i!==1;
+ picture.src=document.querySelector('a').href=i===2?'build/U/141_Bench.png':'build/U/140_Daylight.png';
+ picture.alt=i===2?'Owen’s electronics bench and three monitors':original;
+ document.querySelector('#note').textContent=['140  /  28 mm · City Park West looking toward downtown Denver','Drag to compare the blockout on the left with daylight on the right.','141  /  25 mm · Owen’s electronics bench'][i];
+});
+slider.oninput=()=>{
+ document.querySelector('#mask').style.clipPath='inset(0 '+(100-slider.value)+'% 0 0)';
+ document.querySelector('#rule').style.left=slider.value+'%';
+};
+</script>
+</html>

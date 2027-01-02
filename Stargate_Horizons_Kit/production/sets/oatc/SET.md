@@ -102,3 +102,7 @@ Open build/N/OATC-N.blend. Use OPEN • Counsel → Open for the door and the sc
 ## Whole-floor camera test
 
 [Review T](tracking.html) · [Shot notes](TRACKING.md). The director approved the route from elevator S3 and the handoff to Owen in principle. Use less camera movement than in T for future shots. Keep S as the combined set master.
+
+## West bullpen daylight
+
+[Review U](daylight.html) · [Lighting, assets and rebuild](DAYLIGHT.md). Compare the four desks against the same framing in S and inspect Owen’s bench. Awaiting director review before adopting the daylight finish across the floor.
