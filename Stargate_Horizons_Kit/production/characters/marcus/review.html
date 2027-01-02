@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marcus Reed · Likeness study 01</title>
+<style>
+body{margin:3vw auto;max-width:1240px;background:#151717;color:#eae6dd;font:16px/1.5 system-ui;padding:0 3vw}
+header,main,nav{display:flex;align-items:baseline;gap:1em;flex-wrap:wrap}
+h1{font:normal 2.2rem Georgia;margin:0}
+header,p{color:#b4b7b1}
+h1{color:white}
+nav{margin:1.3em 0;gap:.4em}
+button{font:inherit;background:#292d2c;border:0;color:inherit;cursor:pointer;border-radius:.25em;padding:.4em 1em}
+button[aria-pressed=true]{background:#e4cfab;color:#121212}
+main{align-items:flex-start}
+figure{margin:0;flex:1 1 320px}
+img{display:block;width:100%;height:min(66vh,46vw);object-fit:contain;background:#101111}
+figcaption{margin-bottom:.5em}
+@media(max-width:720px){img{height:auto}}
+</style>
+<header><h1>Marcus Reed</h1> Stargate Horizons &nbsp; / &nbsp; Likeness study 01</header>
+<nav aria-label="View"></nav>
+<main>
+<figure><figcaption>Approved reference</figcaption><a id="ref"><img alt="Marcus reference"></a></figure>
+<figure><figcaption>Blender · Cycles</figcaption><a id="render"><img alt="Rendered study"></a></figure>
+</main>
+<p>Open either image at full size. Judge the eyes, cheekbones and jaw first. The jacket and trousers are temporary.</p>
+<script>
+const views=[['Portrait','portrait','portrait'],['Front','portrait','front'],['Three-quarter','head','quarter'],['Rear','head','rear'],['Full length','body','full']];
+function show(id,path){const a=document.getElementById(id);a.href=path;a.firstChild.src=path}
+for(const [label,ref,render] of views){
+ const button=document.createElement('button');
+ button.textContent=label;
+ button.onclick=()=>{
+  for(const b of document.querySelectorAll('button'))b.setAttribute('aria-pressed',b===button);
+  show('ref','../../../references/characters/marcus/'+ref+'.png');
+  show('render','build/'+render+'.png');
+ };
+ document.querySelector('nav').append(button);
+}
+document.querySelector('button').click();
+</script>
+</html>
