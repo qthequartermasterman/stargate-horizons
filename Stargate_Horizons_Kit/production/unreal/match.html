@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marcus Reed · Camera match</title>
+<style>
+*{box-sizing:border-box}
+body{margin:3vw auto;padding:0 3vw;max-width:1400px;background:#171a1d;color:#f5f1e7;font:16px/1.45 system-ui}
+header,nav,footer{display:flex;align-items:center;gap:1em;flex-wrap:wrap}
+h1{font:normal 2rem Georgia;margin:0}
+nav{margin:1.4em 0}
+div{display:flex;gap:.35rem;flex-wrap:wrap}
+button{font:inherit;background:#30373c;color:inherit;border:0;border-radius:.32em;padding:.45em .85em;cursor:pointer}
+button[aria-pressed=true]{color:#1b1a18;background:#dec396}
+section{display:flex;gap:1em;align-items:flex-start;flex-wrap:wrap}
+figure{flex:1 1 300px;margin:0}
+figcaption{margin-bottom:.5em}
+img{display:block;width:100%;background:#30373c}
+#stage{display:block;position:relative}
+#overlay{position:absolute;inset:0;pointer-events:none}
+footer{margin:1.1em 0}
+input{flex:1;accent-color:#dec396}
+p{color:#bfc8cc;max-width:75ch}
+</style>
+<header><h1>Marcus Reed</h1> Casting &nbsp; / &nbsp; Camera match</header>
+<nav>
+<div id="angle"><button>Portrait</button><button>Three-quarter</button></div>
+<div id="pass"><button>Reed03</button><button>Reed04</button><button>Reed03 clay</button></div>
+</nav>
+<section>
+<figure><figcaption>Approved reference</figcaption><a id="left"><img id="target" alt="Character reference"></a></figure>
+<figure><figcaption id="caption"></figcaption><a id="stage"><img id="render" alt="Studio study"><img id="overlay" alt=""></a></figure>
+</section>
+<footer><label for="fade">Reference overlay</label><input type="range" min="0" max="100" value="0" id="fade"><output id="pct">0%</output></footer>
+<p>Fade the reference over the right image to check alignment. Compare the brow ridge, eye corners and jaw separately from the expression and gaze. The neutral studies share the same estimated camera for each view. Select either image for full size.</p>
+<script>
+const get=id=>document.getElementById(id), folder='Saved/fitting/';
+let angle=0,pass=1;
+function update(){
+ const key=angle?'three_quarter':'portrait';
+ const target=angle?folder+key+'.png':'../../references/characters/marcus/portrait.png';
+ const file=folder+(pass===2?key+'-clay':['Reed03','Reed04'][pass]+'-'+key)+'.png';
+ get('stage').href=get('render').src=file;
+ get('left').href=get('target').src=get('overlay').src=target;
+ get('caption').textContent=['Unreal · Reed03','Unreal · Reed04','Blender · Reed03 surface'][pass];
+ for(const [id,idx] of [['angle',angle],['pass',pass]]){
+ Array.from(get(id).children).forEach((btn,i)=>{btn.setAttribute('aria-pressed',i===idx);btn.onclick=()=>{if(id==='angle')angle=i;else pass=i;update()}});
+ }
+}
+get('fade').oninput=()=>{get('overlay').style.opacity=get('fade').value/100;get('pct').value=get('fade').value+'%'};
+get('fade').oninput();update();
+</script>
+</html>

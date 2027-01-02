@@ -1,6 +1,8 @@
 """Portrait camera test on a local copy of an Epic preset. No cloud assembly."""
 
+import json
 import os
+import sys
 import time
 from pathlib import Path
 
@@ -22,10 +24,17 @@ fit = preset.startswith("Reed")
 source = "Omari" if fit else preset
 
 dest = "/Game/Trial/Study" + preset
+adjusted = preset == "Reed04"
 fresh = not assets.does_asset_exist(dest)
 if not all(assets.does_asset_exist("/Game/Trial/" + m) for m in ("Graphite", "Slate")):
     raise RuntimeError("Run export.sh and render.sh before the portrait study")
-if not fresh:
+if adjusted:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import likeness
+
+    char = likeness.duplicate()
+    fit = False
+elif not fresh:
     char = assets.load_asset(dest)
 else:
     char = assets.duplicate_asset(
@@ -82,8 +91,12 @@ if fit and fresh:
     skin.roughness = 1.14
     settings.skin = skin
     editor.commit_skin_settings(char, settings)
+if adjusted and fresh:
+    likeness.sculpt(editor, char)
 editor.assemble_for_preview(char)
-if fit and fresh and not assets.save_loaded_asset(char, False):
+if ((adjusted and fresh) or (fit and fresh)) and not assets.save_loaded_asset(
+    char, False
+):
     raise RuntimeError(dest)
 model = editor.spawn_meta_human_actor(char, True)
 u.log("HORIZONS preview " + str(model))
@@ -176,21 +189,44 @@ u.SystemLibrary.execute_console_command(
 u.SystemLibrary.execute_console_command(model, "r.Tonemapper.GrainQuantization 0")
 back.set_actor_scale3d(V(0.02, 4, 4))
 cameras = []
-for angle, label in [(0, "Warm"), (0, "Front"), (-0.31, "Angle"), (-0.17, "Portrait")]:
-    here = rel(120, angle * 120, -6)
-    cam = spawn(
-        u.CineCameraActor, here, u.MathLibrary.make_rot_from_x(rel(0, 0, -5) - here)
-    )
+matched = os.environ.get("MATCH_REED") == "1"
+if matched:
+    solves = json.loads((out / "fitting/results.json").read_text())
+    views = [(0, "Warm"), (0, "portrait"), (0, "three_quarter")]
+else:
+    views = [(0, "Warm"), (0, "Front"), (-0.31, "Angle"), (-0.17, "Portrait")]
+for angle, label in views:
+    if matched:
+        key = "portrait" if label == "Warm" else label
+        data = solves[key + "KEEP"]
+        m = data["matrix"]
+
+        # Blender looks down local -Z, with Y up. UE looks along X with Z up.
+        def column(j, m=m):
+            return V(m[0][j], -m[1][j], m[2][j])
+
+        here = column(3) * 100
+        rotation = u.MathLibrary.make_rot_from_xz(column(2) * -1, column(1))
+        width, height = data["width"], data["height"]
+        lens = data["lens"]
+        filename = "fitting/" + preset + "-" + label
+    else:
+        here = rel(120, angle * 120, -6)
+        rotation = u.MathLibrary.make_rot_from_x(rel(0, 0, -5) - here)
+        width = height = 1152
+        lens = 96
+        filename = preset + label
+    cam = spawn(u.CineCameraActor, here, rotation)
     c = cam.get_cine_camera_component()
     film = c.filmback
-    film.sensor_width = 36
-    film.sensor_height = 36
+    film.sensor_width = 36 * width / max(width, height)
+    film.sensor_height = 36 * height / max(width, height)
     c.filmback = film
-    c.current_focal_length = 96
+    c.current_focal_length = lens
     focus = c.focus_settings
     focus.focus_method = u.CameraFocusMethod.DISABLE
     c.focus_settings = focus
-    cameras.append((cam, preset + label))
+    cameras.append((cam, filename, width, height))
 u.EditorPythonScripting.set_keep_python_script_alive(True)
 start = time.monotonic()
 task = None
@@ -204,10 +240,10 @@ def tick(delta):
         if time.monotonic() - start < 4 or (task and not task.is_task_done()):
             return
         if cameras:
-            actor, label = cameras.pop(0)
+            actor, label, w, h = cameras.pop(0)
             u.log("HORIZONS capture " + label)
             task = u.AutomationLibrary.take_high_res_screenshot(
-                1152, 1152, str(out / (label + ".png")), actor, delay=1.5
+                w, h, str(out / (label + ".png")), actor, delay=1.5
             )
             start = time.monotonic()
             return

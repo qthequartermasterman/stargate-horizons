@@ -1,0 +1,10 @@
+{
+  "portrait": {
+    "width":1000,
+    "points":{"eye_out_r":[474,230],"eye_in_r":[551,244],"eye_in_l":[628,259],"eye_out_l":[697,270],"nose_tip":[589,312],"nose_bridge":[592,248],"nose_base":[587,345],"wing_r":[532,323],"wing_l":[639,333],"mouth_r":[503,396],"mouth_l":[634,417],"chin":[565,494],"ear_top_r":[365,221],"ear_lobe_r":[370,350]}
+  },
+  "three_quarter": {
+    "width":700,
+    "points":{"eye_out_r":[340,283],"eye_in_r":[425,292],"eye_in_l":[498,294],"eye_out_l":[564,299],"nose_tip":[484,354],"nose_bridge":[464,294],"nose_base":[477,390],"wing_r":[419,367],"wing_l":[523,367],"mouth_r":[401,447],"mouth_l":[528,451],"chin":[471,536],"ear_top_r":[185,279],"ear_lobe_r":[214,414]}
+  }
+}

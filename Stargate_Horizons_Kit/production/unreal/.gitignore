@@ -5,3 +5,4 @@
 /Binaries/
 /Config/*
 !/Config/DefaultEngine.ini
+__pycache__/
