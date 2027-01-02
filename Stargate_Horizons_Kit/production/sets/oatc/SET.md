@@ -114,3 +114,7 @@ Open build/N/OATC-N.blend. Use OPEN • Counsel → Open for the door and the sc
 ## Worktop feasibility test
 
 [Compare W](worktop.html) · [Sources, controls and rebuild](WORKTOP.md). V still felt plastic. W tests higher-detail foreground props and a second lighting setup under one fixed camera. The director is open to video enhancement if further Blender detail proves impractical. No change to the master or commitment to a post-production workflow.
+
+## Four-desk daylight study
+
+The director approved W as the foreground finish reference. [Review X](cluster.html) applies it across the facing cluster with two wide views, four desks and four inserts. [Production notes](CLUSTER.md) cover the standalone prop library, seated marks and rebuild. X awaits review before adopting the changes more widely. Keep the adjustable monitors and Owen’s partial concealment.

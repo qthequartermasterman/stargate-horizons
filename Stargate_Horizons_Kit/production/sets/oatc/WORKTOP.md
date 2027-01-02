@@ -2,7 +2,7 @@
 
 [Compare the frames](worktop.html) · [Previous study](BENCH.md) · [Floor plan](plan-A.svg)
 
-The director found V still looked plastic and requested a small feasibility test before extending the approach. These are unprocessed Cycles frames. No video enhancement has been applied. W is a standalone look study pending review.
+The director found V still looked plastic and requested a small feasibility test before extending the approach. These are unprocessed Cycles frames. No video enhancement has been applied. W is the accepted foreground finish reference for the [cluster study](CLUSTER.md).
 
 ## How to judge it
 
@@ -12,7 +12,7 @@ Switch frames with 1, 2 and 3. Each uses the same 53 mm camera at f/4.8, focus p
 2. **145** holds V’s lighting and exposure. The worn binder, pencils, desk mat, wood finish, keyboard and loose log pages change together. Check the contact beneath the pencil, the cup’s reflection and the scale of the keys.
 3. **146** holds those changes and adjusts lighting and exposure. Compare the edge of the mat and the pen shadow. The window-side light and cool return are off-camera fixtures for this shot.
 
-The binder replaces the spiral log for the test. The measurements and waveform carry over to the loose pages. The compact keyboard uses 19.05 mm switch spacing. The new leather mat, binder and darker wood are candidates. Keep the current desk in continuity until a decision. The mouse, mug, monitors and surrounding floor have not had this treatment. The source props have detailed surface maps. The creators do not specify that these two models are photogrammetry scans.
+The binder replaces the spiral log for the test. The measurements and waveform carry over to the loose pages. The compact keyboard uses 19.05 mm switch spacing. The cluster study carries the leather mat, binder and darker wood forward. The mouse, mug, monitors and surrounding floor have not had this treatment. The source props have detailed surface maps. The creators do not specify that these two models are photogrammetry scans.
 
 ## Production recommendation
 

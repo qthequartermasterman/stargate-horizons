@@ -1,11 +1,14 @@
-"""Cache the CC0 references for W locally. No imports into the master."""
+"""Cache the CC0 references for W or X locally. No imports into the master."""
 
 import json
 import subprocess
+import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-out = Path(__file__).resolve().parent / "build" / "W"
+out = (
+    Path(__file__).resolve().parent / "build" / ("X" if "cluster" in sys.argv else "W")
+)
 out.mkdir(parents=True, exist_ok=True)
 
 
@@ -55,16 +58,27 @@ def download(pair):
 
 
 files = {}
-for name in ["binder_notebook", "stationery_supplies"]:
-    model = asset(name)["blend"]["4k"]["blend"]
+cluster = "cluster" in sys.argv
+models = (
+    ["potted_plant_04", "clipboard", "vintage_stapler"]
+    if cluster
+    else ["binder_notebook", "stationery_supplies"]
+)
+for name in models:
+    model = asset(name)["blend"]["2k" if cluster else "4k"]["blend"]
     files[name + ".blend"] = model
     files.update(model["include"])
-wood = asset("wood_table_001")
-for channel in ["Diffuse", "Rough", "nor_gl"]:
-    files[channel + ".jpg"] = wood[channel]["4k"]["jpg"]
-leather = asset("brown_leather")
-for channel in ["Diffuse", "Rough", "nor_gl"]:
-    files["pad_" + channel + ".jpg"] = leather[channel]["4k"]["jpg"]
+if not cluster:
+    wood = asset("wood_table_001")
+
+    for channel in ["Diffuse", "Rough", "nor_gl"]:
+        files[channel + ".jpg"] = wood[channel]["4k"]["jpg"]
+
+    leather = asset("brown_leather")
+
+    for channel in ["Diffuse", "Rough", "nor_gl"]:
+        files["pad_" + channel + ".jpg"] = leather[channel]["4k"]["jpg"]
+
 with ThreadPoolExecutor(5) as pool:
     list(pool.map(download, files.items()))
 print(len(files), "asset files verified")

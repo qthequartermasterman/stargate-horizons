@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OATC · Four desks | Daylight review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#11171a;color:#f3f0e6;font:15px/1.46 system-ui}
+main{width:min(95%,1880px);margin:auto;padding:2vh 0}header,footer,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+small,b{font:12px ui-monospace,monospace;letter-spacing:.14em;color:#d4b88d}
+h1,h2{font:normal 29px/1.2 Georgia,serif;margin:.12em 0}h2{font-size:23px}
+a,button{color:inherit;font:inherit}button{border:1px solid #445158;border-radius:4px;background:#182024;padding:8px 13px;cursor:pointer}
+button:hover,button:focus-visible{border-color:#ebce9f}button[aria-pressed=true]{background:#ebce9f;color:#15212a;border-color:#ebce9f}
+section{display:grid;grid-template-columns:minmax(0,1fr) 254px;gap:1.3rem;align-items:start;margin-top:1.1rem}
+figure{margin:0}img{display:block;width:100%;aspect-ratio:16/9;background:#0c1011}aside{display:grid;gap:15px}
+#seats,.pair{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#seats{padding:8px 0 8px 12px;border-left:3px double #8cbabf}
+#seats button{height:55px}
+#seats button:nth-child(-n+2){border-bottom-width:4px}#seats button:nth-child(n+3){border-top-width:4px}
+#seats button.side{border-color:#cbaf84}
+#rail{display:grid;grid-template-columns:repeat(10,1fr);gap:.45rem;margin-top:9px}
+#rail button{padding:2px;font:12px monospace}#rail img{margin-bottom:4px}
+p,footer{color:#bdc8ca}p{margin:.45em 0}footer{margin-top:1em;font-size:.9em}article{border-top:1px solid #455054;padding-top:14px}
+@media(max-width:1000px){section{grid-template-columns:1fr}aside{grid-template-columns:1fr 1fr}article{grid-column:1/-1}#rail{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:570px){aside{grid-template-columns:1fr}header nav{width:100%}#seats button{height:auto}h1{font-size:23px}article{grid-row:1}}
+</style>
+<main>
+<header><div><small>OATC &nbsp; / &nbsp; DENVER &nbsp; · &nbsp; STUDY X</small><h1>West bullpen · Daylight</h1></div>
+<nav><button id="prev" aria-label="Previous frame">←</button><a id="full" href="build/X/147_Cluster.png">Full resolution ↗</a><button id="next" aria-label="Next frame">→</button></nav></header>
+<section>
+<figure><img id="hero" src="build/X/147_Cluster.png" alt="Four desks looking west across Denver"><nav id="rail" aria-label="Frames"></nav></figure>
+<aside>
+<div><small>TEAM VIEWS</small><div class="pair"><button data-shot="0">West</button><button data-shot="1">Reverse</button></div></div>
+<div><small>WINDOWS ← &nbsp; NORTH ↑</small><nav id="seats" aria-label="Desk locations"><button data-shot="2">Marcus</button><button data-shot="3">Maya</button><button data-shot="4">Elena</button><button data-shot="5">Owen</button></nav>
+<div class="pair" id="size"><button>Desk</button><button>Insert</button></div></div>
+<article aria-live="polite"><b id="lens"></b><h2 id="title"></h2><p id="note"></p></article>
+</aside></section>
+<footer><span>Use the arrow keys or choose a desk. Select it again for the detail.</span>
+<nav><a href="plan-A.svg">Floor plan</a><a href="field.html#arms">Seated views</a><a href="worktop.html">Finish test</a></nav></footer>
+</main>
+<script>
+const shots=[
+['Cluster',24,'The team','Looking west over Owen’s repair bench to the downtown skyline.'],
+['Reverse',21,'From the windows','Marcus and Maya face Elena and Owen. The case boards and shared worktable are behind the team.'],
+['Marcus',26,'Marcus','An approval stack and two reminders leave a usable space for the next report.'],
+['Maya',23,'Maya','The second screen sits beside the main display. Open files face the calculator across the desk.'],
+['Elena',24,'Elena','The examination sheet and specimen tray sit on opposite sides of the keyboard.'],
+['Owen',25,'Owen','Two extra monitors, the field laptop and the repair return share one station.'],
+['Review',42,'Between signatures','A mountain print, challenge coins and coffee at the window end.'],
+['Reconcile',44,'Following the money','Marked transactions tie two working sheets to the indexed files.'],
+['Inspect',40,'At the microscope','A slide on the stage, calipers within reach and five numbered samples.'],
+['Repair',46,'Repair in progress','A controller card under the inspection light with three removed components.']
+];
+const q=s=>document.querySelector(s),frames=shots.map((a,i)=>'build/X/'+(147+i)+'_'+a[0]+'.png');
+let current=0;
+const thumbs=shots.map((a,i)=>{
+ const b=document.createElement('button');b.innerHTML='<img src="'+frames[i]+'" alt="">'+(147+i);b.title=a[2];b.onclick=()=>show(i);q('#rail').append(b);return b;
+});
+function show(i){
+ current=(i+shots.length)%shots.length;
+ const [name,lens,title,note]=shots[current],desk=current>=6?current-4:current;
+ q('#hero').src=q('#full').href=frames[current];q('#hero').alt=note;
+ q('#lens').textContent=(147+current)+'   /   '+lens+' mm';q('#title').textContent=title;q('#note').textContent=note;
+ thumbs.forEach((b,j)=>b.setAttribute('aria-pressed',j===current));
+ document.querySelectorAll('[data-shot]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.shot===desk));
+ q('#size').style.display=desk<2?'none':'grid';
+ q('#size').querySelectorAll('button').forEach((b,j)=>{b.setAttribute('aria-pressed',current===desk+4*j);b.onclick=()=>show(desk+4*j)});
+}
+document.querySelectorAll('[data-shot]').forEach(b=>b.onclick=()=>{const i=+b.dataset.shot;show(i>=2&&current===i?i+4:i)});
+q('#prev').onclick=()=>show(current-1);q('#next').onclick=()=>show(current+1);
+document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(current-1);if(e.key==='ArrowRight')show(current+1)});
+show(0);
+</script>
+</html>
