@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OATC • Worktop camera test</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#111618;color:#f7f1e5;font:15px/1.5 system-ui}
+main{width:min(95%,154vh,1920px);margin:3vh auto}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:.6em;flex-wrap:wrap}
+h1{font:500 clamp(20px,2.6vw,32px)/1.15 Georgia;margin:.2em 0}
+small{letter-spacing:.17em;color:#d5b587;font:12px monospace}
+button,a{color:inherit;font:inherit}button{padding:.48em .86em;border:1px solid #596068;border-radius:4px;background:transparent;cursor:pointer}
+button[aria-pressed=true]{background:#ebd1a7;color:#191b1c;border-color:#ebd1a7}
+figure{position:relative;margin:1em 0;aspect-ratio:16/9;background:#090b0d}
+img{display:block;width:100%;height:100%;position:absolute;inset:0}
+[hidden]{display:none}
+footer,p{color:#c6cbd1}p{font-size:.91em;margin:.7em 0}
+</style>
+<main>
+<header><div><small>OATC &nbsp; / &nbsp; WEST BULLPEN &nbsp; · &nbsp; W</small><h1>Owen’s desk, up close</h1></div>
+<nav aria-label="Choose a frame"><button aria-pressed="false">1 · Previous</button><button aria-pressed="false">2 · Materials & props</button><button aria-pressed="true">3 · New lighting</button></nav></header>
+<figure>
+<img hidden src="build/W/144_Previous.png" alt="Original spiral notebook and mechanical keyboard">
+<img hidden src="build/W/145_Assets.png" alt="Leather notebook, stationery and notes under the same light">
+<img src="build/W/146_Worktop.png" alt="Revised props under warmer light from the window side">
+</figure>
+<footer><span aria-live="polite">146 · Warmer side light, cooler fill and lower exposure.</span><a id="full" href="build/W/146_Worktop.png">Open full resolution ↗</a></footer>
+<p>Press 1, 2 or 3 to switch frames. The camera holds at 53 mm and f/4.8 throughout. &nbsp; <a href="bench.html">Wider view in V</a> · <a href="plan-A.svg">Floor plan</a></p>
+</main>
+<script>
+const captions=['144 · Previous desk under the original daylight setup.','145 · New props, surfaces and keyboard under the original daylight setup.','146 · Warmer side light, cooler fill and lower exposure.'];
+const buttons=[...document.querySelectorAll('button')];
+function show(i){
+ buttons.forEach((b,j)=>{b.setAttribute('aria-pressed',j===i);document.images[j].hidden=i!==j});
+ document.querySelector('span').textContent=captions[i];
+ document.querySelector('#full').href=document.images[i].src;
+}
+buttons.forEach((b,i)=>b.onclick=()=>show(i));
+document.addEventListener('keydown',e=>{if(!e.metaKey&&!e.altKey&&!e.ctrlKey&&/^[123]$/.test(e.key))show(Number(e.key)-1)});
+</script>
+</html>

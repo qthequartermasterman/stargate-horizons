@@ -110,3 +110,7 @@ Open build/N/OATC-N.blend. Use OPEN • Counsel → Open for the door and the sc
 ## Owen’s workstation
 
 [Compare U and V](bench.html) · [Rebuild and prop controls](BENCH.md). The director liked U’s atmosphere and found the materials plastic and the dressing staged. Study V keeps the desk layout and tests more realistic equipment, surfaces and lighting. Awaiting review before extending the treatment.
+
+## Worktop feasibility test
+
+[Compare W](worktop.html) · [Sources, controls and rebuild](WORKTOP.md). V still felt plastic. W tests higher-detail foreground props and a second lighting setup under one fixed camera. The director is open to video enhancement if further Blender detail proves impractical. No change to the master or commitment to a post-production workflow.
