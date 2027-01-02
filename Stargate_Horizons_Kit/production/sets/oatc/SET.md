@@ -101,4 +101,4 @@ Open build/N/OATC-N.blend. Use OPEN • Counsel → Open for the door and the sc
 
 ## Whole-floor camera test
 
-[Review T](tracking.html) · [Shot notes](TRACKING.md). Arrival is a separate continuous camera rehearsal from elevator S3 to Owen’s desk, pending review. Keep S as the combined set master.
+[Review T](tracking.html) · [Shot notes](TRACKING.md). The director approved the route from elevator S3 and the handoff to Owen in principle. Use less camera movement than in T for future shots. Keep S as the combined set master.

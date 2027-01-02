@@ -4,6 +4,10 @@
 
 A single 24 mm camera follows Marcus from passenger car S3, past reception, through the north staff door and along the gallery. His glance toward Owen leads the camera into the bullpen. Marcus briefly crosses the sightline as Owen swivels. Whitaker, seen earlier at the west end of the gallery, approaches in the background.
 
+## Director feedback
+
+The route and shift of attention to Owen work. The camera moves a little more than the director prefers. Keep T as a blocking reference. For future coverage, try settling earlier and letting Owen’s turn and Whitaker’s approach play within a held frame. Reframe when a story beat needs it.
+
 ## Review beats
 
 | Time | Check |
