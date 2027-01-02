@@ -106,3 +106,7 @@ Open build/N/OATC-N.blend. Use OPEN • Counsel → Open for the door and the sc
 ## West bullpen daylight
 
 [Review U](daylight.html) · [Lighting, assets and rebuild](DAYLIGHT.md). Compare the four desks against the same framing in S and inspect Owen’s bench. Awaiting director review before adopting the daylight finish across the floor.
+
+## Owen’s workstation
+
+[Compare U and V](bench.html) · [Rebuild and prop controls](BENCH.md). The director liked U’s atmosphere and found the materials plastic and the dressing staged. Study V keeps the desk layout and tests more realistic equipment, surfaces and lighting. Awaiting review before extending the treatment.
