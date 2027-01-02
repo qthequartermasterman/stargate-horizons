@@ -1,0 +1,7 @@
+/Content/
+/Saved/
+/DerivedDataCache/
+/Intermediate/
+/Binaries/
+/Config/*
+!/Config/DefaultEngine.ini

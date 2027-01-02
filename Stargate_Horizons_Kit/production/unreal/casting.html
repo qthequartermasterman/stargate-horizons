@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marcus Reed · Unreal casting</title>
+<style>
+body{margin:3vw auto;padding:0 3vw;max-width:1300px;background:#181a1b;color:#eae7e1;font:16px/1.5 system-ui}
+header,main,nav{display:flex;align-items:center;gap:.8em;flex-wrap:wrap}
+main{align-items:flex-start}
+h1{font:normal 2.15rem Georgia;margin:0}
+nav{margin:1.3em 0}
+button{font:inherit;background:#2c3437;border:0;color:inherit;cursor:pointer;border-radius:.25em;padding:.42em 1em}
+button[aria-pressed=true]{background:#e4cfab;color:#121212}
+figure{margin:0;flex:1 1 320px}
+img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#101111}
+figcaption{margin-bottom:.5em}
+p{color:#bfc4c2}
+</style>
+<header><h1>Marcus Reed</h1> Stargate Horizons &nbsp; / &nbsp; Unreal casting study</header>
+<nav aria-label="View"></nav>
+<main>
+<figure><figcaption>Approved reference</figcaption><a id="ref"><img alt="Marcus reference"></a></figure>
+<figure><figcaption id="caption"></figcaption><a id="render"><img alt="Rendered study"></a></figure>
+</main>
+<p>Open either image full size. Compare the eyes, jaw, nose and silhouette. The MetaHuman is in a neutral pose with a temporary shirt. The field jacket, expressions and final rig are pending.</p>
+<script>
+const views=[['Portrait','portrait','Saved/Reed03Portrait.png'],['Front','portrait','Saved/Reed03Front.png'],['Angle','head','Saved/Reed03Angle.png'],['Earlier Blender study','portrait','../characters/marcus/build/portrait.png']];
+function show(id,path){const a=document.getElementById(id);a.href=path;a.firstChild.src=path}
+for(const [label,ref,render] of views){
+ const button=document.createElement('button');
+ button.textContent=label;
+ button.onclick=()=>{
+  for(const b of document.querySelectorAll('button'))b.setAttribute('aria-pressed',b===button);
+  document.getElementById('caption').textContent=render.startsWith('Saved')?'Unreal 5.9 · MetaHuman':'Blender · MPFB';
+  show('ref','../../references/characters/marcus/'+ref+'.png');
+  show('render',render);
+ };
+ document.querySelector('nav').append(button);
+}
+document.querySelector('button').click();
+</script></html>

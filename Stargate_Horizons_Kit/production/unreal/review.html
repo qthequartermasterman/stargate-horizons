@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OATC · Camera transfer</title>
+<style>
+body{max-width:1280px;margin:3vw auto;padding:0 3vw;background:#14191e;color:#e7e8e8;font:16px/1.5 system-ui}
+h1{font:normal 2.2rem Georgia;margin:0}header,footer,nav{display:flex;align-items:center;gap:1em;flex-wrap:wrap;margin:1em 0}
+button{font:inherit;cursor:pointer;padding:.4em .9em;background:#2c3641;color:inherit;border:0;border-radius:.3em}
+button[aria-pressed=true]{color:#14191e;background:#d6bb8c}
+figure{position:relative;margin:0;aspect-ratio:16/9;overflow:hidden}
+img{position:absolute;width:100%;inset:0}
+#split{position:absolute;height:100%;width:1px;background:white}
+input{flex:1;accent-color:#d6bb8c}
+p{color:#b9c1c9}
+</style>
+<header><h1>OATC · Camera transfer</h1> West bullpen / Framing test</header>
+<nav><button id="wide">147 · Cluster · 24 mm</button><button id="desk">149 · Marcus · 26 mm</button></nav>
+<figure><img id="ue" alt="Unreal test"><img id="source" alt="Blender source"><div id="split"></div></figure>
+<footer>Blender<input id="wipe" aria-label="Move comparison boundary" type="range" value="50" min="0" max="100">Unreal</footer>
+<p>Move the divider across the desk edges, monitors and chairs. Unreal uses temporary studio lighting and seven simple materials. The surrounding office and skyline are visible only in the Blender reference.</p>
+<script>
+const el=id=>document.getElementById(id);
+function view(wide){
+ el('wide').setAttribute('aria-pressed',wide);
+ el('desk').setAttribute('aria-pressed',!wide);
+ el('ue').src='Saved/'+(wide?'Cluster':'Marcus')+'.png';
+ el('source').src='../sets/oatc/build/X/'+(wide?'147_Cluster':'149_Marcus')+'.png';
+}
+el('wide').onclick=()=>view(true);
+el('desk').onclick=()=>view(false);
+el('wipe').oninput=()=>{
+ const value=Number(el('wipe').value);
+ el('source').style.clipPath='inset(0 '+(100-value)+'% 0 0)';
+ el('split').style.left=value+'%';
+};
+view(true);el('wipe').oninput();
+</script>
+</html>
